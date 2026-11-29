@@ -2,7 +2,7 @@
 
 An independent research project that collects the prices Michigan hospitals are required to publish, cleans them into one comparable dataset, and measures how what hospitals charge compares with what Medicare pays.
 
-**Status:** data collection and validation are in progress (November 2026). The database and code will be released once validation is complete. This repository holds project documentation and a log of updates for now.
+**Status (November 29, 2026):** the Michigan dataset is built and validated, and analysis is under way. A portable database build has been tested and will be released with the code. This repository holds project documentation and a log of updates for now.
 
 ## Why this project
 
@@ -20,7 +20,7 @@ This project turns those files into a dataset where a price at one hospital can 
 - **Hospitals:** 162 Michigan hospitals with current price files: acute care, critical access, children's, long-term acute care and rehabilitation hospitals. This covers every hospital on the CMS list that has a file. Not included: 4 state psychiatric hospitals (by choice), 4 VA medical centers (federal facilities are exempt) and one behavioral health hospital that posts no file.
 - **Prices:** about 190 million posted payer rates, plus gross charges and cash prices.
 - **Benchmarks:** Medicare payment rates for inpatient stays (IPPS and LTCH PPS, FY2027), outpatient services (OPPS, October 2026), lab tests (Clinical Laboratory Fee Schedule) and Part B drugs (ASP, October 2026).
-- **Context:** population, income, education and insurance coverage by county and ZIP code (Census ACS 2024 5-year), employer premiums (MEPS-IC 2025), Marketplace and Medicare Advantage plans for 2027, and distance to emergency care.
+- **Context:** population, income, education and insurance coverage by county and ZIP code (Census ACS 2024 5-year), employer premiums (MEPS-IC 2025), Marketplace and Medicare Advantage plans for 2027, distance to emergency care, and each hospital's bad debt and charity care from its Medicare cost reports (2023–2024).
 
 ## How the data is built
 
@@ -31,14 +31,19 @@ This project turns those files into a dataset where a price at one hospital can 
 5. **Build the Medicare benchmark:** compute what Medicare would pay each hospital for the same service, using that hospital's own wage index and payment adjustments.
 6. **Validate:** confirm the benchmark against the hospitals' own posted Medicare rates. Posted Medicare and Medicare Advantage rates come out at 96–100% of the computed Medicare price.
 
-## Early findings (preliminary)
+## Findings so far
 
-These figures come from November 2026 data and will be updated as validation finishes.
+These figures come from November 2026 data. Prices are posted facility rates compared with what Medicare would pay the same hospital for the same service.
 
-- **Commercial insurance pays far more than Medicare.** The median commercial rate for an inpatient stay is about 181% of what Medicare pays for the same stay, with the middle half of rates between 146% and 233%. Medicare Advantage rates sit close to Medicare, at 96%.
-- **The same procedure varies widely in price.** For a hip or knee replacement without complications (MS-DRG 470), Medicare pays about $17,700. Commercial rates across Michigan range from $7,650 to $71,699.
-- **The gap is widest for imaging.** For CT scans, the typical commercial rate is about 8 times the Medicare rate.
-- **Some communities are far from emergency care.** 13 Michigan counties, home to about 216,000 people, have no hospital. In the most remote, such as Ontonagon, Alcona and Montmorency, residents live 20–35 miles in a straight line from the nearest emergency department. Statewide, about 2.9% of residents live more than 15 miles from one.
+- **Commercial insurance pays far more than Medicare.** The median commercial rate for an inpatient stay is about 1.8 times what Medicare pays for the same stay; hospitals' own medians range from 94% to 288% of Medicare. Medicare Advantage rates sit close to Medicare.
+- **The same care varies widely in price.** A hip or knee replacement without complications (MS-DRG 470) costs commercial plans about $26,700 at a typical hospital, against about $17,700 from Medicare. For a head CT scan, the middle half of hospitals charge commercial plans $228 to $1,119; Medicare pays about $104.
+- **Who negotiates matters.** A few large employers have their own discounts: Dow's Aetna plan pays its hometown MyMichigan hospitals about 30% less than Aetna's other plans. Most employer plans named in the files pay the insurer's standard rates.
+- **Drugs given in the hospital cost commercial plans about 2.9 times Medicare's rate.** Medicare Advantage pays about the same as Medicare, and Medicaid health plans about half. For insulin, commercial plans pay 1.8 to 2.4 times what pharmacies pay; cash prices are lower, at 1.4 to 1.9 times.
+- **Patients absorb the variation.** Below the deductible, a patient pays the full negotiated price, and only 14% of insured adults understand the four basic insurance terms (Loewenstein et al., 2013).
+- **Uninsured residents face high cash prices.** Of Michigan's 488,534 uninsured residents, a quarter live nearest a hospital whose cash prices are at least 4 times Medicare.
+- **Some communities are far from care.** 13 Michigan counties, home to about 197,000 people, have no hospital. Statewide, about 2.9% of residents live more than 15 miles from an emergency department.
+- **Hospitals differ sharply in how they handle unpaid bills.** Across 2023–2024 cost reports, Michigan hospitals wrote off $638 million as bad debt and gave $808 million in charity care. The bad debt share of unpaid care ranges from 18% (legacy Henry Ford hospitals) to 69% (Corewell Health).
+- **Policy could narrow the range.** Capping each commercial price at 200% of Medicare, as Oregon does for its state employee plan, would lower Michigan commercial prices by about 15% for inpatient stays and 26% for outpatient services.
 
 ## Data-quality findings
 
@@ -64,6 +69,7 @@ All source data is public:
   - Marketplace public use files
   - Medicare Advantage landscape file
   - NADAC drug acquisition costs
+  - Hospital Provider Cost Report public use files, 2023 and 2024 (Worksheet S-10 charity care and bad debt)
 - U.S. Food and Drug Administration: National Drug Code Directory
 - U.S. Census Bureau: American Community Survey 2024 5-year estimates, Gazetteer files, ZCTA-to-county relationship file
 - Agency for Healthcare Research and Quality: MEPS Insurance Component 2025
@@ -78,6 +84,8 @@ All source data is public:
 - A hospital's file covers its facility charges. Separate physician bills are not included.
 - Some rates are posted only as a percentage of charges or as a formula, without a dollar amount.
 - Distances are straight-line, not driving distances.
+- Comparisons count each posted rate once; they are not weighted by how often each service is used.
+- Bad debt in cost reports can include insured patients' unpaid deductibles, and each hospital sets its own financial assistance rules. Cost reports do not show amounts sent to collections.
 - Some hospital files are more than six months old. Each hospital's file date is tracked.
 
 ## Contact
