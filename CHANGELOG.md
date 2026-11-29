@@ -2,6 +2,35 @@
 
 Updates to the Michigan Hospital Price Transparency Project, newest first.
 
+## 2026-11-28 to 2026-11-29
+
+### Analysis
+- **Drug prices re-run** with the rebuilt unit conventions and code remaps: commercial plans pay about 290% of Medicare for drugs given in the hospital, Medicare Advantage 98%, Medicaid health plans 54%.
+- **Employer programs:** compared employer-specific plans in the price files with the same insurer's other plans, as a percentage of Medicare. Dow's Aetna plan pays MyMichigan hospitals about 30% less; GM's Henry Ford network saves 4–11% on stays and outpatient care but pays more for drugs; most employer labels pay standard rates.
+- **Policy scenarios:** modeled a 200% of Medicare cap (Oregon), a 155% floor (Colorado), a cap with a floor, and a limit on large nonprofit systems (Indiana) on Michigan's posted commercial prices.
+- **Insulin:** compared hospital prices with NADAC by coverage type.
+- **Uninsured residents and access:** linked each ZIP code area to its nearest general hospital and that hospital's cash prices.
+- **What patients pay:** estimated facility costs below the deductible for common services under typical employer and Marketplace plans, and added prices for six common scans (facility charges only).
+- **Health insurance literacy:** reviewed published surveys for context (Loewenstein et al. 2013; KFF 2023; Policygenius 2020; Waystar 2019), with notes on each survey's strength.
+
+### New data: bad debt and charity care
+- Added CMS Hospital Provider Cost Report public use files (2023 and 2024) for every Michigan hospital, matched to the dataset by CMS Certification Number.
+- Bad debt and charity care are compared at cost. Statewide, bad debt is 44% of hospitals' unpaid care, ranging from 18% to 69% by system.
+- **Finding:** hospitals with higher cash prices give less charity care relative to their size.
+
+### Drug billing codes
+- Used FDA product strengths to set unit conversions for retired drug codes, and mapped further retired codes to existing successor codes confirmed by the CMS crosswalk. Lines with no confirmable mapping (323) are held out.
+
+### Database build
+- Tested a portable database build (DuckDB) that runs on a laptop. It will be released with the code.
+
+### Corrections
+- Counties without a hospital: about 197,000 residents using Census county totals. The earlier figure of about 216,000 used ZIP code area populations, which cross county lines.
+- McLaren Port Huron is now assigned to St. Clair County.
+
+### Sharing
+- Prepared a short brief, a one-page fact sheet, social posts and a pocket zine summarizing the findings. Contact the author for copies.
+
 ## 2026-11-27
 
 ### Rates posted without a dollar amount
