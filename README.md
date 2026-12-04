@@ -2,7 +2,7 @@
 
 An independent research project that collects the prices Michigan hospitals are required to publish, cleans them into one comparable dataset, and measures how what hospitals charge compares with what Medicare pays.
 
-**Status (November 29, 2026):** the Michigan dataset is built and validated, and analysis is under way. A portable database build has been tested and will be released with the code. This repository holds project documentation and a log of updates for now.
+**Status (December 3, 2026):** the Michigan hospital dataset is built and validated, and analysis is under way. Lab testing data is now being added (see [Lab testing](#lab-testing-in-progress)). A portable database build has been tested and will be released with the code. This repository holds project documentation and a log of updates for now.
 
 ## Why this project
 
@@ -21,6 +21,15 @@ This project turns those files into a dataset where a price at one hospital can 
 - **Prices:** about 190 million posted payer rates, plus gross charges and cash prices.
 - **Benchmarks:** Medicare payment rates for inpatient stays (IPPS and LTCH PPS, FY2027), outpatient services (OPPS, October 2026), lab tests (Clinical Laboratory Fee Schedule) and Part B drugs (ASP, October 2026).
 - **Context:** population, income, education and insurance coverage by county and ZIP code (Census ACS 2024 5-year), employer premiums (MEPS-IC 2025), Marketplace and Medicare Advantage plans for 2027, distance to emergency care, and each hospital's bad debt and charity care from its Medicare cost reports (2023–2024).
+
+## Lab testing (in progress)
+
+Hospital price files cover only hospitals, but much of Michigan's lab testing happens in independent labs such as Quest Diagnostics and Labcorp, which the hospital price rule does not cover. The project is adding four kinds of public lab data. **These files are not posted yet; they will be added here with documentation.**
+
+- **Every certified lab in Michigan:** 8,787 active labs from the CMS Clinical Laboratory Improvement Amendments (CLIA) registry (Q3 2026), with each lab's type, certificate and reported annual test volume.
+- **Every place to get blood drawn:** 592 draw sites: 311 Joint Venture Hospital Laboratories (JVHL) sites, 33 Quest patient service centers, 84 Quest partner sites, 35 Labcorp centers and 129 hospitals, with the distance from every Michigan ZIP code area to the nearest site in each network.
+- **What insurers pay for lab tests:** lab test rates from insurers' Transparency in Coverage files: Blue Cross Blue Shield of Michigan PPO, Blue Care Network HMO and Priority Health. The files were read as they downloaded and only lab test codes were kept.
+- **What labs charge self-pay patients:** Quest's direct-purchase prices, and Quest's Indiana price disclosure (lowest and highest negotiated rates and list prices for 50 common tests), used as the closest public comparison because Michigan does not require labs to post prices.
 
 ## How the data is built
 
@@ -45,6 +54,12 @@ These figures come from November 2026 data. Prices are posted facility rates com
 - **Hospitals differ sharply in how they handle unpaid bills.** Across 2023–2024 cost reports, Michigan hospitals wrote off $638 million as bad debt and gave $808 million in charity care. The bad debt share of unpaid care ranges from 18% (legacy Henry Ford hospitals) to 69% (Corewell Health).
 - **Policy could narrow the range.** Capping each commercial price at 200% of Medicare, as Oregon does for its state employee plan, would lower Michigan commercial prices by about 15% for inpatient stays and 26% for outpatient services.
 
+### Lab testing findings so far
+
+- **Hospitals run most lab tests.** Of about 276 million tests a year at the 725 Michigan labs certified for more complex testing, hospitals run 71% and independent labs 19%.
+- **One flat rate for independent labs.** Blue Cross Blue Shield of Michigan's PPO pays Quest, Labcorp and other independent labs the same rate for each of 1,035 lab tests; hospitals are paid about 1.5 times as much. Quest's list prices run about 5 to 16 times the Blue Cross rate.
+- **Your plan decides where you can go.** 85% of Michiganders live within 10 miles of a JVHL site, but 77% live within 10 miles of a Quest or Labcorp site, counting Quest's partners. In 16 northern counties, home to about 281,000 people, the nearest Quest or Labcorp site is 50 miles or more away on average.
+
 ## Data-quality findings
 
 Building the dataset has surfaced problems in public data sources themselves:
@@ -55,6 +70,7 @@ Building the dataset has surfaced problems in public data sources themselves:
 - **Some hospital files are hard to reach.** For example, one vendor's hosting site served an invalid security certificate.
 - **Spreadsheet damage:** drug codes in some price files have lost their leading zeros.
 - **Prices without dollar amounts:** some small hospitals post most negotiated rates only as a percentage of charges.
+- **Insurer files with missing lab rates:** Priority Health's Transparency in Coverage files list Quest and Labcorp as providers but give rates for almost none of their lab tests.
 
 ## Data sources
 
@@ -77,13 +93,19 @@ All source data is public:
 - Michigan College of Emergency Physicians: Michigan Emergency Departments 2026
 - Michigan Department of Health and Human Services: Free Standing ED Directory (September 2024)
 - Patient Rights Advocate (hospitalpricingfiles.org), used to cross-check hospital file lists
+- Lab testing (in progress):
+  - CMS Provider of Services file: Clinical Laboratories (CLIA), Q3 2026
+  - Insurer Transparency in Coverage files: Blue Cross Blue Shield of Michigan and Blue Care Network (December 2026), Priority Health (November 2026)
+  - Draw-site lists from JVHL, Quest Diagnostics and Labcorp (compiled December 2026)
+  - Quest Diagnostics: direct-purchase prices (questhealth.com) and Indiana shoppable lab test price disclosure (July 2026)
 
 ## Limitations
 
 - Posted prices are not paid claims. A file shows the contracted rate, not what a patient was billed or paid.
 - A hospital's file covers its facility charges. Separate physician bills are not included.
 - Some rates are posted only as a percentage of charges or as a formula, without a dollar amount.
-- Distances are straight-line, not driving distances.
+- Distances are straight-line, not driving distances. Lab draw sites are placed at the center of their ZIP code area.
+- Insurer rate files show contracted rates for each provider, not how often each lab is used.
 - Comparisons count each posted rate once; they are not weighted by how often each service is used.
 - Bad debt in cost reports can include insured patients' unpaid deductibles, and each hospital sets its own financial assistance rules. Cost reports do not show amounts sent to collections.
 - Some hospital files are more than six months old. Each hospital's file date is tracked.
