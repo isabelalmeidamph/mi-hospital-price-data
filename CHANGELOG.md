@@ -2,6 +2,19 @@
 
 Updates to the Michigan Hospital Price Transparency Project, newest first.
 
+## 2026-11-30 to 2026-12-03
+
+### New data: lab testing (files to be posted)
+- **Labs:** added every active Michigan lab in the CMS CLIA registry (8,787 labs), with type, certificate and annual test volume.
+- **Draw sites:** compiled 592 places to get blood drawn (JVHL, Quest and its partner sites, Labcorp and hospitals) and measured straight-line distance from every ZIP code area to the nearest site in each network.
+- **Insurer lab rates:** extracted lab test rates for Quest, Labcorp, JVHL and hospitals from Blue Cross Blue Shield of Michigan PPO, Blue Care Network HMO and Priority Health Transparency in Coverage files, streaming each file and keeping only lab codes.
+- **Self-pay prices:** added Quest's direct-purchase prices and its Indiana shoppable test disclosure as a public comparison.
+
+### Findings
+- Blue Cross PPO pays independent labs one flat rate per test, identical for Quest and Labcorp; hospitals are paid about 1.5 times as much.
+- Priority Health's files list Quest and Labcorp but give rates for almost none of their lab tests.
+- 16 northern counties are 50 miles or more, on average, from the nearest Quest or Labcorp site.
+
 ## 2026-11-28 to 2026-11-29
 
 ### Analysis
