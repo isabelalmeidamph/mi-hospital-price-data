@@ -2,6 +2,20 @@
 
 Updates to the Michigan Hospital Price Transparency Project, newest first.
 
+## 2026-12-04 to 2026-12-05
+
+### New: interactive dashboard on hospital pay
+- Published the first dashboard, [Hospital pay vs. charges, FY 2024](https://isabelalmeidamph.github.io/mi-hospital-price-data/hospital-pay/), on GitHub Pages from the `docs/` folder.
+- Posted its data, one row per hospital (`docs/hospital-pay/mi-hospital-pay-fy2024.csv`), with a data dictionary (`docs/hospital-pay/DATA.md`).
+
+### New data: hospital wages and staffing
+- Added FY 2024 HCRIS Hospital-2010 cost reports for Michigan: salaries and paid hours by staff category (Worksheet S-3 Part II), total payroll (Worksheet A) and charges (Worksheet C Part I). 120 hospitals file the wage worksheet. Two were set aside because their paid hours are missing or don't fit their salaries.
+- Matched hospitals to health systems with the AHRQ Compendium of U.S. Health Systems 2023 linkage (155 of 158 Michigan reports).
+
+### Findings
+- Payroll equals 11.7 cents per dollar charged at acute care hospitals: 5.9 cents at for-profits and 12.2 cents at nonprofits.
+- At the median hospital, physicians, NPs and PAs earn 6.0 times the hourly pay of support staff (middle 80%: 3.2 to 10.6 times).
+
 ## 2026-11-30 to 2026-12-03
 
 ### New data: lab testing (files to be posted)
