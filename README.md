@@ -2,7 +2,15 @@
 
 An independent research project that collects the prices Michigan hospitals are required to publish, cleans them into one comparable dataset, and measures how what hospitals charge compares with what Medicare pays.
 
-**Status (December 3, 2026):** the Michigan hospital dataset is built and validated, and analysis is under way. Lab testing data is now being added (see [Lab testing](#lab-testing-in-progress)). A portable database build has been tested and will be released with the code. This repository holds project documentation and a log of updates for now.
+**Status (December 5, 2026):** the Michigan hospital dataset is built and validated, and analysis is under way. Lab testing data is now being added (see [Lab testing](#lab-testing-in-progress)). The first interactive dashboard, on hospital pay and charges, is live (see [Interactive dashboards](#interactive-dashboards)). A portable database build has been tested and will be released with the code. This repository holds project documentation, a log of updates, and the dashboards with their data.
+
+## Interactive dashboards
+
+Dashboards are published at **[isabelalmeidamph.github.io/mi-hospital-price-data](https://isabelalmeidamph.github.io/mi-hospital-price-data/)**.
+
+- **[Hospital pay vs. charges, FY 2024](https://isabelalmeidamph.github.io/mi-hospital-price-data/hospital-pay/):** how much of each dollar Michigan hospitals charge goes to payroll, hourly pay by staff category, and the gap between physician and support staff pay at each hospital, with a filterable hospital-by-hospital table. Data: [`docs/hospital-pay/mi-hospital-pay-fy2024.csv`](docs/hospital-pay/mi-hospital-pay-fy2024.csv), with columns described in [`DATA.md`](docs/hospital-pay/DATA.md).
+
+The dashboards report hospital-level totals from public filings and do not name or identify individual employees.
 
 ## Why this project
 
@@ -60,6 +68,15 @@ These figures come from November 2026 data. Prices are posted facility rates com
 - **One flat rate for independent labs.** Blue Cross Blue Shield of Michigan's PPO pays Quest, Labcorp and other independent labs the same rate for each of 1,035 lab tests; hospitals are paid about 1.5 times as much. Quest's list prices run about 5 to 16 times the Blue Cross rate.
 - **Your plan decides where you can go.** 85% of Michiganders live within 10 miles of a JVHL site, but 77% live within 10 miles of a Quest or Labcorp site, counting Quest's partners. In 16 northern counties, home to about 281,000 people, the nearest Quest or Labcorp site is 50 miles or more away on average.
 
+### Hospital pay findings
+
+From fiscal year 2024 Medicare cost reports (see the [dashboard](https://isabelalmeidamph.github.io/mi-hospital-price-data/hospital-pay/)):
+
+- **Payroll is a small share of what hospitals charge.** Across 90 acute care hospitals, wages and salaries equal 11.7 cents per dollar of list-price charges: 5.9 cents at for-profit hospitals and 12.2 cents at nonprofits.
+- **The gap reflects charges and staffing more than wages.** For-profit hospitals employ almost no physicians on their payroll. Their non-physician staff earn slightly more per hour than nonprofit staff ($41.22 vs. $38.94).
+- **Most payroll goes to staff the cost report does not break out.** Registered nurses, technicians, aides and other staff earn 65% of hospital payroll, at $40.35 an hour on average. Support staff, such as housekeeping and dietary workers, earn $26.98.
+- **Pay gaps vary widely between hospitals.** At the median hospital, physicians, nurse practitioners and physician assistants earn 6.0 times the hourly pay of support staff. The middle 80% of 98 hospitals range from 3.2 to 10.6 times.
+
 ## Data-quality findings
 
 Building the dataset has surfaced problems in public data sources themselves:
@@ -86,6 +103,8 @@ All source data is public:
   - Medicare Advantage landscape file
   - NADAC drug acquisition costs
   - Hospital Provider Cost Report public use files, 2023 and 2024 (Worksheet S-10 charity care and bad debt)
+  - Healthcare Cost Report Information System (HCRIS), Hospital-2010 form, FY 2024 full files (Worksheet S-3 Part II wages and hours, Worksheet A salaries, Worksheet C Part I charges)
+- Agency for Healthcare Research and Quality: Compendium of U.S. Health Systems, 2023 hospital linkage
 - U.S. Food and Drug Administration: National Drug Code Directory
 - U.S. Census Bureau: American Community Survey 2024 5-year estimates, Gazetteer files, ZCTA-to-county relationship file
 - Agency for Healthcare Research and Quality: MEPS Insurance Component 2025
@@ -109,6 +128,7 @@ All source data is public:
 - Comparisons count each posted rate once; they are not weighted by how often each service is used.
 - Bad debt in cost reports can include insured patients' unpaid deductibles, and each hospital sets its own financial assistance rules. Cost reports do not show amounts sent to collections.
 - Some hospital files are more than six months old. Each hospital's file date is tracked.
+- Cost report pay figures are as hospitals filed them, mostly before audit, and exclude benefits and contract labor. A few hospitals report hours that give implausible hourly pay. Health systems are as of 2023 and do not reflect 2024 ownership changes.
 
 ## Contact
 
