@@ -1,0 +1,726 @@
+kind,name,city,tests_per_year
+hospital,Corewell Health Dearborn Hospital Laboratory,Dearborn,19018733
+hospital,Corewell Health Reference Laboratory West,Grand Rapids,16490000
+independent,"Biotech Clinical Laboratories, Inc",Novi,16178760
+hospital,Henry Ford Health St John Hospital,Detroit,13724256
+independent,Garcia Clinical Laboratory,Jackson,11452305
+hospital,Corewell Health Reference Laboratory East,Royal Oak,9390002
+hospital,Umh - Sparrow Hospital Laboratory,Lansing,8954000
+independent,Laboratory Corporation Of America,Troy,7324882
+hospital,Bronson Methodist Hospital Laboratory,Kalamazoo,7049413
+hospital,Vhs University Laboratories,Detroit,6970425
+other,Michigan Department Of Health And Human Services,Lansing,6051110
+hospital,Henry Ford Hospital Dept Pathology,Detroit,5757425
+hospital,University Of Michigan Hospitals,Ann Arbor,5480000
+independent,Mc Laren Central Medical Laboratory,Flint,4202000
+hospital,Mclaren Macomb,Mount Clemens,4104773
+independent,Total Lab Solutions Llc,Troy,4056000
+independent,Harmony Cares Diagnostics,Troy,3327787
+hospital,Beacon Kalamazoo Hospital,Kalamazoo,3267974
+hospital,Corewell Health Lakeland Hospitals Laboratory -,St Joseph,3190525
+hospital,Covenant Healthcare,Saginaw,2957480
+hospital,Henry Ford Health Macomb - Oakland Hospital,Warren,2887474
+hospital,Vhs Harper Hutzel Hospital Inc,Detroit,2693400
+hospital,Henry Ford Health Providence Hospital,Southfield,2596104
+hospital,Mclaren Greater Lansing,Lansing,2354000
+hospital,Hurley Medical Center,Flint,2348676
+hospital,Bronson Battle Creek Laboratory,Battle Creek,2162746
+hospital,Henry Ford Rochester Hospital,Rochester,2157207
+hospital,Henry Ford Health Providence Hospital,Novi,2132663
+hospital,Dlp Marquette General Hospital,Marquette,2067625
+hospital,Holland Hospital,Holland,2041265
+hospital,Henry Ford Genesys Hospital,Grand Blanc,1976111
+hospital,Prime Healthcare Services - Garden City Llc,Garden City,1944267
+hospital,Trinity Health Ann Arbor Hospital,Ypsilanti,1835635
+hospital,Munson Medical Center Laboratories,Traverse City,1751303
+hospital,Mclaren Port Huron,Port Huron,1750000
+hospital,Corewell Health Beaumont Grosse Pointe,Grosse Pointe,1734471
+hospital,Lake Huron Medical Center,Port Huron,1698750
+hospital,Trinity Health Livonia Hospital,Livonia,1680135
+hospital,Trinity Health Oakland Hospital,Pontiac,1630063
+hospital,Mclaren Bay Region,Bay City,1439146
+hospital,Corewell Health Butterworth Hospital Laboratory,Grand Rapids,1337128
+hospital,Henry Ford Allegiance Dept Of Pathology,Jackson,1276918
+hospital,Mclaren Northern Michigan,Petoskey,1258300
+hospital,Hillsdale Hospital,Hillsdale,1114454
+hospital,Insight Hospital And Medical Center Coldwater,Coldwater,1106844
+other,Department Of Pathology And Clinical Laboratories,Ann Arbor,1103500
+office,New Oakland Family Centers,Southfield,1080000
+hospital,Corewell Health Big Rapids Hospital,Big Rapids,1079005
+office,Silver Pine Medical Group,Sterling Heights,1076139
+hospital,Va Ann Arbor Hcs-Ann Arbor,Ann Arbor,1072275
+hospital,Corewell Health Farmington Hills Hospital,Farmington Hills,1065809
+hospital,Midmichigan Medical Center-Midland Main Lab,Midland,985937
+hospital,Mymichigan Medical Center- Sault,Sault Sainte Marie,974625
+hospital,John D Dingell Vamc,Detroit,948755
+hospital,Vhs Sinai Grace Hospital Inc,Detroit,935102
+hospital,Marshfield Medical Center - Dickinson,Iron Mountain,916272
+hospital,Trinity Health Grand Haven,Grand Haven,907348
+hospital,Corewell Health Greenville Hospital Laboratory,Greenville,905366
+hospital,Henry Ford Macomb Hospital,Clinton Township,899382
+hospital,Corewell Health Wayne Hospital Laboratory,Wayne,889900
+hospital,Henry Ford Wyandotte Hospital,Wyandotte,847423
+hospital,Osf St Francis Hospital,Escanaba,843485
+hospital,University Of Michigan Health-West,Wyoming,816374
+hospital,Munson Healthcare Cadillac Hospital Laboratory,Cadillac,762982
+independent,"Medical Laboratory Service, Inc",Jackson,759073
+hospital,Corewell Health Gerber Hospital,Fremont,727851
+hospital,Mymichigan Medical Center Saginaw,Saginaw,721208
+hospital,Mclaren - Flint,Flint,718192
+independent,"Cancer And Hematology Centers, The",Grand Rapids,717660
+hospital,Midmichigan Medical Center - West Branch,West Branch,705662
+hospital,Henry Ford West Bloomfield Hospital Laboratory,West Bloomfield,686800
+hospital,Corewell Health Taylor Hospital Laboratory,Taylor,685754
+hospital,Mclaren Oakland Laboratory,Pontiac,653302
+hospital,Promedica Monroe Regional Hospital,Monroe,647660
+independent,"Northwest Labs, Inc",Southfield,645370
+hospital,Mymichigan Medical Center - Alpena,Alpena,642100
+hospital,Mymichigan Medical Center Clare,Clare,636775
+hospital,Corewell Health Beaumont Troy,Troy,625632
+independent,Quest Diagnostics Flint Rrl,Flint,614501
+hospital,Ascension Borgess Allegan Hospital,Allegan,611692
+hospital,Munson Healthcare Otsego Memorial Hospital,Gaylord,609642
+hospital,Trinity Health Grand Rapids - Main Laboratory,Grand Rapids,606321
+office,Pain Clinic Of Michigan,Rochester Hills,604000
+office,Village Primary Providers Eastern Michigan,Novi,602800
+hospital,Vibra Health Laboratory,Troy,600000
+hospital,Mclaren Central Michigan,Mount Pleasant,578424
+other,Henry Ford Medical Center - Waldenburg,Macomb Township,571536
+hospital,Corewell Health Trenton Hospital Laboratory,Trenton,570276
+hospital,Mymichigan Medical Center Alma,Alma,567475
+hospital,Mymichigan Medical Center Tawas,Tawas City,558471
+independent,"Warde Medical Laboratory, Llc",Ann Arbor,558122
+hospital,Charles & Virginia Hickman Hospital,Adrian,550465
+hospital,Chelsea Hospital,Chelsea,543385
+hospital,Munson Healthcare Charlevoix Hospital Laboratory,Charlevoix,530370
+hospital,Henry Ford Health Medical Center -,Madison Heights,523361
+hospital,Oscar Johnson Vamc,Iron Mountain,504720
+hospital,Munson Healthcare Grayling Hospital Laboratory,Grayling,497589
+hospital,Three Rivers Health System Inc,Three Rivers,494410
+hospital,Bronson Lakeview Hospital,Paw Paw,482993
+hospital,Memorial Healthcare Laboratory,Owosso,476500
+hospital,Mc Laren Lapeer Region,Lapeer,469500
+hospital,Corewell Health Reed City Hospital,Reed City,450000
+office,"Women'S Healthcare Associates Of Oakland, Pllc",Birmingham,450000
+other,Mymichigan Health Park - Bay,Bay City,446333
+hospital,Mackinac Straits Health System,Saint Ignace,431250
+office,Bellin Health Iron Mountain,Iron Mountain,428204
+hospital,Aleda E Lutz Vamc,Saginaw,423900
+other,Henry Ford Laboratory Fairlane,Dearborn,423103
+hospital,Bronson South Haven Hospital,South Haven,420630
+office,"Exclusive Physicians, Pllc",Southfield,400000
+hospital,Aspirus Ironwood Hospital,Ironwood,399100
+hospital,Corewell Health Blodgett Hospital Immediate,Grand Rapids,391754
+hospital,Midmichigan Medical Center-Gladwin,Gladwin,389999
+independent,"Clinical Connect Laboratories, Llc",Madison Heights,385000
+other,Vhs Children'S Hospital Of Michigan,Detroit,384318
+office,Swetech Medical Center,Clinton Township,380792
+hospital,Umh - Sparrow Carson Hospital Laboratory,Carson City,377000
+hospital,"Acquisition Bell Hospital, Llc",Ishpeming,363641
+hospital,Battle Creek Vamc,Battle Creek,358000
+hospital,Corewell Health Lakeland Hospitals Niles,Niles,357230
+hospital,Scheurer Hospital,Pigeon,354575
+hospital,Trinity Health Muskegon,Muskegon,352828
+hospital,Vhs Huron Valley Sinai Hospital Inc,Commerce Township,333463
+other,Forensic Fluids Laboratories Inc,Kalamazoo,330000
+other,Brighton Center For Specialty Care,Brighton,304500
+independent,"Cancer And Hematology Centers, The",Norton Shores,289250
+hospital,Munson Healthcare Manistee Hospital,Manistee,280000
+independent,"Cancer And Hematology Centers Laboratory, The",Grand Rapids,273725
+office,Bellin Health Escanaba,Escanaba,272851
+office,Grand Valley Medical Specialists,Grand Rapids,264474
+other,Mclaren Bay Region,West Branch,263050
+office,Bay Area Family Physicians Pc,New Baltimore,262893
+hospital,Mymichigan Medical Center Standish,Standish,244714
+independent,Henry Ford Health St John Hospital,Grosse Pointe Woods,240700
+office,Thirlby Clinic Laboratory,Traverse City,240700
+hospital,Oaklawn Hospital,Marshall,231910
+independent,Sure Cure Labs Llc,Southfield,228816
+hospital,Vhs Children'S Hospital Of Michigan Inc,Detroit,228238
+other,Um Health-Sparrow,Okemos,226800
+hospital,Corewell Health Watervliet Hospital,Watervliet,223600
+hospital,Helen Newberry Joy Hospital Corporation,Newberry,223100
+office,"Comprehensive Pain Specialists, Pllc",Flint,221000
+hospital,Harper Professional Building,Detroit,218700
+hospital,Corewell Health William Beaumont University,Royal Oak,218628
+other,Henry Ford Hematology Oncology Pathology,Grosse Pointe Woods,215000
+hospital,"Portage Hospital, Llc",Hancock,214398
+hospital,Corewell Health Pennock Hospital,Hastings,205271
+hospital,Baraga County Memorial Hospital,Lanse,203077
+other,Henry Ford Medical Center - St Clair Shores,St Clair Shores,197837
+other,Henry Ford Macomb Ancillary Services,Mount Clemens,193180
+hospital,Corewell Health Zeeland Hospital,Zeeland,186118
+independent,Quest Diagnostics - Cadillac,Cadillac,175718
+independent,Pinkus Dermatopathology Laboratory,Monroe,170000
+other,Sault Ste Marie Tribal Hlth Human Services,Sault Sainte Marie,168735
+office,Hematology Oncology Consultants,Royal Oak,164462
+independent,"Cancer And Hematology Centers, The",Flint,164125
+hospital,Bronson Methodist Hospital,Kalamazoo,162552
+office,Marshfield Clinic Marquette Center,Marquette,161900
+other,Mclaren Northern Michigan Cheboygan,Cheboygan,156422
+other,Mc Laren Bay Region Karmanos Cancer Center,Bay City,156000
+hospital,Corewell Health Ludington Hospital,Ludington,153000
+independent,American Health Mw Llc,Farmington Hills,150050
+other,Rochester Family Practice,Rochester Hills,149000
+independent,"Cancer And Hematology Centers, The",Holland,143650
+office,"Arcturus Healthcare, Plc",Troy,141587
+hospital,Trinity Health Shelby Hospital,Shelby,141500
+hospital,Midmichigan Health Park Laboratory,Houghton Lake,137048
+other,Wyoming Va Health Care Center,Wyoming,135100
+independent,Value Health Laboratory Llc,Troy,130000
+other,Vhs University Laboratories Inc,Farmington Hills,122182
+hospital,Marlette Regional Hospital,Marlette,122150
+independent,Umh - Sparrow Center For Laboratory Medicine,Lansing,121590
+hospital,Kalkaska Memorial Health Center,Kalkaska,120000
+hospital,Umh - Sparrow Eaton Hospital Laboratory,Charlotte,120000
+other,Biolife Plasma Services L P,Grandville,118529
+other,Biolife Plasma Services,Walker,118405
+office,Specialty Laboratories,Dearborn,118000
+office,Mitchell Medical Center,Port Huron,117170
+office,West Bloomfield Pediatrics,Novi,116100
+hospital,Hills & Dales General Hospital,Cass City,113892
+other,"Biomat Usa, Inc",Flint,108484
+office,Henry Ford Health Jackson Hematology,Jackson,108360
+hospital,Corewell Health Lakeland Hospitals Laboratory -,Saint Joseph,105304
+office,Neurosleep Center Pllc,Port Huron,105000
+other,Csl Plasma Inc,Southfield,103942
+hospital,Mckenzie Health System,Sandusky,102000
+office,Arbor Recovery Michigan Pllc,Flint,101424
+independent,Genemarkers Llc,Kalamazoo,100120
+independent,Vhs University Laboratories Inc,Detroit,100000
+other,Henry Ford Laboratory Sterling Heights,Sterling Heights,99063
+other,Marquette General Laboratory- Escanaba,Escanaba,97873
+independent,Ford Bio Medical Labortory,Dearborn,97000
+other,Biolife Plasma Services L P,Mount Pleasant,96676
+other,"Csl Plasma, Inc",Lansing,95707
+other,"Csl Plasma, Inc",Wyoming,95171
+hospital,Beacon Plainwell Hospital,Plainwell,93016
+independent,"Cancer And Hematology Centers, The",East Lansing,92825
+office,Corewell Health Watervliet Hospital,Berrien Springs,92313
+office,Vitruvian Health,Ionia,91800
+other,"Csl Plasma, Inc",Lincoln Park,90097
+other,Children'S Hospital Of Michigan,Troy,89573
+other,Biolife Plasma Services L P,Grand Rapids,89258
+other,"Csl Plasma, Inc",Highland Park,88155
+other,"Csl Plasma, Inc",Flint,88116
+other,Corewell Health Canton Care Center Laboratory,Canton,87330
+office,Huron Medical Center Of Port Huron Pc,Port Huron,86400
+other,Trinity Health Medical Center - Canton -,Canton,84546
+hospital,Huron Memorial Hospital,Bad Axe,84300
+other,Henry Ford Health Center - Brownstown,Brownstown,83100
+other,"Csl Plasma, Inc",Portage,83049
+other,"Csl Plasma, Inc",Lansing,80716
+other,Mymichigan Medical Center Mount Pleasant,Mount Pleasant,80650
+hospital,Surgeons Choice Medical Center,Southfield,80280
+independent,Neuro Pain Consultants,Madison Heights,80000
+office,Michigan Hematology Oncology Consultants,Dearborn,78750
+other,"Biomat Usa, Inc",Saginaw,78052
+hospital,Henry Ford Providence Hospital Respiratory,Southfield,77252
+other,Henry Ford Laboratory Plymouth,Plymouth,77120
+hospital,Schoolcraft Memorial Hospital,Manistique,75377
+other,Umh - Sparrow Ionia Hospital Laboratory,Ionia,73550
+hospital,Beacon Dowagiac Hospital,Dowagiac,73000
+hospital,Beacon Kalamazoo At Woodbridge,Portage,71300
+other,Henry Ford Cottage Laboratory,Grosse Pointe Farms,71092
+office,Michigan Healthcare Professionals Pc,Royal Oak,71000
+office,"Forum Medical Clinics, Pc",Warren,71000
+other,"Csl Plasma, Inc",Muskegon,70518
+independent,"Cancer And Hematology Centers, The",Grand Rapids,70229
+other,Biolife Plasma Services L P,Livonia,69672
+other,Michigan Kidney Consultants Laboratory,Pontiac,68381
+office,Hematology Oncology Consultants,Troy,67300
+other,"Biolife Plasma Services, L P",Warren,67168
+other,Csl Plasma Inc,Roseville,67000
+office,Be Well Medical Center,Berkley,66000
+other,"Csl Plasma, Inc",Jackson,65420
+hospital,Mclaren Caro Region,Caro,64741
+hospital,Eaton Rapids Medical Center,Eaton Rapids,64628
+hospital,Harbor Beach Community Hospital,Harbor Beach,64436
+office,Bhadresh Nayak,Sterling Heights,62400
+hospital,Aspirus Iron River Hospital,Iron River,61165
+other,"Csl Plasma, Inc",Grand Blanc,60918
+independent,Community Laboratory 1 Inc,Taylor,60476
+independent,Nxgen Mdx,Grand Rapids,60000
+hospital,Detroit Receiving Hospital Respiratory Care 3G,Detroit,59520
+other,"Csl Plasma, Inc",Saginaw,59243
+other,Csl Plasma Inc,Pontiac,59130
+office,John R Joseph Md,Troy,57000
+other,"Csl Plasma, Inc",Saginaw,56430
+independent,"Heritage Labs, Inc",Bingham Farms,56000
+other,Biolife Plasma Services L P,Holland,54162
+other,"Biomat Usa, Inc",Kalamazoo,54067
+other,"Biomat Usa, Inc",Lansing,53551
+other,Corewell Health Beaumont Troy Hosp Poc,Troy,52000
+other,"Csl Plasma, Inc",Fort Gratiot,51763
+independent,"Cancer And Hematology Centers, The",Big Rapids,51526
+other,"Octapharma Plasma, Inc",Redford,51521
+other,Mclaren Oakland,Clarkston,51000
+other,"Octapharma Plasma, Inc",Madison Heights,50626
+hospital,Paul Oliver Memorial Hospital,Frankfort,50090
+other,Olin Health Center Laboratory,East Lansing,49928
+office,Michiana Spine Sports & Occupational Rehab Pc,St Joseph,49500
+other,"Biomat U S A, Inc",Farmington Hills,48685
+independent,"Prime Diagnostics Lab, Inc",Southfield,48000
+independent,"Direct Path Services, P C",Bingham Farms,47894
+hospital,Forest Health Medical Center,Ypsilanti,47357
+other,"Csl Plasma, Inc",Westland,47305
+other,Biolife Plasma Services L P,Ypsilanti,47004
+other,"Biolife Plasma Services, Lp",Flint,46532
+other,Henry Ford Medical Center - New Baltimore,Chesterfield,46000
+office,Michigan Healthcare Professionals Pc,Farmington Hills,46000
+office,Reproductive Medicine Associates Of Michigan,Troy,45100
+independent,Phenomics Health,Plymouth,43847
+office,"Born Clinic, P C",Grand Rapids,43832
+other,Biolife Plasma Services L P,Detroit,43060
+hospital,Providence Park Hospital,Novi,41040
+office,"Southfield Pediatric Physicians, Pc",Bingham Farms,40075
+hospital,Trinity Health - Rockford,Rockford,40000
+other,Octapharma Plasma Inc,Kalamazoo,39596
+office,"Cancer Care Associates, P C",Royal Oak,39541
+other,Oakland County Health Division Laboratory,Pontiac,38845
+hospital,Umh - Sparrow Clinton Hospital Laboratory,Saint Johns,38500
+office,Dermatology Associates Of West Michigan,Grand Rapids,37671
+office,Michigan Healthcare Professionals,Sterling Heights,37550
+other,"Csl Plasma, Inc",Sterling Heights,37277
+other,"American National Red Cross, Detroit, Mi, The",Detroit,37200
+office,Serenity Pediatrics,Bloomfield Hills,37015
+other,"Octapharma Plasma, Inc",Pontiac,36514
+office,Beacon Kalamazoo Cancer Center,Kalamazoo,36400
+other,"Csl Plasma, Inc",Mount Clemens,36125
+office,Michigan Neurology Associates Pc,Clinton Township,36000
+office,Jeffrey S Karr,Marquette,35700
+hospital,Um Health-Sparrow Lansing,Lansing,35200
+office,Pediatric Consultants Of Troy,Rochester Hills,35058
+office,Ram Surendran Md Pc,Rochester Hills,34000
+other,University Health Service,Ann Arbor,33850
+hospital,Sheridan Community Hospital,Sheridan,33842
+other,Mclaren Oakland,Oxford,32880
+other,Mclaren Greater Lansing Grand Ledge,Grand Ledge,32870
+office,Comprehensive Gi Solutions Pllc,Farmington Hills,30000
+other,"Octapharma Plasma, Inc",Ypsilanti,30000
+office,Northville Health Center,Northville,30000
+other,Covenant Health Care Mackinaw,Saginaw,30000
+hospital,Deckerville Commmunity Hospital,Deckerville,29590
+office,Royal Oak Pediatrics Laboratory,Huntington Woods,29565
+office,Midwest Center For Dermatology & Pathology,Clinton Township,29076
+office,"Messenger & Sons Dermatology, Pllc",Lansing,28778
+other,"Biomat Usa, Inc",Muskegon,28039
+independent,Pioneer Central Medical Laboratory Llc,Livonia,28000
+independent,Dermatopathology Laboratory,Troy,27097
+office,Michigan Institute Of Urology,Saint Clair Shores,27001
+independent,Quest Diagnostics Inc - Dearborn Rrl,Dearborn,26916
+office,Kouba Dermatology Lab,Monroe,26900
+hospital,Corewell Health Livonia Care Center Laboratory,Livonia,26100
+hospital,Dmc Heart Hospital,Detroit,26030
+independent,"Cancer And Hematology Centers, The",Roseville,25300
+other,Gift Of Life Michigan,Ann Arbor,25160
+other,Henry Ford Columbus Laboratory,Novi,25000
+independent,"Lablink, Llc",Southfield,25000
+independent,Curtis Thompson Md & Associates Pllc,Ann Arbor,25000
+other,"Biomat Usa, Inc",Flint,25000
+office,"Insight Toxicology - Jawad A Shah, Md, Pc",Flint,25000
+other,"Biomat Holdings, Llc",Benton Harbor,25000
+hospital,Insight Surgical Hospital - Dearborn,Dearborn,24600
+independent,Horizon Health Labs,Clinton Township,24440
+other,Corewell Health Lenox Care Center Laboratory,Lenox Township,24400
+office,Premier Hematology / Oncology Care P C,Rochester Hills,24156
+office,Pediatric Consultants Of Troy,Shelby Township,23808
+office,"Michigan Healthcare Professionals, P C",Farmington Hills,23500
+office,Huron Medical Center Of Port Huron Pc,Port Huron,23400
+office,Cancer & Leukemia Center,Shelby Township,23100
+office,Kouba Dermatology Lab,Lambertville,22033
+other,Henry Ford Hematology Oncology Pathology,Rochester Hills,22000
+other,Henry Ford Hematology Oncology Pathology,Macomb,21720
+office,"Mohammed Ogaily, Md",Brownstown,21000
+other,"Octapharma Plasma, Inc",Westland,20000
+independent,Catalyst Diagnostic Llc,Bingham Farms,20000
+other,Harper University Hospital,Detroit,20000
+independent,"Rhb Laboratories, Inc",Troy,20000
+other,Trinity Health Byron Center - Laboratory,Byron Center,20000
+other,"Biomat Usa, Inc",Inkster,20000
+office,Newland Medical Associates,Bingham Farms,20000
+office,Mhp Dba South Macomb Internists,Warren,19880
+hospital,Corewell Health Dearborn Hospital Hem,Dearborn,19800
+office,Corewell Health Dearborn Hospital Hem & Oncology,Brownstown,19800
+office,Cancer & Leukemia Center Division Of Mhp,Sterling Heights,19732
+other,"Biomat Usa, Inc",Port Huron,19000
+office,Joseph A George Md Pc,Wyandotte,18360
+office,City Medical,Madison Heights,18000
+hospital,Corewell Health Advanced Technology Laboratory,Grand Rapids,17500
+office,Corewell Health Farmington Hills Hospital,Sterling Heights,17292
+other,Westland Community Health Center,Westland,17000
+office,"Moussa Bazzi, Md Neuromuscular Medicine",Dearborn,17000
+other,Western Up Health Department,Hancock,16500
+independent,Dermatopathology Laboratory Of Central States,Clinton Township,16500
+independent,Michigan Innovative Diagnostics,Sterling Heights,16500
+independent,Instalab Dx Inc,Garden City,16000
+other,"Octapharma Plasma, Inc",Southfield,16000
+other,"Biomat Usa, Inc",Battle Creek,16000
+office,Michigan Adult & Child Medicine,Warren,15510
+hospital,Vhs Children'S Hospital Of Michigan,Detroit,15500
+other,Henry Ford Laboratory Lakeside,Sterling Heights,15150
+hospital,Pontiac General Hospital,Pontiac,15093
+office,Chronic Pain Institute,Sterling Heights,15000
+office,Rochester Medical Group,Rochester Hills,15000
+other,Henry Ford Lab New Center One,Detroit,15000
+other,Mclaren Flint Dba Mclaren Fenton,Fenton,14800
+hospital,Trinity Health Livingston,Brighton,14769
+office,"Mid Michigan Pain Specialty, Pc",Clinton Township,14400
+office,Saginaw Valley Medical Center,Saginaw,14220
+office,Fairview Pathology,Dearborn,14203
+office,Premier Diagnostics,Rochester Hills,14000
+other,Henry Ford Hematology Oncology Pathology,Novi,13000
+other,University Of Michigan Health-West,Wyoming,12900
+office,Together Women'S Health,Clinton Township,12600
+office,Belleville Health Care Pc,Belleville,12500
+other,"Octapharma Plasma, Inc",St Clair Shores,12354
+office,West Michigan Dermatology,Rockford,12040
+office,"S L Husain Hamzavi Md, Pc",Clinton Township,12000
+other,Munising Memorial Hospital,Munising,11877
+office,Associates In Family Practice Pllc,Sterling Heights,11670
+office,"Troy Gastroenterology, Pc",Troy,11136
+other,"Biomat Usa, Inc",Flint,11000
+independent,Fred M Novice Md Dermpath Lab,Bloomfield Hills,10967
+other,South Oakland County Health Division Laboratory,Southfield,10271
+office,Flint Gastroenterology Associates,Grand Blanc,10250
+independent,Strata Oncology Inc,Ann Arbor,10001
+office,Yu Pathology,Troy,10000
+office,Karmanos Cancer Institute - Lapeer,Lapeer,10000
+office,Springfield Urgent Care,White Lake,10000
+independent,Western Slope Laboratory,Troy,10000
+office,"Neurosurgery And Spine Care, Pllc",Clinton Township,10000
+independent,"Cta Oral Pathology Consultants Of Michigan, Pllc",Ann Arbor,10000
+independent,Integrity Health Lab Llc,Madison Heights,10000
+other,Comprehensive Care Services,Plymouth,10000
+hospital,Karmanos Cancer  Institute,Detroit,9999
+office,West Michigan Dermatology,Grandville,9853
+office,Jaro Company Llc,Rochester Hills,9357
+office,Mclaren Flint Karmanos Cancer Center,Flint,9100
+other,Henry Ford Hematology Oncology Pathology Lab,Southfield,9000
+office,"West Michigan Rehab, Pllc",Grand Rapids,9000
+other,Yale Va Clinic,Yale,8700
+other,Pontiac Cboc,Pontiac,8700
+office,"Gastrointestinal Specialists, P C Laboratory",Troy,8665
+office,Gago Center For Fertility,Brighton,8558
+other,Henry Ford Laboratory Medical Genetics,Detroit,8538
+office,"A M D Urgent Medical Care, P L L C",Clio,8500
+other,Henry Ford Hematology Oncology Pathology,Warren,8463
+office,"Endoscopic Solutions, Pc",Oxford,8400
+office,Sterling Physicians,Sterling Heights,8400
+office,"Derm Institute Of West Michigan, The",Caledonia,8200
+office,Beverly Hills Pediatrics,Bingham Farms,8133
+other,Medical Center Pediatrics Pllc,Bingham Farms,8100
+office,Mid Michigan Pain Management,Flint,8000
+other,"Ivf Laboratories Of Grand Rapids, Llc",Grand Rapids,8000
+independent,"Unilab, Inc",Troy,8000
+independent,"Lynx Dx, Inc",Ann Arbor,8000
+office,Miu Pathology Lab,Saint Clair Shores,7800
+other,Lac Vieux Desert Health Clinic,Watersmeet,7528
+office,Great Lakes Bay Region Dow Family Health Center,Midland,7500
+office,Midwest Center For Dermatology & Pathology,Warren,7450
+office,Beverly Hills Pediatrics,Sterling Heights,7401
+office,Michigan Healthcare Professionals P C,Garden City,7302
+other,"Henry Ford, Ford Rd Laboratory",Dearborn,7132
+office,Ivf Michigan & Ohio Fertility Centers,Grand Rapids,7000
+independent,Pinnacle Gi Lab Llc,Troy,7000
+office,Medical Center Pediatrics,West Bloomfield,6880
+office,Cadillac Family Physicians,Cadillac,6500
+office,Brentwood Pediatrics,Livonia,6280
+office,University Of Michigan Health Center For,Bloomfield Hills,6200
+other,Henry Ford Health Center,Rochester Hills,6000
+independent,"Bioprecision Laboratories, Inc",Farmington,6000
+other,Mymichigan Health Medical Center Dermatologic,Midland,6000
+office,Blue Water Urgent Care Marysville,Marysville,6000
+office,G I Medicine Associates Pc,Saint Clair Shores,5800
+other,Henry Ford Laboratory Bloomfield Twp,Bloomfield Township,5650
+office,"Robert Levy, Md",Dearborn,5640
+hospital,Southeast Michigan Surgical Hospital Llc,Warren,5500
+other,Henry Ford Medical Center Detroit,Detroit,5400
+office,University Of Michigan Center For Reproductive,Ann Arbor,5400
+office,Wayne Health - Canfield And Tolan Park,Detroit,5220
+hospital,Um Health-Sparrow Lansing,Lansing,5200
+office,Southwest Michigan Dermatology,Grand Rapids,5150
+office,Family Care Physicians,Novi,5112
+office,Pediatric Associates Of Dearborn,Dearborn,5040
+office,"Primary Care Center, Pllc",Southgate,5000
+independent,Alpha Medical Laboratory Llc,Farmington Hills,5000
+office,Derbala Institute For Reproductive Immunology,Harper Woods,5000
+office,Bloom Pediatrics,Southfield,5000
+office,Michigan Neurology And Spine Center Lab,Port Huron,5000
+independent,D B Labs Llc,Madison Heights,5000
+independent,Anha Lab,Troy,5000
+office,Wsu - Dermatology,Monroe,5000
+independent,"Biogenetics Laboratories, Inc",Southfield,5000
+independent,Northvale Llc,Okemos,5000
+office,Ivf Michigan Fertility Centers,Bloomfield Hills,5000
+office,South Oakland Gastroenterology,Farmington Hills,5000
+office,University Health Center,Marquette,4836
+other,Sinai Grace Hospital,Detroit,4800
+office,Premier Histology,Rochester Hills,4628
+hospital,Henry Ford Center For Reproductive Medicine,Troy,4596
+office,Hematology Oncology Consultants,Clarkston,4500
+office,Amg Medical Pllc,Lansing,4431
+hospital,Vhs University Laboratories Inc,Detroit,4400
+office,Monroe Pediatrics Pllc,Monroe,4374
+other,Mymichigan Medical Center Town Centre Lab,Saginaw,4300
+office,Wolverine Dermatology,Wyoming,4240
+office,Consultants In Arthritis & Allied Cond,Flint,4150
+independent,"Yourpathologist, Pllc",Bloomfield Hills,4150
+office,Dermatology Associates Of Macomb - Oakland Pc,Novi,4075
+office,Kevin J Gaffney Md Pc,Flint,4000
+office,Adams Medical Center,Dearborn Heights,4000
+office,Somerset Skin Centre,Troy,3940
+office,Bloom Pediatrics,Birmingham,3854
+other,Kalamazoo County Health And Community Services,Kalamazoo,3800
+office,"David A Wiese, Phd, Md Laboratory",Grand Rapids,3750
+office,Academic Dermatology & Cosmetic Surgery Center,Shelby Township,3731
+office,Midwest Skin Cancer Surgery Center,Clinton Township,3500
+other,Ddx Foundation - Oakland University Dhc,Rochester Hills,3500
+other,Henry Ford Cancer Institute Downriver,Brownstown,3500
+office,"Northeast Pediatrics Assoc, Pc",Rochester Hills,3500
+other,Michigan Healthcare Professionals Pc,Royal Oak,3500
+other,"Ppsmg Urgent Medical Care, Pllc",Swartz Creek,3500
+office,University Of Michigan Health West Dermatology -,Grandville,3481
+office,Warren Gastroenterology,Warren,3387
+other,Marquette General Hospital Upper Peninsula,Marquette,3380
+other,Saginaw County Health Department,Saginaw,3296
+other,University Of Michigan Health-West,Grand Rapids,3200
+hospital,Aspirus Keweenaw Hospital,Laurium,3183
+office,"North American Laboratories, Llc",Bingham Farms,3120
+office,"Rightcare Clinic, P C",Grand Rapids,3000
+office,Comprehensive Spine & Joints,Lathrup Village,3000
+independent,Great Lakes Foot & Ankle,Chesterfield,3000
+office,Michigan Center For Fertility,Warren,3000
+independent,K C Pathology Laboratory,Sterling Heights,3000
+independent,Vktr Labs Llc,Detroit,3000
+office,"Wook Kim, Md, Pc",Southfield,3000
+office,Corewell Health Farmington Hills Hosp Hem &,Troy,2952
+other,"American National Red Cross, Lansing, Mi, The",Lansing,2831
+other,Corewell Health Cardiovascular Services,Grand Rapids,2820
+office,West Michigan Dermatology,Holland,2791
+office,"Modern Dermatology, Pllc",Rochester,2750
+hospital,Vibra Hospital Of Se Michigan - Taylor,Taylor,2570
+office,Gago Center For Fertility (Lansing),Lansing,2553
+other,Henry Ford Laboratory Troy,Troy,2500
+other,"Versiti Blood Health, Inc",Grand Rapids,2500
+other,"Pic Indiana, Pc Dba Wellnow Urgent Care",Kalamazoo,2458
+office,Hazel Park Primary Care,Hazel Park,2400
+independent,United Lab Rx Llc,Bingham Farms,2400
+other,Emergent Health Partners,Ann Arbor,2350
+office,Edgewood Center Pediatrics,Commerce Twp,2263
+independent,Beacon Skin And Surgeries,Rochester Hills,2202
+other,Oscoda Outpatient Clinic,Oscoda,2200
+office,Livonia Dermatology,Livonia,2167
+office,Southwest Michigan Dermatology,Portage,2085
+independent,Immunohematology & Serology Lab,East Lansing,2020
+office,Imlay City Family Practice,Imlay City,2000
+independent,Prism Lab Llc,Walled Lake,2000
+office,Tma Sports Medicine Pllc,Troy,2000
+office,Vso Wellness Pllc,Brighton,2000
+other,Um School Of Dentistry-Oral Pathology Biopsy Serv,Ann Arbor,2000
+office,Vso Wellness Dba Gameday Men'S Health Plymouth,Plymouth,2000
+office,Md Spine And Health Center,Warren,2000
+independent,Phadia Immunology Reference Laboratory,Portage,2000
+office,Dermatology Center Of Rochester Hills,Rochester Hills,2000
+other,"Octapharma Plasma, Inc",Kentwood,1999
+independent,Veres Diagnostics,Sterling Heights,1900
+office,Trinity Health Iha Medical Group Dermatology,Ypsilanti,1900
+office,Advanced Dermatology Of Michigan,Petoskey,1800
+office,Southfield Pediatrics West,Novi,1800
+office,Merrillwood Pediatrics Pc,Royal Oak,1800
+office,Kidz Care Clinic,Chesterfield Township,1760
+office,Anderson Medical Services P C,Southfield,1750
+office,Macomb Physicians Group Pllc,Sterling Heights,1700
+office,Michigan Center For Fertility & Women'S Health,Bloomfield Hills,1700
+office,Darius J Karimipour Md Pc,Bloomfield Hills,1685
+other,Oakland County Health Division North Clinic Lab,Pontiac,1680
+office,"Forefront Dermatology, S C",Grand Rapids,1600
+office,Advanced Dermatology Of Michigan,Wyandotte,1580
+office,"Skin Cancer And Dermatology Center, The",Traverse City,1560
+other,Cardiac & Vascular Consultants Of,Traverse City,1560
+office,Consulting Urology Associates,Okemos,1550
+other,Piquette Street Va Clinic,Detroit,1550
+office,Clarkston Dermatology,Clarkston,1530
+office,Dermatology & Skin Surgery Center,Jackson,1520
+office,Georgetown Dermatologists Pc,Sterling Heights,1501
+other,Kellogg Eye Center,Ann Arbor,1500
+other,Chcc Grand Rapids Llc,Grand Rapids,1500
+other,Henry Ford Taylor Laboratory,Taylor,1500
+other,Saginaw County Health Department,Saginaw,1500
+office,Rochester Skin Cancer Center,Rochester Hills,1500
+office,Pinnacle Dermatology,Flint,1500
+office,Dermatology & Skin Surgery Center,Battle Creek,1420
+independent,Spartan Genetix Llc,Plymouth,1400
+office,Northwestern Michigan Dermatology,Traverse City,1369
+office,Holland Dermatology,Holland,1320
+office,Center For Skin Surgery Associated Derm - Novi,Novi,1312
+office,"Forefront Dermatology, S C Dba Lakeshore",Norton Shores,1300
+office,Dermatology Specialists Of Canton,Canton,1290
+other,Col Demas T Craw Cboc,Traverse City,1280
+hospital,Vibra Hospital Se Michigan - Dmc,Detroit,1272
+other,Va Ann Arbor Healthcare Systems Canton Cboc,Canton,1252
+other,Mclaren Macomb Harrington Mob,Clinton Township,1200
+other,Hamzavi Derm Path Bloomfield Satellite,Bloomfield Hills,1200
+office,Bloom Pediatrics,Bloomfield Hills,1200
+office,Corewell Health W Beaumont Univ Hosp,Royal Oak,1192
+office,Messenger And Sons Dermatology Pllc,Mount Pleasant,1185
+hospital,Um Health-Sparrow,Lansing,1160
+other,Van Andel Institute Core Technologies And Services,Grand Rapids,1150
+hospital,"Select Specialty Hospital - Macomb County, Inc",Mount Clemens,1116
+other,East Ann Arbor Surgery Center,Ann Arbor,1100
+independent,Great Lakes Medical Laboratories Inc,Dearborn,1011
+office,Gameday Men'S Health - Rochester,Rochester,1000
+other,Lmas Regional Laboratory,Newberry,1000
+independent,Trucore Diagnostic Labs,Troy,1000
+office,Ark Medical Group,Southfield,1000
+office,"Ivf Michigan, Pc",Dearborn,1000
+office,Arbor Park Reproductive Lab/Ivf Michigan,Ypsilanti,1000
+other,Detroit Valor Center,Detroit,1000
+independent,Accura Diagnostics Inc,Warren,1000
+office,West Ann Arbor Health Center,Ann Arbor,1000
+independent,Prime Cores Inc,Dearborn Heights,1000
+independent,Future Path Labortory Inc,Southfield,1000
+independent,Michigan Health Clinics,Saginaw,1000
+independent,Mi Genetic Sequencing Labs Inc,Southfield,1000
+office,Game Day Men'S Health - North Grand Rapids,Grand Rapids,1000
+office,Gameday Men'S Health - Bloomfield,Bloomfield Hills,1000
+office,Michigan Healthcare Professionals Urology,Lapeer,1000
+office,Atlas Medical Group,Troy,1000
+other,Integrated Research Diagnostics,Detroit,1000
+independent,Beacon Skin & Surgeries - Livonia,Livonia,1000
+independent,Stumph Laboratory,Byron Center,1000
+office,V Dermatology,Cadillac,975
+office,V Dermatology,Traverse City,960
+office,98 Point 6 Emergicenter,Lansing,904
+independent,Wsu Infectious Disease Laboratory,Detroit,885
+independent,Laboratory Corporation Of America,East Jordan,876
+office,West Bloomfield Dermatology And Mohs Surgery,West Bloomfield,864
+other,Bronson Methodist Mobile Point Of Care,Kalamazoo,836
+office,Ganger Dermatology,Ann Arbor,830
+office,Forefront Dermatology,East Lansing,825
+other,Henry Ford Laboratory Livonia,Livonia,800
+office,St Joseph Dermatology And Vein Clinic,Saint Joseph,800
+office,Hamzavi Dermatology,Fort Gratiot,800
+office,South Shore Women'S Health Care,St Joseph,746
+other,Gaylord Opc,Gaylord,700
+other,Clare Outpatient Clinic,Clare,700
+office,Pinnacle Dermatology,Okemos,700
+hospital,Uphs Marquette Cytogenetics & Molecular Lab,Marquette,700
+office,Pinnacle Dermatology,Lapeer,700
+other,Alpena Opc,Alpena,700
+office,Advanced Dermatology Of Michigan,Portage,700
+office,Forefront Dermatology S C,Marquette,636
+office,Dermatology Specialists Of Brighton,Brighton,630
+office,Advanced Dermatology  Of Michigan,Warren,610
+office,Dermatology Specialists Of Shelby,Shelby Township,606
+office,Grosse Pointe Dermatology,Grosse Pointe,604
+other,Henry Ford Jefferson Laboratory,St Clair Shores,600
+office,"Base Dermatology, Pc",Royal Oak,598
+other,Mackinac Island Medical Center,Mackinac Island,570
+other,Jackson Cboc,Michigan Center,560
+other,Trinity Health Medical Center - Schoolcraft Campus,Livonia,550
+office,Pinnacle Dermatology,Livonia,550
+other,Flint Cboc,Flint,550
+office,Center For Skin Surgery By,Farmington Hills,540
+office,"Jona K Gill, Md, Pc",Chelsea,520
+office,Tcf Mens Wellness Service Pllc,Southfield,500
+office,Summit Dermatology Pllc,Southgate,500
+office,Straits Area Dermatology Center Plc,Cheboygan,500
+office,Pinnacle Dermatology,Rochester Hills,500
+other,Amd Urgent Care Fenton,Fenton,500
+other,Platinum Management Llc,Dearborn,500
+other,Amd Urgent Care Davison,Davison,500
+office,Dermatology Specialists Of Grand Rapids Pllc,Grand Rapids,500
+office,Art Of Dermatology,Berkley,500
+office,Midwest Dermatology Institute,Battle Creek,500
+office,Pinnacle Dermatology,Grand Blanc,500
+office,Brent M Boyce Md Pc,Bay City,500
+hospital,Midwest Skin Cancer Surgery Center St Joseph Mercy,Ypsilanti,500
+office,"Art Of Dermatology, Pllc",Clinton Township,500
+office,Game Day Men'S Health Livonia,Livonia,500
+other,Henry Ford Laboratory Woodhaven,Woodhaven,500
+office,Dermatology Specialists Of Dexter,Dexter,500
+office,M H Al-Midani Md,Burton,450
+office,Zarka Dermatology,Lapeer,450
+office,Forefront Dermatology,Kalamazoo,440
+office,Skin Lab By Dr Yousif Pllc,Troy,420
+office,Advanced Dermatology Of Michigan,Bloomfield Hills,410
+hospital,Cardiopulmonary Laboratory,Three Rivers,400
+office,Hamzavi Derm Path,Grosse Pointe,400
+office,Pinnacle Dermatology,Brighton,400
+office,Dermatology Institute Of Detroit,Dearborn,400
+other,Henry Ford Royal Oak Laboratory,Royal Oak,400
+independent,Histology Associates,Garden City,400
+other,Va Ann Arbor Hcs - Green Road Opc,Ann Arbor,368
+office,H2 Dermatology,Saginaw,365
+office,"Andrology Laboratory (Ivf Michigan, Pc)",Saginaw,362
+office,Lakeshore Dermatology A Forefront Practice,Walker,350
+office,Forefront Dermatology S C,Ann Arbor,320
+office,Tru North Dermatology,Manistee,315
+other,Umh - Sparrow Mobile Laboratory,Lansing,300
+office,Southwest Michigan Dermatology,Saint Joseph,300
+independent,Michigan Reproductive Labs Pc,Livonia,300
+office,Pinnacle Dermatology,Ann Arbor,300
+office,Concierge Dermatology & Skin Surgery Center,Marquette,300
+office,Dermatology & Skin Surgery Center,St Joseph,300
+office,Kouba Dermatology Mohs Lab - Adrian,Adrian,300
+independent,Laboratory Corporation Of America,Bellaire,286
+office,Abbasi Dermatology,Woodhaven,280
+office,Farmington Dermatologists,Farmington,266
+office,Jennifer Caudill Md Pllc,Clarkston,263
+office,Advanced Dermatology Of Michigan,Traverse City,260
+office,Oakland Hills Dermatology,Auburn Hills,260
+other,Ch Wb Univ Hosp Lab - 6900 Orchard Lake,West Bloomfield,250
+hospital,Henry Ford Infectious Disease Laboratory,Detroit,250
+office,Metabolism Endocrinology And Diabetes (Mend),Ann Arbor,250
+office,"Steven J Hunt, Md",Iron Mountain,230
+office,Hamzavi Dermatology Suite 1,Clinton Township,210
+office,Lake Michigan Dermatology Pllc,Holland,200
+office,Legacy Dermatology Group,Highland,200
+office,Midwest Dermatology Institute,Okemos,200
+office,Legacy Dermatology Group,Waterford,200
+other,Grand Rapids Health Care For Homeless Veterans Ser,Grand Rapids,200
+office,Michigan Center For Fertility & Womens Health,Plymouth,150
+office,New Dermatology Group Ltd,Iron Mountain,150
+office,Corewell Health - Pulmonary,Grand Rapids,150
+other,Lansing Cboc,Lansing,132
+office,Midwest Dermatology Institute Pllc,Portage,130
+office,Northwest Dermatology Group Pc,Bingham Farms,130
+office,Apollo Dermatology,Rochester Hills,120
+other,Grayling Va Outpatient Clinic,Grayling,112
+other,Bad Axe Va Outpatient Clinic,Bad Axe,100
+office,Dermatology Specialists Of Rochester Hills,Rochester Hills,100
+independent,Dally Diagnostics Inc,Dearborn Heights,100
+office,Dermatology & Cosmetic Center Pllc,Flint,100
+office,Eastside Dermatology,New Baltimore,100
+other,Sinai Grace Hospital Asc Berry Surgery Center,Farmington Hills,100
+other,Henry Ford Health Special Pathogens Unit,Detroit,100
+office,Advanced Dermatology Of Michigan,Lansing,100
+office,Holland Hospital Medical Group,Holland,100
+other,Cadillac Va Opc,Cadillac,100
+other,Indian River Va Clinic,Indian River,100
+independent,Beacon Skin & Surgeries,Novi,96
+office,A Comprehensive Dermatology Center,Troy,95
+office,"Base Of The Bays Dermatology, Pc",Williamsburg,93
+office,Gago Center For Fertility,Ann Arbor,87
+office,Mi Skin Center Pllc,Northville,77
+office,Lighthouse Dermatology And Skin Cancer Specialists,Saint Clair Shores,75
+other,Grand Traverse Va Clinic,Traverse City,50
+office,"Healthy Skin, Pllc",Bloomfield Hills,43
+other,Benton Harbor Cboc,Benton Harbor,40
+other,Downriver Va Clinic,Trenton,30
+office,Decker Dermatology & Mohs Surgery,Grosse Pointe,25
+other,Muskegon Va Cboc,Muskegon,22
+other,Va Medical Center Manistique Outreach Clinic,Manistique,15
+other,Va Ann Arbor Healthcare System Adrian Cboc,Adrian,14
+other,Va Ann Arbor Healthcare System Howell Cboc,Howell,14
+other,Southfield Va Clinic,Southfield,10
+other,Henry Ford Farmington Rd Laboratory,West Bloomfield,10
+other,Ironwood Cboc,Ironwood,5
+other,Hancock Cboc,Hancock,5
+other,Menominee Cboc,Menominee,5
+other,Marquette Cboc,Marquette,5
+other,Sault Saint Marie Cboc,Sault Sainte Marie,5
+other,"Infusion Associates, Pllc",Traverse City,4
+other,Dearborn Surgery Center,Dearborn,3
+other,Lake Huron Medical Center - North Campus,Fort Gratiot,3
