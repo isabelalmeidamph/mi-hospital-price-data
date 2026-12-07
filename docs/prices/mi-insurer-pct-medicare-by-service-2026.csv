@@ -1,0 +1,111 @@
+code,insurer,hospitals,median_pct_of_medicare
+291,Aetna,32,159.0
+291,BCBS of Michigan,54,203.0
+291,Blue Care Network,36,208.0
+291,Cigna,13,139.0
+291,HAP,29,134.0
+291,Priority Health,50,154.0
+291,UnitedHealthcare,21,146.0
+45378,Aetna,26,66.0
+45378,BCBS of Michigan,51,94.0
+45378,Blue Care Network,34,102.0
+45378,Cigna,13,110.0
+45378,HAP,36,50.0
+45378,McLaren Health Plan,17,38.0
+45378,Priority Health,53,110.0
+45378,UnitedHealthcare,25,46.0
+45378,University of Michigan Health Plan,20,53.0
+470,Aetna,33,159.0
+470,BCBS of Michigan,55,218.0
+470,Blue Care Network,37,220.0
+470,Cigna,13,125.0
+470,HAP,30,134.0
+470,Priority Health,51,146.0
+470,UnitedHealthcare,21,145.0
+470,University of Michigan Health Plan,8,152.0
+70450,Aetna,55,827.0
+70450,BCBS of Michigan,61,158.0
+70450,Blue Care Network,40,160.0
+70450,Cigna,24,685.0
+70450,HAP,50,303.0
+70450,McLaren Health Plan,36,801.0
+70450,Priority Health,73,405.0
+70450,UnitedHealthcare,52,1110.0
+70450,University of Michigan Health Plan,17,978.0
+70551,Aetna,54,602.0
+70551,BCBS of Michigan,61,135.0
+70551,Blue Care Network,40,134.0
+70551,Cigna,24,552.0
+70551,HAP,50,365.0
+70551,McLaren Health Plan,33,617.0
+70551,Priority Health,73,406.0
+70551,UnitedHealthcare,51,784.0
+70551,University of Michigan Health Plan,17,552.0
+71046,Aetna,57,158.0
+71046,BCBS of Michigan,65,70.0
+71046,Blue Care Network,43,73.0
+71046,Cigna,24,140.0
+71046,HAP,50,131.0
+71046,McLaren Health Plan,36,159.0
+71046,Priority Health,69,123.0
+71046,UnitedHealthcare,53,237.0
+71046,University of Michigan Health Plan,17,134.0
+72148,Aetna,55,592.0
+72148,BCBS of Michigan,61,129.0
+72148,Blue Care Network,40,128.0
+72148,Cigna,24,620.0
+72148,HAP,50,317.0
+72148,McLaren Health Plan,35,614.0
+72148,Priority Health,72,359.0
+72148,UnitedHealthcare,51,826.0
+72148,University of Michigan Health Plan,17,591.0
+74177,Aetna,56,508.0
+74177,BCBS of Michigan,62,152.0
+74177,Blue Care Network,41,155.0
+74177,Cigna,23,626.0
+74177,HAP,50,213.0
+74177,McLaren Health Plan,36,595.0
+74177,Priority Health,64,433.0
+74177,UnitedHealthcare,52,689.0
+74177,University of Michigan Health Plan,17,481.0
+76700,Aetna,57,463.0
+76700,BCBS of Michigan,63,182.0
+76700,Blue Care Network,41,182.0
+76700,Cigna,25,423.0
+76700,HAP,50,233.0
+76700,McLaren Health Plan,34,480.0
+76700,Priority Health,75,328.0
+76700,UnitedHealthcare,53,603.0
+76700,University of Michigan Health Plan,17,534.0
+788,Aetna,31,144.0
+788,BCBS of Michigan,53,175.0
+788,Blue Care Network,35,177.0
+788,Cigna,14,117.0
+788,HAP,29,141.0
+788,Priority Health,49,138.0
+788,UnitedHealthcare,21,148.0
+807,Aetna,31,139.0
+807,BCBS of Michigan,53,136.0
+807,Blue Care Network,35,137.0
+807,Cigna,14,81.0
+807,HAP,29,130.0
+807,Priority Health,49,117.0
+807,UnitedHealthcare,21,154.0
+99283,Aetna,54,215.0
+99283,BCBS of Michigan,63,133.0
+99283,Blue Care Network,44,147.0
+99283,Cigna,24,182.0
+99283,HAP,49,171.0
+99283,McLaren Health Plan,35,158.0
+99283,Priority Health,66,174.0
+99283,UnitedHealthcare,49,210.0
+99283,University of Michigan Health Plan,24,59.0
+99284,Aetna,54,247.0
+99284,BCBS of Michigan,62,148.0
+99284,Blue Care Network,44,159.0
+99284,Cigna,24,187.0
+99284,HAP,49,186.0
+99284,McLaren Health Plan,35,176.0
+99284,Priority Health,66,180.0
+99284,UnitedHealthcare,49,231.0
+99284,University of Michigan Health Plan,24,66.0
