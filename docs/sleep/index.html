@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michigan CPAP and Sleep Apnea Prices, 2026 | Michigan Hospital Price Transparency Project</title>
+<meta name="description" content="One in eight adults has sleep apnea. What Michigan pays to rent a CPAP machine, replace masks and supplies, and run a sleep study: Medicare, Medicaid, Blue Cross, Priority Health and hospital prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+
+:root{color-scheme:light dark;
+--bg:#f6f8ee;--card:#e3edcf;--panel:#fbfcf6;--ink:#1c2a1e;--muted:#4f5e4f;--line:#d6e2c0;--neg:#a9b79c;
+--lime:#9fd62a;--pink:#ff8cc1;--pinktext:#b8165c;--mark:#ffc9e0;--marktext:#1c2a1e;--mark2:#e4f7a8;--link:#2f7d4a;--hosp:#55654f}
+@media (prefers-color-scheme:dark){:root{
+--bg:#121a13;--card:#1e2a1f;--panel:#172118;--ink:#eef3e6;--muted:#b3bfa9;--line:#2f3d2f;--neg:#617260;
+--lime:#b7e64a;--pink:#ff8cc1;--pinktext:#ff9ccb;--mark:#ff8cc1;--marktext:#25101b;--mark2:#b7e64a;--link:#b7e64a;--hosp:#9aab90}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5;font-size:16px}
+main{max-width:1040px;margin:0 auto;padding:28px 20px 48px}
+a{color:var(--link)}
+.site-top{font-size:14px;color:var(--muted);margin:0 0 20px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--marktext);background:var(--mark2);border-radius:999px;padding:4px 10px;margin-bottom:10px}
+h1{margin:0 0 10px;font-size:clamp(28px,4.2vw,40px);font-weight:700;line-height:1.15;letter-spacing:-.015em}
+.hl{background:var(--mark);color:var(--marktext);padding:0 .22em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hl2{background:var(--mark2);color:var(--marktext);padding:0 .22em;border-radius:6px}
+.lede{font-size:18px;margin:0 0 6px;max-width:760px}
+.sub{font-size:14px;color:var(--muted);margin:0 0 24px;max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 32px}
+.stat{background:var(--card);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:28px;font-weight:700;line-height:1.2}
+.stat>span{font-size:14px;color:var(--muted)}
+section{margin:0 0 36px}
+h2{font-size:22px;font-weight:700;margin:0 0 4px;letter-spacing:-.01em}
+.note{font-size:14px;color:var(--muted);margin:0 0 14px;max-width:760px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+.pill{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;background:var(--panel);color:var(--ink);cursor:pointer;min-height:40px}
+.pill[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#1c2a1e;font-weight:600}
+select,input[type=search]{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);min-height:40px}
+.ladder{display:flex;flex-direction:column;gap:10px}
+.lrow{display:grid;grid-template-columns:minmax(150px,260px) minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.lrow .lab{color:var(--muted)}
+.lrow.key .lab{color:var(--ink);font-weight:600}
+.bar{display:flex;align-items:center;gap:8px;min-width:0}
+.bar i{display:block;height:20px;border-radius:5px;min-width:3px}
+.bar em{font-style:normal;white-space:nowrap}
+.lrow.key em{font-weight:700}
+.lsum{margin:16px 0 0;font-size:16px}
+.lnote{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:12px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:start}
+.map svg{width:100%;height:auto;display:block}
+.vbars{display:flex;flex-direction:column;gap:12px}
+.vb{font-size:14px}
+.vb .t{display:flex;justify-content:space-between;gap:8px}
+.vb .track{height:14px;background:var(--card);border-radius:5px;margin-top:4px;overflow:hidden}
+.vb .track i{display:block;height:100%;border-radius:5px}
+.acc{display:flex;flex-direction:column;gap:12px}
+.arow{display:grid;grid-template-columns:minmax(150px,280px) minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:14px}
+.arow .am{color:var(--muted);text-align:right;white-space:nowrap}
+.tblbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 12px}
+.tblbar label{font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.tablewrap{overflow:auto;max-height:620px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{position:sticky;top:0;background:var(--card);text-align:right;font-weight:600;padding:0;border-bottom:1px solid var(--line);vertical-align:bottom}
+th:nth-child(-n+2){text-align:left}
+th button{font:inherit;font-weight:600;color:var(--ink);background:none;border:0;padding:10px 12px;cursor:pointer;text-align:inherit;width:100%}
+td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+td:nth-child(2){text-align:left;white-space:normal;min-width:220px}
+td:first-child{text-align:left;color:var(--muted);font-variant-numeric:tabular-nums}
+td.q{color:var(--pinktext);font-weight:600}
+td.na{color:var(--muted)}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--card) 35%,transparent)}
+.count{font-size:13px;color:var(--muted)}
+details{border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-weight:600}
+details li{margin:0 0 6px;font-size:14px}
+.site-foot{margin-top:36px;font-size:13px;color:var(--muted)}
+@media (max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.lrow,.arow{grid-template-columns:1fr}.arow .am{text-align:left}}
+
+.lede,.sub,.note{max-width:none}
+.lede+.lede{margin-top:10px}
+.supgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.supq{width:100%;box-sizing:border-box;font:inherit;font-size:14px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin:0 0 12px}
+.suplist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 16px;max-height:340px;overflow:auto;font-size:14px;padding-right:4px}
+.suplist div{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line)}
+.suplist small{font-size:11px;color:var(--muted);white-space:nowrap}
+.suplist small b{font-weight:600;padding:1px 5px;border-radius:4px;background:var(--card);color:var(--ink);margin-left:3px}
+@media (max-width:760px){.supgrid{grid-template-columns:1fr}}
+.trk{display:block;flex:0 0 66%;height:20px;border-radius:5px;background:repeating-linear-gradient(135deg,var(--card) 0 6px,color-mix(in srgb,var(--card) 60%,var(--panel)) 6px 12px);outline:1px dashed var(--neg);outline-offset:-1px}
+.trk i{height:100%!important}
+.dbar{display:flex;flex-direction:column;gap:4px;min-width:0}
+.dbar div{display:flex;align-items:center;gap:8px}
+.dbar i{display:block;height:12px;border-radius:4px;min-width:3px}
+.dbar em{font-style:normal;font-size:13px;white-space:nowrap}
+.mlab b{display:block;font-weight:600;color:var(--ink)}
+.mlab small{display:block;font-size:12px;color:var(--muted)}
+#medsup .lrow{padding:5px 0;border-bottom:1px solid var(--line)}
+#medsup .stack em{font-size:13px}
+#medsup .lrow{grid-template-columns:minmax(200px,340px) minmax(0,1fr)}
+@media (max-width:760px){#medsup .lrow{grid-template-columns:1fr}}
+.rng{position:relative;height:22px;background:var(--card);border-radius:5px}
+.rng i{position:absolute;top:5px;height:12px;border-radius:4px}
+.rng b{position:absolute;top:1px;width:4px;height:20px;border-radius:2px;background:var(--ink);transform:translateX(-2px)}
+.srow{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr) 120px;gap:12px;align-items:center;font-size:14px}
+.srow .am{text-align:right;white-space:nowrap}
+.sgroup{display:flex;flex-direction:column;gap:8px;margin:0 0 18px}
+.sgroup h3{font-size:16px;margin:0 0 2px}
+.sgroup .sub2{font-size:13px;color:var(--muted);margin:0 0 4px}
+.axis{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr) 120px;gap:12px;font-size:12px;color:var(--muted)}
+.axis div{display:flex;justify-content:space-between}
+
+.stack{display:flex;align-items:center;gap:8px;min-width:0}
+.stack .seg{display:flex;height:22px;min-width:0}
+.stack .seg i{display:block;height:100%}
+.stack .seg i:first-child{border-radius:5px 0 0 5px}
+.stack .seg i:last-child{border-radius:0 5px 5px 0;margin-left:2px}
+.stack em{font-style:normal;white-space:nowrap}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st}
+.flow li{background:var(--card);border-radius:12px;padding:14px 14px 16px;font-size:14px;position:relative;counter-increment:st}
+.flow li::before{content:counter(st);display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:999px;background:var(--lime);color:#1c2a1e;font-weight:700;font-size:13px;margin-bottom:8px}
+.flow li b{display:block;font-size:15px;margin-bottom:4px}
+.outcomes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.oc{border-radius:12px;padding:14px;font-size:14px;border:2px solid var(--line);background:var(--panel)}
+.oc b{display:block;font-size:15px;margin-bottom:4px}
+.oc.pass{border-color:var(--lime)}
+.oc.fail{border-color:var(--pink)}
+.callout{margin-top:12px;border-radius:12px;padding:14px;font-size:14px;background:color-mix(in srgb,var(--mark) 45%,var(--panel))}
+.callout b{display:block;font-size:15px;margin-bottom:4px}
+@media (max-width:760px){.flow,.outcomes{grid-template-columns:1fr}}
+@media (max-width:760px){.srow,.axis{grid-template-columns:1fr}.srow .am{text-align:left}.axis span:first-child,.axis span:last-child{display:none}}
+</style>
+</head>
+<body>
+<main>
+<p class="site-top"><a href="../">Michigan Hospital Price Transparency Project</a> · Interactive dashboard</p>
+<noscript><p>This page needs JavaScript to draw its charts and table. The data are available as a <a href="mi-cpap-prices-by-payer-2026.csv">CSV file</a>.</p></noscript>
+<span class="tag">Sleep apnea</span>
+<h1 id="title"><span class="hl">One in eight</span> adults has sleep apnea. What does it cost to treat?</h1>
+<p class="lede">About 30 million U.S. adults have obstructive sleep apnea, and most (about 80%) don't know it. The standard treatment is a CPAP (continuous positive airway pressure) machine, usually rented month by month from a medical supply company, plus masks, cushions, tubing and filters replaced regularly for years. Medicare only rents; some insurers will pay to buy one outright. What each item costs depends on who is paying.</p>
+<p class="lede">Every insurer negotiates its own rates with suppliers. For the machine, Blue Cross pays about <span class="hl2">$41</span> a month, Priority Health about <span class="hl2">$53</span> and Michigan Medicaid <span class="hl2">$76</span>, while suppliers billed Medicare an average of <span class="hl">$152</span>.</p>
+<p class="sub">Medicare's 2026 equipment fee schedule, Michigan Medicaid's October 2026 fee schedule, insurer price files from Blue Cross Blue Shield of Michigan, Blue Care Network and Priority Health (December 2026), Medicare's 2024 equipment claims for Michigan, and Michigan hospital price files (November 2026).</p>
+<div class="cards" id="cards"></div>
+
+<section id="funnel-sec" aria-labelledby="funnel-h">
+<h2 id="funnel-h">From diagnosis to a machine that gets used</h2>
+<p class="note">A rough estimate for U.S. adults, combining several studies. Each bar's full track is the estimated 30 million U.S. adults with sleep apnea; the filled part is how many reach that step.</p>
+<div class="panel">
+<div class="ladder" id="funnel"></div>
+<p class="lnote">Sources: American Academy of Sleep Medicine (about 30 million with sleep apnea, 80% undiagnosed); National Sleep Foundation survey (nearly one-third of those diagnosed untreated); Cistulli and others, 2019, 2.6 million users in ResMed's device database (75% met Medicare's 90-day rule); the PROTEUS telemonitoring study, 2025 (up to half of patients stop within three years). Steps are rounded and combine different studies, so treat them as approximate.</p>
+<div class="legend"><span><i class="trk" style="flex:none;width:28px;height:12px"></i>All 30 million adults with sleep apnea</span><span><i style="background:var(--neg)"></i>Adults at each step</span><span><i style="background:var(--lime)"></i>Still using CPAP after three years</span></div>
+</div>
+</section>
+
+<section id="ladder-sec" aria-labelledby="ladder-h">
+<h2 id="ladder-h">One item, nine prices</h2>
+<p class="note">Pick an item. Machines are priced per month of rental; masks and supplies per item. Bars start at zero, so their lengths compare directly.</p>
+<div class="panel">
+<div class="pills" id="pills" role="group" aria-label="Choose an item"></div>
+<div class="ladder" id="ladder"></div>
+<p class="lsum" id="lsum" aria-live="polite"></p>
+<div class="legend"><span><i style="background:var(--neg)"></i>What a payer pays</span><span><i style="background:var(--pink)"></i>What suppliers billed Medicare</span></div>
+</div>
+</section>
+
+<section id="sup-sec" aria-labelledby="sup-h">
+<h2 id="sup-h">Who supplies the machines</h2>
+<p class="note">Insurers contract with home medical equipment companies to deliver and rent the machines. Blue Cross pays every contracted supplier the same rate. Priority Health pays national chains more.</p>
+<div class="supgrid" id="supcards"></div>
+<div class="panel">
+<input class="supq" id="supq" type="search" placeholder="Search for a supplier" aria-label="Search for a supplier">
+<p class="lnote" id="supcount" aria-live="polite" style="margin-top:0"></p>
+<div class="suplist" id="suplist"></div>
+<p class="lnote">BCBSM = Blue Cross Blue Shield of Michigan PPO; BCN = Blue Care Network HMO; Priority = Priority Health. These price files show who has a contract and at what rate, not how many patients each company serves. Priority Health's files also list CPAP rates for more than 300 hospitals, practices and clinics; we counted only home medical equipment companies.</p>
+</div>
+<div class="panel" style="margin-top:14px">
+<h3 style="font-size:16px;margin:0 0 4px">The biggest suppliers, by Medicare patients</h3>
+<p class="lnote" id="medsup-note" style="margin:0 0 12px"></p>
+<div class="ladder" id="medsup"></div>
+<p class="lnote" style="font-size:14px;color:var(--ink)">Billed is the supplier's list price, and <span class="hl">almost nobody pays it</span>. Medicare pays the allowed amount, and patients owe 20% of that if the supplier accepts Medicare's rate, as nearly all do.</p>
+<p class="lnote">Average per month of CPAP rental, Medicare, 2024. The percentage under each name is that company's share of all CPAP rental months Medicare paid to Michigan-based suppliers. Locations of the same company are combined. Out-of-state mail-order suppliers aren't included, and Medicare leaves out a supplier's item when it served fewer than 11 patients.</p>
+<div class="legend"><span><i style="background:var(--neg)"></i>Medicare allowed (what was paid)</span><span><i style="background:var(--pink)"></i>The rest of the billed list price</span></div>
+</div>
+</section>
+
+<section id="own-sec" aria-labelledby="own-h">
+<h2 id="own-h">Thirteen months to own the machine</h2>
+<p class="note">Medicare rents a CPAP machine for up to 13 months, then the patient owns it. Medicare pays its full rate for the first three months and 75% after that. Some insurers will also pay to buy one outright.</p>
+<div class="panel">
+<div class="ladder" id="own"></div>
+<p class="lnote">Medicaid and insurer totals are 13 times the posted monthly rate. Their files don't say whether the rate drops after a few months or how long rental lasts, so their real totals may be lower. A Medicare patient pays 20% of Medicare's amount after their deductible.</p>
+<div class="legend"><span><i style="background:var(--neg)"></i>13 months of rent</span><span><i style="background:var(--lime)"></i>Bought new</span><span><i style="background:var(--pink)"></i>13 months at the average amount suppliers billed Medicare</span></div>
+</div>
+</section>
+
+<section id="rules-sec" aria-labelledby="rules-h">
+<h2 id="rules-h">The rules for keeping the machine</h2>
+<p class="note">Medicare's path from diagnosis to owning a CPAP machine. Blue Cross Blue Shield of Michigan also requires proof of use and benefit before it keeps paying.</p>
+<div class="panel">
+<ol class="flow">
+<li><b>Doctor's visit</b>An in-person visit about sleep symptoms, before any test.</li>
+<li><b>Sleep test</b>A home test for most adults. A night in a sleep lab usually needs the insurer's approval first.</li>
+<li><b>Three-month trial</b>The machine reports nightly use. You need 4 or more hours a night on 21 of 30 nights in a row.</li>
+<li><b>Second doctor's visit</b>Between day 31 and day 91, the doctor reviews the machine's data and confirms it's helping.</li>
+</ol>
+<div class="outcomes">
+<div class="oc pass"><b>Meet the rule</b>Rental continues. After 13 months of payments, the machine is yours. Masks and supplies keep coming on a set schedule, as long as you keep using it.</div>
+<div class="oc fail"><b>Miss it (3 hours 59 minutes doesn't count)</b>Medicare stops paying. To try again you need another doctor's visit and a sleep study in a lab, the more expensive test. Otherwise the machine goes back.</div>
+</div>
+<div class="callout"><b>Change insurance mid-rental?</b>Insurers protect themselves when you switch <i>suppliers</i>: the new supplier only gets the months left. The insurer and supplier policies we reviewed don't protect you when you switch <i>insurers</i>. People entering Medicare start a new 13-month rental, and patients report suppliers restarting the count under a new plan, with a new deductible.</div>
+</div>
+</section>
+
+<section id="five-sec" aria-labelledby="five-h">
+<h2 id="five-h">Five years of CPAP: the machine is the small part</h2>
+<p class="note">The machine is paid off after 13 months. Replacement masks, cushions, filters and tubing keep coming on Medicare's schedule. Five years is also how long a machine is expected to last. Then the cycle starts again. Pick a mask type.</p>
+<div class="panel">
+<div class="pills" id="five-pills" role="group" aria-label="Choose a mask type"></div>
+<div class="ladder" id="five"></div>
+<p class="lsum" id="five-sum" aria-live="polite"></p>
+<p class="lnote" id="five-note"></p>
+<div class="legend"><span><i style="background:var(--neg)"></i>Machine, 13 months of rent</span><span><i style="background:var(--lime)"></i>Five years of supplies</span></div>
+</div>
+</section>
+
+<section id="study-sec" aria-labelledby="study-h">
+<h2 id="study-h">The sleep study comes first</h2>
+<p class="note">Before a CPAP machine, there's a sleep study: a home test, or a night in a hospital sleep lab. These are the hospital's prices for running the test. The doctor who reads it bills separately.</p>
+<div class="panel">
+<div class="axis" aria-hidden="true"><span></span><div id="axis"></div><span></span></div>
+<div id="studies"></div>
+<div class="legend"><span><i style="background:var(--neg)"></i>Commercial insurance, middle 80% of hospitals</span><span><i style="background:var(--lime)"></i>Cash price, middle 80% of hospitals</span><span><i style="background:var(--ink);width:4px"></i>Typical (median) hospital</span></div>
+</div>
+</section>
+
+<section id="who-sec" aria-labelledby="who-h">
+<h2 id="who-h">Who orders CPAP machines</h2>
+<p class="note" id="who-note"></p>
+<div class="panel"><div class="vbars" id="who"></div></div>
+</section>
+
+<section id="table-sec" aria-labelledby="table-h">
+<h2 id="table-h">Every item</h2>
+<p class="note">Michigan prices for CPAP and BiPAP (bilevel positive airway pressure) machines and supplies. Insurer columns are the median across suppliers. Click a column to sort.</p>
+<div class="tablewrap"><table id="tbl"><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div>
+</section>
+
+<details id="notes">
+<summary>About the data</summary>
+<ul>
+<li><b>Medicare:</b> the 2026 DMEPOS (durable medical equipment, prosthetics, orthotics and supplies) fee schedule, Michigan non-rural and rural columns, fourth quarter. The CPAP machine rate did not change during 2026. Michigan's former competitive bidding areas (Detroit, Flint, Grand Rapids) are within a few dollars of the non-rural rate.</li>
+<li><b>Medicaid:</b> Michigan Department of Health and Human Services fee schedule for medical suppliers, October 2026.</li>
+<li><b>Blue Cross Blue Shield of Michigan PPO (preferred provider organization) and Blue Care Network HMO (health maintenance organization):</b> the Northwood equipment network price files, published December 2026 under the federal Transparency in Coverage rule. Blue Cross routes home medical equipment through Northwood.</li>
+<li><b>Priority Health PPO and HMO:</b> Priority Health's in-network rate files, December 2026. Medians are across home medical equipment companies (Apria, Lincare, Health Care Solutions at Home, Great Lakes Medical Equipment, Great Lakes Home Health Services, Munson Home Services and Optimed Pharmacy). The files also list equipment rates for more than 300 hospitals, practices and clinics that don't typically rent out CPAP machines; those are left out.</li>
+<li><b>Billed and allowed, 2024:</b> Medicare's "Durable Medical Equipment, Devices &amp; Supplies by Referring Provider and Service" data for 2024, limited to Michigan doctors and other clinicians who ordered the item. Averages are weighted by the number of items or rental months. Medicare leaves out clinicians who ordered for fewer than 11 patients.</li>
+<li><b>Suppliers in Medicare:</b> Medicare's "Durable Medical Equipment, Devices &amp; Supplies by Supplier and Service" data for 2024, CPAP machine rentals (E0601) by suppliers located in Michigan. Averages are weighted by rental months.</li>
+<li><b>Assignment:</b> in Medicare monitoring data for 2015 and 2016, suppliers accepted Medicare's rate as full payment on 99.87% to 99.88% of medical equipment claims (Centers for Medicare &amp; Medicaid Services fact sheet, May 2016).</li>
+<li><b>Sleep studies:</b> each hospital's median posted commercial rate and its discounted cash price for the facility's part of the study, from Michigan hospital price files posted through November 2026. The ranges cover the middle 80% of hospitals.</li>
+<li><b>Rules:</b> Medicare's positive airway pressure (PAP) device coverage policy (Local Coverage Determination L33718) and its replacement schedule for supplies; Blue Cross Blue Shield of Michigan's CPAP medical policy; supplier-change rules from Premera Blue Cross and Neighborhood Health Plan of Rhode Island payment policies; Medicare contractor guidance for people entering Medicare with a machine.</li>
+<li><b>Five-year cost:</b> machine rental plus five years of supplies at the most frequent replacement Medicare allows. Five years is Medicare's "reasonable useful lifetime" for a CPAP machine and ResMed's stated lifespan; Medicare and most insurers cover a new machine after that. Billed amounts use the 2024 average billed per item.</li>
+<li><b>How common:</b> the American Academy of Sleep Medicine estimates obstructive sleep apnea affects about 12% of U.S. adults, nearly 30 million people, and that about 80% of cases are undiagnosed. Estimates using broader definitions run higher.</li>
+<li>These are contracted and posted rates. What a patient pays also depends on their deductible and coinsurance.</li>
+</ul>
+</details>
+<footer class="site-foot">
+<p>Part of the <a href="https://github.com/isabelalmeidamph/mi-hospital-price-data">Michigan Hospital Price Transparency Project</a>. Data: <a href="mi-cpap-prices-by-payer-2026.csv" download>mi-cpap-prices-by-payer-2026.csv</a> (one row per item) and <a href="mi-sleep-study-hospital-prices-2026.csv" download>mi-sleep-study-hospital-prices-2026.csv</a> (one row per sleep study) and <a href="mi-cpap-suppliers-medicare-2024.csv" download>mi-cpap-suppliers-medicare-2024.csv</a> (one row per supplier), described in <a href="https://github.com/isabelalmeidamph/mi-hospital-price-data/blob/main/docs/sleep/DATA.md">DATA.md</a>.</p>
+<p>© 2026 Isabel Pereira de Almeida, MPH. Licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Please credit "Isabel Pereira de Almeida, MPH, Michigan Hospital Price Transparency Project." Updated December 7, 2026.</p>
+</footer>
+</main>
+<script>
+const D = {"items": [{"code": "E0601", "modifier": "RR", "item": "CPAP machine, monthly rental", "medicare_fee_nonrural": 52.65, "medicare_fee_rural": 89.77, "medicaid_fee": 76.09, "bcbsm_ppo_median": 41.48, "bcbsm_ppo_min": 40.11, "bcbsm_ppo_max": 42.85, "bcn_hmo_median": 40.08, "bcn_hmo_min": 40.08, "bcn_hmo_max": 40.08, "priority_ppo_median": 53.26, "priority_ppo_min": 53.26, "priority_ppo_max": 53.26, "priority_hmo_median": 53.26, "priority_hmo_min": 53.26, "priority_hmo_max": 53.26, "medicare_2024_avg_billed": 151.58, "medicare_2024_avg_allowed": 46.67, "medicare_2024_units_mi": 110426}, {"code": "E0601", "modifier": "NU", "item": "CPAP machine, bought new", "medicare_fee_nonrural": null, "medicare_fee_rural": null, "medicaid_fee": null, "bcbsm_ppo_median": 490.88, "bcbsm_ppo_min": 490.88, "bcbsm_ppo_max": 490.88, "bcn_hmo_median": null, "bcn_hmo_min": null, "bcn_hmo_max": null, "priority_ppo_median": null, "priority_ppo_min": null, "priority_ppo_max": null, "priority_hmo_median": null, "priority_hmo_min": null, "priority_hmo_max": null, "medicare_2024_avg_billed": null, "medicare_2024_avg_allowed": null, "medicare_2024_units_mi": 0}, {"code": "E0562", "modifier": "RR", "item": "Heated humidifier, monthly rental", "medicare_fee_nonrural": 17.03, "medicare_fee_rural": 28.02, "medicaid_fee": 14.31, "bcbsm_ppo_median": 11.6, "bcbsm_ppo_min": 11.06, "bcbsm_ppo_max": 12.15, "bcn_hmo_median": 12.15, "bcn_hmo_min": 12.15, "bcn_hmo_max": 12.15, "priority_ppo_median": 10.02, "priority_ppo_min": 10.02, "priority_ppo_max": 10.02, "priority_hmo_median": 10.02, "priority_hmo_min": 10.02, "priority_hmo_max": 10.02, "medicare_2024_avg_billed": 52.39, "medicare_2024_avg_allowed": 18.86, "medicare_2024_units_mi": 31007}, {"code": "E0562", "modifier": "NU", "item": "Heated humidifier, bought new", "medicare_fee_nonrural": 170.34, "medicare_fee_rural": 280.29, "medicaid_fee": 143.06, "bcbsm_ppo_median": 165.19, "bcbsm_ppo_min": 157.95, "bcbsm_ppo_max": 172.43, "bcn_hmo_median": 145.8, "bcn_hmo_min": 145.8, "bcn_hmo_max": 145.8, "priority_ppo_median": 100.14, "priority_ppo_min": 100.14, "priority_ppo_max": 100.14, "priority_hmo_median": 100.14, "priority_hmo_min": 100.14, "priority_hmo_max": 100.14, "medicare_2024_avg_billed": 327.24, "medicare_2024_avg_allowed": 178.33, "medicare_2024_units_mi": 6041}, {"code": "A7030", "modifier": "NU", "item": "Full face mask", "medicare_fee_nonrural": 110.81, "medicare_fee_rural": 177.85, "medicaid_fee": 133.28, "bcbsm_ppo_median": 101.16, "bcbsm_ppo_min": 101.02, "bcbsm_ppo_max": 101.31, "bcn_hmo_median": 101.31, "bcn_hmo_min": 101.31, "bcn_hmo_max": 101.31, "priority_ppo_median": 93.3, "priority_ppo_min": 93.3, "priority_ppo_max": 133.28, "priority_hmo_median": 93.3, "priority_hmo_min": 93.3, "priority_hmo_max": 133.28, "medicare_2024_avg_billed": 250.34, "medicare_2024_avg_allowed": 118.69, "medicare_2024_units_mi": 43265}, {"code": "A7034", "modifier": "NU", "item": "Nasal mask", "medicare_fee_nonrural": 70.16, "medicare_fee_rural": 111.03, "medicaid_fee": 77.92, "bcbsm_ppo_median": 57.0, "bcbsm_ppo_min": 56.61, "bcbsm_ppo_max": 57.39, "bcn_hmo_median": 56.16, "bcn_hmo_min": 56.16, "bcn_hmo_max": 56.16, "priority_ppo_median": 54.54, "priority_ppo_min": 54.54, "priority_ppo_max": 77.92, "priority_hmo_median": 54.54, "priority_hmo_min": 54.54, "priority_hmo_max": 77.92, "medicare_2024_avg_billed": 160.12, "medicare_2024_avg_allowed": 74.32, "medicare_2024_units_mi": 47464}, {"code": "A7031", "modifier": "NU", "item": "Full face mask cushion", "medicare_fee_nonrural": 41.91, "medicare_fee_rural": 66.42, "medicaid_fee": 45.35, "bcbsm_ppo_median": 34.91, "bcbsm_ppo_min": 33.3, "bcbsm_ppo_max": 36.52, "bcn_hmo_median": 35.46, "bcn_hmo_min": 35.46, "bcn_hmo_max": 35.46, "priority_ppo_median": 43.13, "priority_ppo_min": 43.13, "priority_ppo_max": 61.62, "priority_hmo_median": 43.13, "priority_hmo_min": 43.13, "priority_hmo_max": 61.62, "medicare_2024_avg_billed": 106.44, "medicare_2024_avg_allowed": 45.11, "medicare_2024_units_mi": 96682}, {"code": "A7032", "modifier": "NU", "item": "Nasal cushion", "medicare_fee_nonrural": 23.09, "medicare_fee_rural": 38.07, "medicaid_fee": 28.63, "bcbsm_ppo_median": 19.37, "bcbsm_ppo_min": 19.23, "bcbsm_ppo_max": 19.51, "bcn_hmo_median": 19.08, "bcn_hmo_min": 19.08, "bcn_hmo_max": 19.08, "priority_ppo_median": 20.04, "priority_ppo_min": 20.04, "priority_ppo_max": 28.63, "priority_hmo_median": 20.04, "priority_hmo_min": 20.04, "priority_hmo_max": 28.63, "medicare_2024_avg_billed": 57.88, "medicare_2024_avg_allowed": 24.62, "medicare_2024_units_mi": 116297}, {"code": "A7033", "modifier": "NU", "item": "Nasal pillows", "medicare_fee_nonrural": 19.42, "medicare_fee_rural": 28.25, "medicaid_fee": 22.96, "bcbsm_ppo_median": 16.0, "bcbsm_ppo_min": 15.25, "bcbsm_ppo_max": 16.74, "bcn_hmo_median": 16.61, "bcn_hmo_min": 16.61, "bcn_hmo_max": 16.61, "priority_ppo_median": 16.07, "priority_ppo_min": 16.07, "priority_ppo_max": 22.96, "priority_hmo_median": 16.07, "priority_hmo_min": 16.07, "priority_hmo_max": 22.96, "medicare_2024_avg_billed": 42.55, "medicare_2024_avg_allowed": 20.21, "medicare_2024_units_mi": 80963}, {"code": "A7035", "modifier": "NU", "item": "Headgear", "medicare_fee_nonrural": 23.02, "medicare_fee_rural": 37.23, "medicaid_fee": 25.43, "bcbsm_ppo_median": 20.39, "bcbsm_ppo_min": 20.1, "bcbsm_ppo_max": 20.67, "bcn_hmo_median": 19.52, "bcn_hmo_min": 19.52, "bcn_hmo_max": 19.52, "priority_ppo_median": 24.57, "priority_ppo_min": 24.57, "priority_ppo_max": 35.1, "priority_hmo_median": 24.57, "priority_hmo_min": 24.57, "priority_hmo_max": 35.1, "medicare_2024_avg_billed": 51.2, "medicare_2024_avg_allowed": 24.97, "medicare_2024_units_mi": 55214}, {"code": "A7037", "modifier": "NU", "item": "Tubing", "medicare_fee_nonrural": 14.9, "medicare_fee_rural": 33.51, "medicaid_fee": 22.92, "bcbsm_ppo_median": 17.43, "bcbsm_ppo_min": 15.29, "bcbsm_ppo_max": 19.57, "bcn_hmo_median": 14.85, "bcn_hmo_min": 14.85, "bcn_hmo_max": 14.85, "priority_ppo_median": 25.2, "priority_ppo_min": 25.2, "priority_ppo_max": 36.0, "priority_hmo_median": 25.2, "priority_hmo_min": 25.2, "priority_hmo_max": 36.0, "medicare_2024_avg_billed": 58.24, "medicare_2024_avg_allowed": 17.26, "medicare_2024_units_mi": 18081}, {"code": "A4604", "modifier": "NU", "item": "Heated tubing", "medicare_fee_nonrural": 49.8, "medicare_fee_rural": 68.75, "medicaid_fee": null, "bcbsm_ppo_median": 42.63, "bcbsm_ppo_min": 41.89, "bcbsm_ppo_max": 43.37, "bcn_hmo_median": 41.55, "bcn_hmo_min": 41.55, "bcn_hmo_max": 41.55, "priority_ppo_median": 66.81, "priority_ppo_min": 66.81, "priority_ppo_max": 66.81, "priority_hmo_median": 66.81, "priority_hmo_min": 66.81, "priority_hmo_max": 66.81, "medicare_2024_avg_billed": 100.83, "medicare_2024_avg_allowed": 51.26, "medicare_2024_units_mi": 67605}, {"code": "A7038", "modifier": "NU", "item": "Disposable filter", "medicare_fee_nonrural": 2.6, "medicare_fee_rural": 4.28, "medicaid_fee": 2.92, "bcbsm_ppo_median": 2.36, "bcbsm_ppo_min": 2.27, "bcbsm_ppo_max": 2.44, "bcn_hmo_median": 2.2, "bcn_hmo_min": 2.2, "bcn_hmo_max": 2.2, "priority_ppo_median": 2.81, "priority_ppo_min": 2.81, "priority_ppo_max": 4.02, "priority_hmo_median": 2.81, "priority_hmo_min": 2.81, "priority_hmo_max": 4.02, "medicare_2024_avg_billed": 7.29, "medicare_2024_avg_allowed": 2.78, "medicare_2024_units_mi": 476011}, {"code": "A7046", "modifier": "NU", "item": "Humidifier water chamber", "medicare_fee_nonrural": 17.2, "medicare_fee_rural": 21.23, "medicaid_fee": 10.44, "bcbsm_ppo_median": 12.87, "bcbsm_ppo_min": 12.42, "bcbsm_ppo_max": 13.32, "bcn_hmo_median": 12.32, "bcn_hmo_min": 12.32, "bcn_hmo_max": 12.32, "priority_ppo_median": 7.31, "priority_ppo_min": 7.31, "priority_ppo_max": 10.44, "priority_hmo_median": 7.31, "priority_hmo_min": 7.31, "priority_hmo_max": 10.44, "medicare_2024_avg_billed": 33.16, "medicare_2024_avg_allowed": 17.64, "medicare_2024_units_mi": 34842}, {"code": "E0470", "modifier": "RR", "item": "BiPAP (bilevel) machine, monthly rental", "medicare_fee_nonrural": 136.67, "medicare_fee_rural": 208.36, "medicaid_fee": 183.61, "bcbsm_ppo_median": 95.84, "bcbsm_ppo_min": 95.27, "bcbsm_ppo_max": 96.4, "bcn_hmo_median": 95.27, "bcn_hmo_min": 95.27, "bcn_hmo_max": 95.27, "priority_ppo_median": 128.53, "priority_ppo_min": 128.53, "priority_ppo_max": 128.53, "priority_hmo_median": 128.53, "priority_hmo_min": 128.53, "priority_hmo_max": 128.53, "medicare_2024_avg_billed": 316.45, "medicare_2024_avg_allowed": 116.12, "medicare_2024_units_mi": 16160}], "studies": [{"code": "95810", "ncom": 99, "com": 2336.0, "com10": 804.0, "com90": 3756.0, "ncash": 102, "cash": 2996.0, "c10": 1113.0, "c90": 4814.0}, {"code": "95811", "ncom": 98, "com": 2635.0, "com10": 804.0, "com90": 4106.0, "ncash": 101, "cash": 3348.0, "c10": 1075.0, "c90": 6130.0}, {"code": "95800", "ncom": 70, "com": 412.0, "com10": 150.0, "com90": 586.0, "ncash": 72, "cash": 329.0, "c10": 202.0, "c90": 1369.0}, {"code": "95806", "ncom": 82, "com": 382.0, "com10": 155.0, "com90": 648.0, "ncash": 86, "cash": 517.0, "c10": 218.0, "c90": 942.0}, {"code": "G0399", "ncom": 59, "com": 365.0, "com10": 155.0, "com90": 662.0, "ncash": 49, "cash": 363.0, "c10": 173.0, "c90": 657.0}], "spec": [{"s": "Pulmonary Disease", "n": 32235}, {"s": "Nurse Practitioner", "n": 16777}, {"s": "Internal Medicine", "n": 13882}, {"s": "Physician Assistant", "n": 13851}, {"s": "Sleep Medicine", "n": 11057}, {"s": "Family Practice", "n": 8106}, {"s": "All other specialties", "n": 14518}], "nrefs": 1222, "suppliers": [{"n": "1 Natural Way, LLC", "s": ["bcbs"]}, {"n": "180 Medical, Inc.", "s": ["bcbs", "bcn"]}, {"n": "365 DME, Llc", "s": ["bcbs", "bcn"]}, {"n": "A Woman's Image, LLC", "s": ["bcbs", "bcn"]}, {"n": "A.M.S. Medical Supplies", "s": ["bcbs"]}, {"n": "ABC Home Medical Supply, Inc.", "s": ["bcbs"]}, {"n": "Able Orthopedics, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Ablenet, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Above And Beyond Orthopedics", "s": ["bcbs", "bcn"]}, {"n": "Access Medical, Llc.", "s": ["bcbs", "bcn"]}, {"n": "Action Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Active Brace And Limb", "s": ["bcbs", "bcn"]}, {"n": "Active Home Medical Supply", "s": ["bcbs", "bcn"]}, {"n": "Adapthealth Patient Care Solutions", "s": ["bcbs"]}, {"n": "Advanced Home Medical, Llc", "s": ["bcbs", "bcn"]}, {"n": "Advanced Medical Equipment", "s": ["bcbs"]}, {"n": "Advanced Medical Solutions", "s": ["bcbs", "bcn"]}, {"n": "Advanced Therapy Concepts, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Advent - Advicare Acquisition, Inc. (Respire Homecare Services)", "s": ["bcbs", "bcn"]}, {"n": "Aeroflow, Inc.", "s": ["bcbs"]}, {"n": "Affectrix", "s": ["bcbs", "bcn"]}, {"n": "Affiliated Knee Pain Specialists, Pllc", "s": ["bcbs", "bcn"]}, {"n": "Airway Oxygen, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Alere Home Monitoring, Inc.", "s": ["bcn"]}, {"n": "Alick's Home Medical Equipment, Inc", "s": ["bcbs", "bcn"]}, {"n": "All About Women", "s": ["bcbs", "bcn"]}, {"n": "All-Pro Medical Supply, Inc.", "s": ["bcbs", "bcn"]}, {"n": "American Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "American Medical Equipment, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Andersen Eye Prosthetics, Llc.", "s": ["bcn"]}, {"n": "Apothecary Home Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Apria Healthcare, LLC", "s": ["bcbs", "bcn", "ph"]}, {"n": "Arfstrom Pharmacy", "s": ["bcbs"]}, {"n": "Atos Medical", "s": ["bcn"]}, {"n": "Baby Love, Llc", "s": ["bcbs", "bcn"]}, {"n": "Baraga County Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Baranek & Kapa Prosthetics, LLC", "s": ["bcbs"]}, {"n": "Becker Orthopedic Appliance Company", "s": ["bcbs", "bcn"]}, {"n": "Befitting You, LLC", "s": ["bcbs", "bcn"]}, {"n": "Bel Regional Home Medical, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Best Medical Equipment, Inc.", "s": ["bcbs"]}, {"n": "Binson's Hospital Supplies, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Binson's Medical Equipment, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Biomatrix Orthopedics", "s": ["bcbs"]}, {"n": "Biomedical Design", "s": ["bcbs", "bcn"]}, {"n": "Biotab. Llc.", "s": ["bcbs", "bcn"]}, {"n": "Bioventus", "s": ["bcbs", "bcn"]}, {"n": "Bremer Prosthetic Design, Inc.", "s": ["bcbs"]}, {"n": "Bremer Prosthetics, Llc", "s": ["bcbs"]}, {"n": "Brown's Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Byram Healthcare Systems, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Cardionet, Llc", "s": ["bcn"]}, {"n": "Care Connection Plus", "s": ["bcn"]}, {"n": "Care One Medical Equipment And Supplies, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Carelinc Home Medical & Supply", "s": ["bcbs", "bcn"]}, {"n": "CashFlow Solutions, Llc", "s": ["bcbs", "bcn"]}, {"n": "Chawla Enterprises, Inc.", "s": ["bcn"]}, {"n": "Comfort Medical, Llc.", "s": ["bcbs", "bcn"]}, {"n": "Comfort Prosthetics And Orthotics", "s": ["bcbs", "bcn"]}, {"n": "Comfortably Yours, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Community Home Medical", "s": ["bcbs", "bcn"]}, {"n": "Crow Creek Therapeutics, LLC", "s": ["bcbs"]}, {"n": "Crownquest, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Darah Medical Equipment & Supplies, LLC", "s": ["bcbs"]}, {"n": "Dasco HME, Llc", "s": ["bcbs", "bcn"]}, {"n": "Dasco HME, Llc.", "s": ["bcbs"]}, {"n": "Dickinson Home Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Direct DME", "s": ["bcbs", "bcn"]}, {"n": "DJO, Llc", "s": ["bcbs", "bcn"]}, {"n": "Dr. Alfred Wroblewski (DBA Hand Therapy of Petoskey)", "s": ["bcn"]}, {"n": "Dynasplint Systems, Inc.", "s": ["bcbs", "bcn"]}, {"n": "EBI, LLC", "s": ["bcbs", "bcn"]}, {"n": "Edwards Health Care Services, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Ehardt's Pharmacy, Inc.", "s": ["bcbs"]}, {"n": "Electromed, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Emerge Prosthetic Arts, Llc", "s": ["bcbs", "bcn"]}, {"n": "Enos Home Oxygen Therapy & Medical Supply", "s": ["bcbs"]}, {"n": "Express Medical Equipment", "s": ["bcbs"]}, {"n": "Foot & Ankle Specialists of West Michigan", "s": ["bcn"]}, {"n": "Freedom Supplies, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Front Room Underfashions", "s": ["bcbs", "bcn"]}, {"n": "Galaxy Medical Products, Inc.", "s": ["bcbs"]}, {"n": "Genesys Orthotics & Prosthetics", "s": ["bcbs", "bcn"]}, {"n": "Gladwin Area Home Care, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Global Health Medical Devices, Inc", "s": ["bcbs", "bcn"]}, {"n": "Graymont Equipment Distribution, LLC", "s": ["bcbs"]}, {"n": "Great Lakes Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Great Lakes Orthopaedic Center, PC", "s": ["bcn"]}, {"n": "Great Lakes Prosthetics & Orthotics", "s": ["bcbs", "bcn"]}, {"n": "Hanger Prosthetics & Orthotics East, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Hanger Prosthetics & Orthotics, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Harbor Oxygen of Traverse City", "s": ["bcbs", "bcn"]}, {"n": "Health Care Solutions At Home", "s": ["bcbs", "ph"]}, {"n": "Healthcare DME, Llc", "s": ["bcbs", "bcn"]}, {"n": "Healthy Living Medical Supply", "s": ["bcbs", "bcn"]}, {"n": "Hellner & Associates", "s": ["bcbs", "bcn"]}, {"n": "Henry Ford Allegiance Health", "s": ["bcbs", "bcn"]}, {"n": "Henry's Medical Equipment, LLC", "s": ["bcbs"]}, {"n": "Hill-Rom, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Hillsdale Home Oxygen", "s": ["bcbs", "bcn"]}, {"n": "Home Medical Products & Services", "s": ["bcbs", "bcn"]}, {"n": "Hometown Pharmacy", "s": ["bcbs"]}, {"n": "Hoveround", "s": ["bcbs"]}, {"n": "Infusystem, Inc.", "s": ["bcbs", "bcn"]}, {"n": "IRB Medical Equipment, Llc", "s": ["bcbs", "bcn"]}, {"n": "Iron Mountain Vamc", "s": ["bcn"]}, {"n": "J & B Medical Supply Company, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Jardon Eye Prosthetics", "s": ["bcbs", "bcn"]}, {"n": "Joint Active Systems", "s": ["bcbs", "bcn"]}, {"n": "KCI USA, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Kestra Medical Technology Services Inc", "s": ["bcbs", "bcn"]}, {"n": "Landra Prosthetics & Orthotics", "s": ["bcbs", "bcn"]}, {"n": "Lantz Medical", "s": ["bcbs"]}, {"n": "Liberator Medical", "s": ["bcbs", "bcn"]}, {"n": "Lincare, Inc.", "s": ["bcbs", "bcn", "ph"]}, {"n": "Lingraphicare America, Inc.", "s": ["bcbs", "bcn"]}, {"n": "LTC Leonard, LLC", "s": ["bcbs"]}, {"n": "Lytle Medical Technologies, LLC.", "s": ["bcbs", "bcn"]}, {"n": "Marquette General Orthotics", "s": ["bcbs", "bcn"]}, {"n": "Mary Free Bed Orthotics & Prosthetics", "s": ["bcbs", "bcn"]}, {"n": "Med-Equip Products L.C.", "s": ["bcbs"]}, {"n": "Medical Service Company", "s": ["bcbs", "bcn"]}, {"n": "Medsource, LLC", "s": ["bcbs"]}, {"n": "Medsupply Corporation", "s": ["bcbs", "bcn"]}, {"n": "Mercy Health Healthcare Equipment", "s": ["bcbs"]}, {"n": "Mercy Health Partners", "s": ["bcbs", "bcn"]}, {"n": "Michigan Medical Equipment", "s": ["bcbs"]}, {"n": "Michigan Medical Supply", "s": ["bcbs", "bcn"]}, {"n": "Michigan Surgery Associates, P.C.", "s": ["bcbs", "bcn"]}, {"n": "Midland Sleep Central", "s": ["bcbs"]}, {"n": "Mobile Medical Maintenance HomeCare", "s": ["bcbs"]}, {"n": "Motus Rehabilitation", "s": ["bcbs", "bcn"]}, {"n": "Mt. Clemens Orthopedic Appliances", "s": ["bcbs", "bcn"]}, {"n": "Munson Home Services, Inc (DME)", "s": ["bcbs", "bcn"]}, {"n": "Munson Services (Pharmacy & DME)", "s": ["bcn"]}, {"n": "National Seating & Mobility, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Nedich, Inc.", "s": ["bcbs"]}, {"n": "Neel Enterprise, Llc", "s": ["bcbs"]}, {"n": "Neurotech Na", "s": ["bcbs", "bcn"]}, {"n": "North Coast Medical Supply, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Northern Orthotics & Prosthetics", "s": ["bcbs"]}, {"n": "Nova Dme", "s": ["bcbs", "bcn"]}, {"n": "Novacare Prosthetics & Orthotics", "s": ["bcbs", "bcn"]}, {"n": "Oakland Orthopedic Appliances, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Orbit Medical", "s": ["bcbs", "bcn"]}, {"n": "Orthodynamics Company", "s": ["bcbs", "bcn"]}, {"n": "Orthofix, US Llc.", "s": ["bcbs", "bcn"]}, {"n": "Orthokinect, Llc.", "s": ["bcbs", "bcn"]}, {"n": "Orthopedic Associates of Michigan", "s": ["bcn"]}, {"n": "Orthopedic Associates of Port Huron, P.C.", "s": ["bcbs", "bcn"]}, {"n": "Orthotech Orthopedics", "s": ["bcbs", "bcn"]}, {"n": "Otto Bock Healthcare US Participation LP", "s": ["bcbs", "bcn"]}, {"n": "Otto Bock Patient Care, Llc", "s": ["bcbs", "bcn"]}, {"n": "Parks Pharmacy, Llc", "s": ["bcn"]}, {"n": "Pediatric Orthotic Specialists", "s": ["bcbs", "bcn"]}, {"n": "Pending Provider", "s": ["bcn"]}, {"n": "Peninsula Pharmacy, Inc.", "s": ["bcbs"]}, {"n": "Perry Prosthetics, Inc.", "s": ["bcn"]}, {"n": "Phoenix Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Phoenix Medical Supply", "s": ["bcbs"]}, {"n": "Pontiac Trail Pharmacy", "s": ["bcbs"]}, {"n": "Portage Health", "s": ["bcbs", "bcn"]}, {"n": "Preferred Home Health Care And Nursing Services", "s": ["bcbs"]}, {"n": "Prentke Romich Company", "s": ["bcbs", "bcn"]}, {"n": "Prime Care Dme", "s": ["bcbs", "bcn"]}, {"n": "Professional Breathing Associates, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Professional Village Pharmacy of Livonia", "s": ["bcbs"]}, {"n": "Progressive Medical Equipment & Supplies", "s": ["bcbs", "bcn"]}, {"n": "Quality Assured Services, Inc.", "s": ["bcbs"]}, {"n": "Quality Home Medical Equipment, Inc.", "s": ["bcbs"]}, {"n": "RealTime Diagnostics", "s": ["bcn"]}, {"n": "Redemptive Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Reliable Medical Supply", "s": ["bcbs", "bcn"]}, {"n": "Reliable Respiratory, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Respiratory Home Care & Convalescent Supply, Inc.", "s": ["bcbs"]}, {"n": "Respiratory Technologies", "s": ["bcbs", "bcn"]}, {"n": "Restorative Solutions", "s": ["bcbs"]}, {"n": "Rgh Enterprises, Llc.", "s": ["bcbs", "bcn"]}, {"n": "Richard J Lacks Cancer Center", "s": ["bcbs", "bcn"]}, {"n": "Rt Specialists, Corp", "s": ["bcbs", "bcn"]}, {"n": "Saline Pharmacy", "s": ["bcbs", "bcn"]}, {"n": "Schmidt & Sons Pharmacy of Tecumseh", "s": ["bcbs", "bcn"]}, {"n": "Scott Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Senior Home Health Care, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Shan Medical Equipment", "s": ["bcbs", "bcn"]}, {"n": "Sheldon Medical Supply", "s": ["bcbs", "bcn"]}, {"n": "Signature Medical", "s": ["bcbs", "bcn"]}, {"n": "Sincere Hearts Medical Equipment & Supplies", "s": ["bcbs", "bcn"]}, {"n": "Sleep Care Supplies And Equipment", "s": ["bcbs", "bcn"]}, {"n": "Sleep Management, Llc", "s": ["bcbs", "bcn"]}, {"n": "Sleep Solutions", "s": ["bcbs", "bcn"]}, {"n": "Sleep Source, LLC", "s": ["bcbs", "bcn"]}, {"n": "Sleepwell DME, Llc", "s": ["bcbs", "bcn"]}, {"n": "Sobak's Home Medical", "s": ["bcbs", "bcn"]}, {"n": "Solara Medical Supplies", "s": ["bcbs", "bcn"]}, {"n": "Sparrow Regional Medical Supply", "s": ["bcbs", "bcn"]}, {"n": "Spartan Orthotics & Prosthetics, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Specialty Medical Equipment, Inc.", "s": ["bcbs"]}, {"n": "St Joseph Mercy Chelsea, Inc.", "s": ["bcbs", "bcn"]}, {"n": "St Mary Mercy Hospital", "s": ["bcbs", "bcn"]}, {"n": "Strive Medical", "s": ["bcbs"]}, {"n": "Strive Orthotics & Prosthetics, LLC", "s": ["bcbs", "bcn"]}, {"n": "Sunmed Medical Systems, Llc.", "s": ["bcbs"]}, {"n": "Tactile Systems Technology", "s": ["bcbs", "bcn"]}, {"n": "Tandem Diabetes Care, Inc.", "s": ["bcbs"]}, {"n": "TDS INC", "s": ["bcbs", "bcn"]}, {"n": "Teter Orthotics & Prosthetics, Inc.", "s": ["bcbs", "bcn"]}, {"n": "The Dme Source", "s": ["bcbs", "bcn"]}, {"n": "Thomas Dme", "s": ["bcbs"]}, {"n": "Thompson Pharmacy", "s": ["bcbs", "bcn"]}, {"n": "Tobii Dynavox", "s": ["bcbs", "bcn"]}, {"n": "Trinity Health Corporation", "s": ["bcbs", "bcn"]}, {"n": "U of M Orthotics & Prosthetics", "s": ["bcbs", "bcn"]}, {"n": "United Seating and Mobility, Llc", "s": ["bcbs", "bcn"]}, {"n": "United States Medical Supply", "s": ["bcbs", "bcn"]}, {"n": "Up Bras That Fit, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Up Superior Enterprises", "s": ["bcbs", "bcn"]}, {"n": "US Med, Llc", "s": ["bcbs"]}, {"n": "Us Medical Equipment, Inc.", "s": ["bcbs", "bcn"]}, {"n": "VA Ann Arbor Medical Center", "s": ["bcn"]}, {"n": "VA Battle Creek Medical Center", "s": ["bcn"]}, {"n": "VA Detroit John Dingell Medical", "s": ["bcn"]}, {"n": "VA Gaylord Out Patient Clinic", "s": ["bcn"]}, {"n": "VA Medical Center Aleda E Lutz", "s": ["bcn"]}, {"n": "Vilminot Prosthetics Clinic", "s": ["bcn"]}, {"n": "Visiting Nurse Association of Saginaw", "s": ["bcbs", "bcn"]}, {"n": "Wolverine Orthotics, Inc.", "s": ["bcn"]}, {"n": "Wound Care Resources, Inc.", "s": ["bcbs"]}, {"n": "Wright & Filippis, Inc.", "s": ["bcbs", "bcn"]}, {"n": "Zoll Services, Llc", "s": ["bcbs", "bcn"]}, {"n": "Zylstra Medical Supply", "s": ["bcbs"]}], "nsup": {"bcbs": 208, "bcn": 179, "ph": 3, "ph_all": 314}, "medsup": {"top": [{"n": "Binson's", "locs": 11, "months": 22372, "pts": 3872, "share": 18.2, "billed": 150.03, "allowed": 40.27, "cities": ["Ann Arbor", "Brighton", "Center Line", "Dearborn", "Flint", "Livonia", "Pontiac", "Royal Oak", "Southgate", "Sterling Heights", "Troy"]}, {"n": "CareLinc Medical Equipment & Supply", "locs": 25, "months": 15590, "pts": 2772, "share": 12.7, "billed": 124.9, "allowed": 50.17, "cities": ["Alma", "Alpena", "Ann Arbor", "Big Rapids", "Cadillac", "Grand Haven", "Grand Rapids", "Grandville", "Greenville", "Haslett", "Hastings", "Hillsdale", "Holland", "Jackson", "Ludington", "Madison Heights", "Manistee", "Midland", "Oscoda", "Portage", "Reed City", "Saginaw", "Sturgis", "Three Rivers", "West Branch"]}, {"n": "IRB Medical Equipment", "locs": 13, "months": 15412, "pts": 2607, "share": 12.5, "billed": 86.97, "allowed": 48.46, "cities": ["Clinton Township", "Dearborn", "Detroit", "Essexville", "Flint", "Grand Blanc", "Lansing", "Lapeer", "Mount Clemens", "Port Huron", "Rochester Hills", "Southfield", "West Bloomfield"]}, {"n": "Lincare", "locs": 17, "months": 10452, "pts": 1799, "share": 8.5, "billed": 257.81, "allowed": 51.17, "cities": ["Alpena", "Big Rapids", "Charlevoix", "Coldwater", "Grand Rapids", "Holt", "Houghton Lake", "Kalamazoo", "Ludington", "Marquette", "Muskegon", "Plymouth", "Rochester Hills", "Saginaw", "Sault Sainte Marie", "Shelby Township", "Traverse City"]}, {"n": "Airway Oxygen", "locs": 15, "months": 9421, "pts": 1575, "share": 7.7, "billed": 127.84, "allowed": 49.19, "cities": ["Battle Creek", "Benton Harbor", "Cadillac", "Coldwater", "Grand Rapids", "Hastings", "Holland", "Kalamazoo", "Lansing", "Mt Pleasant", "Muskegon", "Petoskey", "Saginaw", "Traverse City", "Wyoming"]}, {"n": "TDS Pharmacy", "locs": 5, "months": 7520, "pts": 1305, "share": 6.1, "billed": 83.75, "allowed": 46.77, "cities": ["Bad Axe", "Caro", "Marysville", "Saginaw", "Sandusky"]}, {"n": "Medical Service Company", "locs": 6, "months": 2750, "pts": 526, "share": 2.2, "billed": 122.31, "allowed": 43.72, "cities": ["Adrian", "Macomb", "Monroe", "Riverview", "Southfield", "Troy"]}, {"n": "Health Care Solutions at Home", "locs": 3, "months": 2635, "pts": 438, "share": 2.1, "billed": 257.64, "allowed": 43.24, "cities": ["Ann Arbor", "Benton Harbor", "Flint"]}, {"n": "Sparrow Community Care", "locs": 5, "months": 2270, "pts": 399, "share": 1.8, "billed": 90.33, "allowed": 48.19, "cities": ["Charlotte", "Ionia", "Lansing", "Mt Pleasant", "Saint Johns"]}, {"n": "Professional Breathing Associates", "locs": 7, "months": 2225, "pts": 403, "share": 1.8, "billed": 189.94, "allowed": 64.79, "cities": ["Cheboygan", "Iron River", "Livonia", "Menominee", "Negaunee", "Rochester Hills", "West Branch"]}], "total_months": 123035, "n_suppliers": 56, "n_locations": 168, "top10_share": 73.7}};
+const $ = id => document.getElementById(id);
+const money = (v, d = 2) => v == null ? '—' : '$' + v.toFixed(d).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const key = (c, m) => c + '-' + m;
+const items = new Map(D.items.map(t => [key(t.code, t.modifier), t]));
+const cpap = items.get('E0601-RR');
+
+// Cards
+(() => {
+  const pay = ['bcbsm_ppo_median','bcn_hmo_median','priority_ppo_median','priority_hmo_median','medicare_fee_nonrural','medicare_fee_rural','medicaid_fee'].map(k => cpap[k]).filter(v => v != null);
+  const x = cpap.medicare_2024_avg_billed / cpap.medicare_2024_avg_allowed;
+  const cards = [
+    [`${money(Math.min(...pay), 0)}–${money(Math.max(...pay), 0)}`, 'a month, what Michigan payers pay to rent a CPAP machine', ''],
+    [`${x.toFixed(1)}×`, 'what suppliers billed Medicare for a month of CPAP rental, over what Medicare allowed (2024)', 'hl'],
+    ['13 months', 'of rent before a Medicare patient owns the machine', ''],
+    [Math.round(cpap.medicare_2024_units_mi).toLocaleString('en-US'), 'months of CPAP rental Michigan clinicians ordered for Medicare patients in 2024', 'hl2'],
+  ];
+  $('cards').innerHTML = cards.map(([n, l, h]) => `<div class="stat"><b>${h ? `<span class="${h}">${n}</span>` : n}</b><span>${l}</span></div>`).join('');
+})();
+
+// Funnel
+(() => {
+  const rows = [
+    ['Have sleep apnea', 30, 'var(--neg)'],
+    ['Diagnosed', 6, 'var(--neg)'],
+    ['Started treatment', 4, 'var(--neg)'],
+    ["Met Medicare's 90-day rule", 3, 'var(--neg)'],
+    ['Still using CPAP after 3 years', 2, 'var(--lime)'],
+  ];
+  $('funnel').innerHTML = rows.map(([lab, v, c]) => `<div class="lrow"><span class="lab">${lab}</span><div class="bar"><span class="trk" title="All U.S. adults with sleep apnea: about 30 million"><i style="width:${100 * v / 30}%;background:${c}" title="${lab}: about ${v} million"></i></span><em>~${v} million${v === 30 ? '' : ` <span class="count">· ${Math.round(100 * v / 30)}% of total</span>`}</em></div></div>`).join('');
+})();
+
+// Ladder
+const FEATURED = [['E0601-RR','CPAP machine, per month','renting a CPAP machine'],['E0562-RR','Humidifier, per month','renting a heated humidifier'],['A7030-NU','Full face mask','a full face mask'],['A7034-NU','Nasal mask','a nasal mask'],['A7031-NU','Mask cushion','a replacement mask cushion'],['A7037-NU','Tubing','tubing'],['A7038-NU','Filter','a disposable filter'],['E0470-RR','BiPAP machine, per month','renting a BiPAP machine']];
+let current = 'E0601-RR';
+function drawLadder() {
+  const t = items.get(current);
+  const rows = [
+    ['Blue Care Network HMO', t.bcn_hmo_median, 'var(--neg)'],
+    ['Blue Cross PPO', t.bcbsm_ppo_median, 'var(--neg)'],
+    ['Priority Health HMO', t.priority_hmo_median, 'var(--neg)'],
+    ['Priority Health PPO', t.priority_ppo_median, 'var(--neg)'],
+    ['Medicare, non-rural', t.medicare_fee_nonrural, 'var(--neg)'],
+    ['Medicare, rural', t.medicare_fee_rural, 'var(--neg)'],
+    ['Michigan Medicaid', t.medicaid_fee, 'var(--neg)'],
+    ['Medicare allowed, 2024 average', t.medicare_2024_avg_allowed, 'var(--neg)'],
+    ['Suppliers billed Medicare, 2024 average', t.medicare_2024_avg_billed, 'var(--pink)', true],
+  ];
+  const max = Math.max(...rows.map(r => r[1] || 0));
+  $('ladder').innerHTML = rows.map(([lab, v, c, k]) => `<div class="lrow${k ? ' key' : ''}"><span class="lab">${lab}</span><div class="bar">${v == null ? '<em class="na">not posted</em>' : `<i style="width:${Math.max(0.6, 78 * v / max)}%;background:${c}" title="${esc(lab)}: ${money(v)}"></i><em>${money(v)}</em>`}</div></div>`).join('');
+  const paid = rows.slice(0, 7).map(r => r[1]).filter(v => v != null);
+  const lo = Math.min(...paid), hi = Math.max(...paid);
+  const label = FEATURED.find(f => f[0] === current)[2];
+  let s = `For ${label}, Michigan payers pay ${money(lo)} to ${money(hi)}${t.modifier === 'RR' ? ' a month' : ''}.`;
+  if (t.medicare_2024_avg_billed && t.medicare_2024_avg_allowed) s += ` Suppliers billed Medicare <span class="hl">${(t.medicare_2024_avg_billed / t.medicare_2024_avg_allowed).toFixed(1)} times</span> what Medicare allowed.`;
+  $('lsum').innerHTML = s;
+}
+$('pills').innerHTML = FEATURED.map(([k, l, _]) => `<button class="pill" data-k="${k}" aria-pressed="${k === current}">${l}</button>`).join('');
+$('pills').addEventListener('click', e => {
+  const b = e.target.closest('.pill'); if (!b) return;
+  current = b.dataset.k;
+  for (const p of $('pills').children) p.setAttribute('aria-pressed', p.dataset.k === current);
+  drawLadder();
+});
+drawLadder();
+
+// Suppliers
+(() => {
+  const N = D.nsup, LAB = {bcbs: 'BCBSM', bcn: 'BCN', ph: 'Priority'};
+  $('supcards').innerHTML = [
+    [`${N.bcbs} suppliers`, `Blue Cross PPO pays every one <span class="hl2">${money(items.get('E0601-RR').bcbsm_ppo_min)}</span> a month to rent a CPAP machine.`],
+    [`${N.bcn} suppliers`, `Blue Care Network HMO pays every one <span class="hl2">${money(items.get('E0601-RR').bcn_hmo_min)}</span> a month.`],
+    [`${N.ph} suppliers`, `Priority Health pays Apria, Lincare and Health Care Solutions at Home <span class="hl">${money(items.get('E0601-RR').priority_ppo_median)}</span> a month.`],
+  ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+  const draw = () => {
+    const q = $('supq').value.trim().toLowerCase();
+    const rows = D.suppliers.filter(r => !q || r.n.toLowerCase().includes(q));
+    $('supcount').textContent = `${rows.length} of ${D.suppliers.length} companies with a CPAP rental rate`;
+    $('suplist').innerHTML = rows.map(r => `<div><span>${esc(r.n)}</span><small>${r.s.map(k => `<b>${LAB[k]}</b>`).join('')}</small></div>`).join('');
+  };
+  $('supq').addEventListener('input', draw);
+  draw();
+})();
+
+// Medicare suppliers
+(() => {
+  const M = D.medsup;
+  $('medsup-note').innerHTML = `${M.n_suppliers} companies at ${M.n_locations} Michigan locations rented CPAP machines to Medicare patients. The top 10 handled <span class="hl2">${Math.round(M.top10_share)}%</span> of rental months.`;
+  const max = Math.max(...M.top.map(r => r.billed));
+  $('medsup').innerHTML = M.top.map(r => `<div class="lrow"><span class="lab mlab"><b>${esc(r.n)}</b><small>${r.share.toFixed(0)}% of Michigan's Medicare CPAP rentals · ${r.locs} location${r.locs > 1 ? 's' : ''}</small></span><div class="stack"><span class="seg" style="width:${66 * r.billed / max}%" title="${esc(r.n)}: Medicare allowed ${money(r.allowed)}, billed ${money(r.billed)} a month"><i style="width:${100 * r.allowed / r.billed}%;background:var(--neg)"></i><i style="flex:1;background:var(--pink)"></i></span><em>${money(r.allowed, 0)} allowed · <span class="hl">${money(r.billed, 0)}</span> billed</em></div></div>`).join('');
+})();
+
+// Ownership
+(() => {
+  const capped = r => 3 * r + 10 * 0.75 * r;
+  const nu = items.get('E0601-NU');
+  const rows = [
+    ['Blue Care Network HMO', 13 * cpap.bcn_hmo_median, 'var(--neg)'],
+    ['Blue Cross PPO', 13 * cpap.bcbsm_ppo_median, 'var(--neg)'],
+    ['Blue Cross PPO, bought new', nu.bcbsm_ppo_median, 'var(--lime)'],
+    ['Medicare, non-rural', capped(cpap.medicare_fee_nonrural), 'var(--neg)'],
+    ['Priority Health PPO', 13 * cpap.priority_ppo_median, 'var(--neg)'],
+    ['Medicare, rural', capped(cpap.medicare_fee_rural), 'var(--neg)'],
+    ['Michigan Medicaid', 13 * cpap.medicaid_fee, 'var(--neg)'],
+    ['Suppliers billed Medicare', 13 * cpap.medicare_2024_avg_billed, 'var(--pink)', true],
+  ];
+  const max = Math.max(...rows.map(r => r[1]));
+  $('own').innerHTML = rows.map(([lab, v, c, k]) => `<div class="lrow${k ? ' key' : ''}"><span class="lab">${lab}</span><div class="bar"><i style="width:${78 * v / max}%;background:${c}" title="${esc(lab)}: ${money(v, 0)}"></i><em>${money(v, 0)}</em></div></div>`).join('');
+})();
+
+// Five-year cost
+(() => {
+  const BASKETS = {
+    full: ['Full face mask', [['A7030', 4, 'full face masks'], ['A7031', 12, 'cushions'], ['A7035', 2, 'headgear'], ['A7037', 4, 'tubes'], ['A7038', 24, 'filters'], ['A7046', 2, 'water chambers']]],
+    nasal: ['Nasal mask', [['A7034', 4, 'nasal masks'], ['A7032', 24, 'cushions'], ['A7035', 2, 'headgear'], ['A7037', 4, 'tubes'], ['A7038', 24, 'filters'], ['A7046', 2, 'water chambers']]],
+  };
+  const PAYERS = [
+    ['Blue Cross PPO', 'bcbsm_ppo_median', r => 13 * r],
+    ['Priority Health PPO', 'priority_ppo_median', r => 13 * r],
+    ['Medicare, non-rural', 'medicare_fee_nonrural', r => 3 * r + 7.5 * r],
+    ['Michigan Medicaid', 'medicaid_fee', r => 13 * r],
+    ['Suppliers billed Medicare', 'medicare_2024_avg_billed', r => 13 * r, true],
+  ];
+  let kind = 'full';
+  const draw = () => {
+    const [, basket] = BASKETS[kind];
+    const rows = PAYERS.map(([lab, k, mach, key]) => {
+      const m = mach(cpap[k]);
+      const yr = basket.reduce((s, [c, n]) => s + n * (items.get(c + '-NU')[k] || 0), 0);
+      return [lab, m, 5 * yr, key];
+    });
+    const max = Math.max(...rows.map(r => r[1] + r[2]));
+    $('five').innerHTML = rows.map(([lab, m, sup, key]) => `<div class="lrow${key ? ' key' : ''}"><span class="lab">${lab}</span><div class="stack"><span class="seg" style="width:${78 * (m + sup) / max}%"><i style="width:${100 * m / (m + sup)}%;background:${key ? 'var(--pink)' : 'var(--neg)'}" title="${esc(lab)}, machine: ${money(m, 0)}"></i><i style="flex:1;background:${key ? 'var(--pink)' : 'var(--lime)'};opacity:${key ? .6 : 1}" title="${esc(lab)}, five years of supplies: ${money(sup, 0)}"></i></span><em>${money(m + sup, 0)}</em></div></div>`).join('');
+    const med = rows[2];
+    $('five-sum').innerHTML = `At Medicare's rates, five years of ${BASKETS[kind][0].toLowerCase()} supplies cost ${money(med[2], 0)}, <span class="hl2">${(med[2] / med[1]).toFixed(0)} times</span> the machine.`;
+    $('five-note').textContent = 'Supplies a year: ' + basket.map(([c, n, l]) => `${n} ${l}`).join(', ') + ". That's the most often Medicare will replace each one; insurers set their own limits, and Medicaid's allowance may differ. Medicaid and insurer machine totals assume a flat monthly rate.";
+  };
+  $('five-pills').innerHTML = Object.entries(BASKETS).map(([k, [l]]) => `<button class="pill" data-k="${k}" aria-pressed="${k === kind}">${l}</button>`).join('');
+  $('five-pills').addEventListener('click', e => {
+    const b = e.target.closest('.pill'); if (!b) return;
+    kind = b.dataset.k;
+    for (const p of $('five-pills').children) p.setAttribute('aria-pressed', p.dataset.k === kind);
+    draw();
+  });
+  draw();
+})();
+
+// Sleep studies
+(() => {
+  const S = new Map(D.studies.map(s => [s.code, s]));
+  const groups = [
+    ['Home sleep test', 'Worn overnight at home', ['95800', '95806', 'G0399']],
+    ['Overnight sleep lab study', 'A night in a hospital sleep lab', ['95810']],
+    ['Sleep lab study with CPAP', 'Diagnoses apnea and fits the CPAP the same night, or a second night', ['95811']],
+  ];
+  const max = 6200, pct = v => (100 * v / max).toFixed(2) + '%';
+  $('axis').innerHTML = [0, 2000, 4000, 6000].map(v => `<span>${money(v, 0)}</span>`).join('');
+  const row = (lab, med, lo, hi, n, c) => med == null ? '' : `<div class="srow"><span>${lab}</span><div class="rng" title="${esc(lab)}: ${money(lo, 0)}–${money(hi, 0)}, median ${money(med, 0)} (${n} hospitals)"><i style="left:${pct(lo)};width:${pct(Math.max(hi - lo, 40))};background:${c}"></i><b style="left:${pct(med)}"></b></div><span class="am">${money(med, 0)} <span class="count">· ${n}</span></span></div>`;
+  $('studies').innerHTML = groups.map(([h, sub, codes]) => {
+    const best = codes.map(c => S.get(c)).filter(Boolean).sort((a, b) => b.ncom - a.ncom)[0];
+    return `<div class="sgroup"><h3>${h}</h3><p class="sub2">${sub}. Code ${best.code}; the number after each price is how many hospitals post it.</p>${row('Commercial insurance', best.com, best.com10, best.com90, best.ncom, 'var(--neg)')}${row('Cash price', best.cash, best.c10, best.c90, best.ncash, 'var(--lime)')}</div>`;
+  }).join('');
+})();
+
+// Who orders
+(() => {
+  const tot = D.spec.reduce((s, r) => s + r.n, 0);
+  $('who-note').textContent = `Medicare CPAP rental months in 2024 by the specialty of the Michigan clinician who ordered them. ${D.nrefs.toLocaleString('en-US')} Michigan clinicians ordered CPAP machines for Medicare patients. Each bar is out of 100%.`;
+  $('who').innerHTML = D.spec.map(r => `<div class="vb"><div class="t"><span>${esc(r.s)}</span><span>${Math.round(100 * r.n / tot)}%</span></div><div class="track"><i style="width:${100 * r.n / tot}%;background:${r.s.startsWith('All') ? 'var(--neg)' : 'var(--lime)'}"></i></div></div>`).join('');
+})();
+
+// Table
+(() => {
+  const cols = [['code', 'Code'], ['item', 'Item'], ['medicare_fee_nonrural', 'Medicare non-rural'], ['medicare_fee_rural', 'Medicare rural'], ['medicaid_fee', 'Medicaid'], ['bcbsm_ppo_median', 'Blue Cross PPO'], ['bcn_hmo_median', 'Blue Care Network'], ['priority_ppo_median', 'Priority PPO'], ['priority_hmo_median', 'Priority HMO'], ['medicare_2024_avg_allowed', 'Medicare allowed 2024'], ['medicare_2024_avg_billed', 'Billed to Medicare 2024']];
+  let sortK = null, dir = 1;
+  const draw = () => {
+    let rows = [...D.items];
+    if (sortK) rows.sort((a, b) => ((a[sortK] ?? -1) > (b[sortK] ?? -1) ? 1 : (a[sortK] ?? -1) < (b[sortK] ?? -1) ? -1 : 0) * dir);
+    $('thead').innerHTML = cols.map(([k, l]) => `<th aria-sort="${k === sortK ? (dir > 0 ? 'ascending' : 'descending') : 'none'}"><button data-k="${k}">${l}${k === sortK ? (dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`).join('');
+    $('tbody').innerHTML = rows.map(r => '<tr>' + cols.map(([k]) => {
+      if (k === 'code') return `<td>${r.code}${r.modifier === 'RR' ? ' (rent)' : ''}</td>`;
+      if (k === 'item') return `<td>${esc(r.item)}</td>`;
+      const v = r[k];
+      return `<td class="${v == null ? 'na' : k === 'medicare_2024_avg_billed' ? 'q' : ''}">${money(v)}</td>`;
+    }).join('') + '</tr>').join('');
+  };
+  $('thead').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const k = b.dataset.k; if (sortK === k) dir = -dir; else { sortK = k; dir = k === 'item' || k === 'code' ? 1 : -1; }
+    draw();
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
