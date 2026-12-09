@@ -2,6 +2,14 @@
 
 Updates to the Michigan Hospital Price Transparency Project, newest first.
 
+## 2026-12-08 (later)
+
+### GLP-1 dashboard additions
+- Added "Putting $681 million in context": GLP-1s' share of Michigan Medicaid drug spending, Medicaid's ten most expensive drugs in 2025, where the money comes from, and what the 2026 budget cut.
+- Added "How many people take GLP-1s?": estimated Michigan Medicaid members on a GLP-1 by quarter (2018–2026) and Michigan Medicare patients by year (2017–2024), with notes on how each estimate is made.
+- Shortened the page: drug-by-drug trends are now a "By drug" view on the main chart, the post-cut comparison is part of the January 2026 card, Medicare spending moved into the Medicare chart, and list, net and self-pay prices share one section. Method notes are behind "How this is estimated" links.
+- Extended the Medicare data to 2017–2024. The download is now `docs/glp1/mi-medicare-partd-glp1-2017-2024.csv`, replacing the 2024-only file.
+
 ## 2026-12-08
 
 ### New: GLP-1 dashboard and a homepage that grows

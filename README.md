@@ -10,7 +10,7 @@ Dashboards are published at **[isabelalmeidamph.github.io/mi-hospital-price-data
 
 - **[Same care, different price](https://isabelalmeidamph.github.io/mi-hospital-price-data/prices/):** what commercial insurers, Medicare Advantage and cash-paying patients pay Michigan hospitals for 14 common scans, procedures and hospital stays, compared with Medicare, by hospital and insurer. Data: [`docs/prices/`](docs/prices/), described in [`DATA.md`](docs/prices/DATA.md).
 - **[One test, six prices](https://isabelalmeidamph.github.io/mi-hospital-price-data/labs/):** what Blue Cross, Medicare, hospitals and Quest charge for the same lab tests, plus Michigan's 725 labs certified for complex testing. Data: [`docs/labs/`](docs/labs/), described in [`DATA.md`](docs/labs/DATA.md).
-- **[Who profits from GLP-1 drugs?](https://isabelalmeidamph.github.io/mi-hospital-price-data/glp1/):** what Michigan Medicaid (2018–2026) and Medicare (2024) spend on GLP-1 (glucagon-like peptide-1) drugs such as Ozempic, Wegovy, Mounjaro and Zepbound, list prices versus prices after rebates, what patients pay with a deductible or coinsurance, and how state policy and drug approvals shaped the bill. Data: [`docs/glp1/`](docs/glp1/), described in [`DATA.md`](docs/glp1/DATA.md).
+- **[Who profits from GLP-1 drugs?](https://isabelalmeidamph.github.io/mi-hospital-price-data/glp1/):** what Michigan Medicaid (2018–2026) and Medicare (2017–2024) spend on GLP-1 (glucagon-like peptide-1) drugs such as Ozempic, Wegovy, Mounjaro and Zepbound, how many people take them, list prices versus prices after rebates, what patients pay with a deductible or coinsurance, and how state policy and drug approvals shaped the bill. Data: [`docs/glp1/`](docs/glp1/), described in [`DATA.md`](docs/glp1/DATA.md).
 - **[Sleep apnea treatment](https://isabelalmeidamph.github.io/mi-hospital-price-data/sleep/):** what Medicare, Michigan Medicaid, Blue Cross Blue Shield of Michigan, Blue Care Network and Priority Health pay to rent a CPAP (continuous positive airway pressure) machine and replace its supplies, the rules for keeping the machine, Michigan's biggest CPAP suppliers and hospital sleep study prices. Data: [`docs/sleep/`](docs/sleep/), described in [`DATA.md`](docs/sleep/DATA.md).
 - **[Hospital pay vs. charges, FY 2024](https://isabelalmeidamph.github.io/mi-hospital-price-data/hospital-pay/):** how much of each dollar Michigan hospitals charge goes to payroll, hourly pay by staff category, and the gap between physician and support staff pay at each hospital, with a filterable hospital-by-hospital table. Data: [`docs/hospital-pay/mi-hospital-pay-fy2024.csv`](docs/hospital-pay/mi-hospital-pay-fy2024.csv), with columns described in [`DATA.md`](docs/hospital-pay/DATA.md).
 
@@ -92,6 +92,8 @@ From Medicaid State Drug Utilization Data (2018–2026), Medicare Part D prescri
 - **After the 2026 limits, Zepbound held on better than Wegovy.** From the last quarter of 2025 to the second quarter of 2026, Wegovy prescriptions fell 54% and Zepbound's 34%. Zepbound is also approved for sleep apnea, which the limits do not restrict; the data don't record diagnoses, so this is a lead, not proof.
 - **The rebate is built into the list price.** In 2024, Ozempic's monthly list price was $969 and its average net price after rebates $290. Patients in a deductible or paying coinsurance pay on the list price.
 - **Medicare in Michigan paid $1.01 billion for GLP-1s in 2024**, almost all for diabetes brands, and patients paid $50.6 million of it out of pocket.
+- **GLP-1s were 16% of Michigan Medicaid's drug spending in 2025** ($681 million of $4.17 billion). Wegovy and Zepbound were its two most expensive drugs. Of the $240 million cut in 2026, $5 million came from the state's general fund and $235 million was federal.
+- **About 56,000 Michigan Medicaid members were on a GLP-1 at any one time at the end of 2025** (estimated from prescriptions), and about 90,000 Michigan Medicare patients in 2024, up from about 12,000 in 2017.
 - **Michigan had the fourth-largest Medicaid GLP-1 bill in 2025**, after California, Pennsylvania and New York.
 
 ### Hospital pay findings
@@ -152,7 +154,8 @@ All source data is public:
 
 - GLP-1 drugs:
   - CMS Medicaid State Drug Utilization Data, 2018–2026 (second quarter)
-  - CMS Medicare Part D Prescribers by Geography and Drug, 2024
+  - CMS Medicare Part D Prescribers by Geography and Drug, 2017–2024
+  - Michigan House Fiscal Agency: FY 2025-26 Department of Health and Human Services enacted budget summary and Medicaid budget briefing
   - U.S. Department of Health and Human Services, ASPE: list and net prices for GLP-1 drugs, 2024
   - Michigan Department of Health and Human Services: Medicaid bulletins MSA 20-51 (single preferred drug list) and MSA 21-49 (anti-obesity drug coverage), and letter L 25-73 (2026 coverage limits)
 
@@ -167,7 +170,7 @@ All source data is public:
 - Bad debt in cost reports can include insured patients' unpaid deductibles, and each hospital sets its own financial assistance rules. Cost reports do not show amounts sent to collections.
 - Some hospital files are more than six months old. Each hospital's file date is tracked.
 - CPAP rental totals for Medicaid and private insurers assume the same rate every month; their files don't show rental length or step-downs. Medicare supplier data lists suppliers by their own address, so out-of-state mail-order suppliers serving Michigan patients aren't counted.
-- Medicaid and Medicare drug spending is before manufacturer rebates, which are confidential for each drug. Prescriptions are pharmacy fills, not people, and don't record the diagnosis.
+- Medicaid and Medicare drug spending is before manufacturer rebates, which are confidential for each drug. Prescriptions are pharmacy fills, not people, and don't record the diagnosis; counts of people on GLP-1s are estimates from fills.
 - Cost report pay figures are as hospitals filed them, mostly before audit, and exclude benefits and contract labor. A few hospitals report hours that give implausible hourly pay. Health systems are as of 2023 and do not reflect 2024 ownership changes.
 
 ## Contact
