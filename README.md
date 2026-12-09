@@ -2,12 +2,16 @@
 
 An independent research project that collects the prices Michigan hospitals are required to publish, cleans them into one comparable dataset, and measures how what hospitals charge compares with what Medicare pays.
 
-**Status (December 5, 2026):** the Michigan hospital dataset is built and validated, and analysis is under way. Lab testing data is now being added (see [Lab testing](#lab-testing-in-progress)). The first interactive dashboard, on hospital pay and charges, is live (see [Interactive dashboards](#interactive-dashboards)). A portable database build has been tested and will be released with the code. This repository holds project documentation, a log of updates, and the dashboards with their data.
+**Status (December 8, 2026):** the Michigan hospital dataset is built and validated, and analysis is under way. Five interactive dashboards are live: hospital prices, lab tests, sleep apnea treatment, GLP-1 drugs, and hospital pay (see [Interactive dashboards](#interactive-dashboards)). Lab testing data is being added (see [Lab testing](#lab-testing-in-progress)). A portable database build has been tested and will be released with the code. This repository holds project documentation, a log of updates, and the dashboards with their data.
 
 ## Interactive dashboards
 
 Dashboards are published at **[isabelalmeidamph.github.io/mi-hospital-price-data](https://isabelalmeidamph.github.io/mi-hospital-price-data/)**.
 
+- **[Same care, different price](https://isabelalmeidamph.github.io/mi-hospital-price-data/prices/):** what commercial insurers, Medicare Advantage and cash-paying patients pay Michigan hospitals for 14 common scans, procedures and hospital stays, compared with Medicare, by hospital and insurer. Data: [`docs/prices/`](docs/prices/), described in [`DATA.md`](docs/prices/DATA.md).
+- **[One test, six prices](https://isabelalmeidamph.github.io/mi-hospital-price-data/labs/):** what Blue Cross, Medicare, hospitals and Quest charge for the same lab tests, plus Michigan's 725 labs certified for complex testing. Data: [`docs/labs/`](docs/labs/), described in [`DATA.md`](docs/labs/DATA.md).
+- **[Who profits from GLP-1 drugs?](https://isabelalmeidamph.github.io/mi-hospital-price-data/glp1/):** what Michigan Medicaid (2018–2026) and Medicare (2024) spend on GLP-1 (glucagon-like peptide-1) drugs such as Ozempic, Wegovy, Mounjaro and Zepbound, list prices versus prices after rebates, what patients pay with a deductible or coinsurance, and how state policy and drug approvals shaped the bill. Data: [`docs/glp1/`](docs/glp1/), described in [`DATA.md`](docs/glp1/DATA.md).
+- **[Sleep apnea treatment](https://isabelalmeidamph.github.io/mi-hospital-price-data/sleep/):** what Medicare, Michigan Medicaid, Blue Cross Blue Shield of Michigan, Blue Care Network and Priority Health pay to rent a CPAP (continuous positive airway pressure) machine and replace its supplies, the rules for keeping the machine, Michigan's biggest CPAP suppliers and hospital sleep study prices. Data: [`docs/sleep/`](docs/sleep/), described in [`DATA.md`](docs/sleep/DATA.md).
 - **[Hospital pay vs. charges, FY 2024](https://isabelalmeidamph.github.io/mi-hospital-price-data/hospital-pay/):** how much of each dollar Michigan hospitals charge goes to payroll, hourly pay by staff category, and the gap between physician and support staff pay at each hospital, with a filterable hospital-by-hospital table. Data: [`docs/hospital-pay/mi-hospital-pay-fy2024.csv`](docs/hospital-pay/mi-hospital-pay-fy2024.csv), with columns described in [`DATA.md`](docs/hospital-pay/DATA.md).
 
 The dashboards report hospital-level totals from public filings and do not name or identify individual employees.
@@ -32,7 +36,7 @@ This project turns those files into a dataset where a price at one hospital can 
 
 ## Lab testing (in progress)
 
-Hospital price files cover only hospitals, but much of Michigan's lab testing happens in independent labs such as Quest Diagnostics and Labcorp, which the hospital price rule does not cover. The project is adding four kinds of public lab data. **These files are not posted yet; they will be added here with documentation.**
+Hospital price files cover only hospitals, but much of Michigan's lab testing happens in independent labs such as Quest Diagnostics and Labcorp, which the hospital price rule does not cover. The project is adding four kinds of public lab data. Lab test prices and the list of labs certified for complex testing are posted with the [lab dashboard](docs/labs/). **The full lab registry and draw-site files are not posted yet; they will be added here with documentation.**
 
 - **Every certified lab in Michigan:** 8,787 active labs from the CMS Clinical Laboratory Improvement Amendments (CLIA) registry (Q3 2026), with each lab's type, certificate and reported annual test volume.
 - **Every place to get blood drawn:** 592 draw sites: 311 Joint Venture Hospital Laboratories (JVHL) sites, 33 Quest patient service centers, 84 Quest partner sites, 35 Labcorp centers and 129 hospitals, with the distance from every Michigan ZIP code area to the nearest site in each network.
@@ -68,6 +72,28 @@ These figures come from November 2026 data. Prices are posted facility rates com
 - **One flat rate for independent labs.** Blue Cross Blue Shield of Michigan's PPO pays Quest, Labcorp and other independent labs the same rate for each of 1,035 lab tests; hospitals are paid about 1.5 times as much. Quest's list prices run about 5 to 16 times the Blue Cross rate.
 - **Your plan decides where you can go.** 85% of Michiganders live within 10 miles of a JVHL site, but 77% live within 10 miles of a Quest or Labcorp site, counting Quest's partners. In 16 northern counties, home to about 281,000 people, the nearest Quest or Labcorp site is 50 miles or more away on average.
 
+### Sleep apnea and CPAP findings
+
+From Medicare and Michigan Medicaid fee schedules (2026), insurer Transparency in Coverage files (December 2026) and Medicare equipment claims (2024). See the [dashboard](https://isabelalmeidamph.github.io/mi-hospital-price-data/sleep/).
+
+- **The machine is rented, and rental comes with rules.** Medicare rents a CPAP machine for 13 months before the patient owns it, and keeps paying only if the machine's own data shows at least 4 hours of use on 70% of nights during the first three months. Most private insurers follow the same rule.
+- **Every payer sets its own price.** Monthly CPAP rental: Blue Care Network pays $40.08, Blue Cross Blue Shield of Michigan PPO $40.11 (the same rate to all 208 contracted suppliers), Medicare $52.65 in non-rural areas and $89.77 in rural areas, Priority Health $53.26 and Michigan Medicaid $76.09.
+- **List prices are far above what anyone pays.** Michigan suppliers billed Medicare an average of $152 a month for CPAP rental, 3.2 times what Medicare allowed. Some national suppliers billed $258 a month for about $45 allowed.
+- **The supplies cost more than the machine.** At Medicare's rates, five years of full face mask supplies on Medicare's replacement schedule cost about $5,700, about 10 times the 13 months of machine rental.
+- **A few suppliers serve most Medicare patients.** Ten companies handled 74% of the CPAP rental months Medicare paid to Michigan-based suppliers in 2024.
+- **Switching insurers can restart the rental.** Insurer policies protect the rental count when a patient changes suppliers, but none reviewed protect it when a patient changes insurers. People who join Medicare start a new 13-month rental.
+
+### GLP-1 drug findings
+
+From Medicaid State Drug Utilization Data (2018–2026), Medicare Part D prescriber data (2024) and U.S. Department of Health and Human Services price estimates (2024). See the [dashboard](https://isabelalmeidamph.github.io/mi-hospital-price-data/glp1/). Amounts are before manufacturer rebates.
+
+- **A diabetes line item became a $681 million bill.** Michigan Medicaid spent $16 million on GLP-1 drugs in 2018 and $681 million in 2025, 42 times as much.
+- **Three state decisions show up in the data.** A single preferred drug list for all Medicaid health plans (October 2020), which the state said was designed to maximize drug manufacturer rebates; coverage for weight loss (February 2022); and limits on weight-loss coverage to people with a body mass index of 40 or more (January 2026).
+- **After the 2026 limits, Zepbound held on better than Wegovy.** From the last quarter of 2025 to the second quarter of 2026, Wegovy prescriptions fell 54% and Zepbound's 34%. Zepbound is also approved for sleep apnea, which the limits do not restrict; the data don't record diagnoses, so this is a lead, not proof.
+- **The rebate is built into the list price.** In 2024, Ozempic's monthly list price was $969 and its average net price after rebates $290. Patients in a deductible or paying coinsurance pay on the list price.
+- **Medicare in Michigan paid $1.01 billion for GLP-1s in 2024**, almost all for diabetes brands, and patients paid $50.6 million of it out of pocket.
+- **Michigan had the fourth-largest Medicaid GLP-1 bill in 2025**, after California, Pennsylvania and New York.
+
 ### Hospital pay findings
 
 From fiscal year 2024 Medicare cost reports (see the [dashboard](https://isabelalmeidamph.github.io/mi-hospital-price-data/hospital-pay/)):
@@ -88,6 +114,7 @@ Building the dataset has surfaced problems in public data sources themselves:
 - **Spreadsheet damage:** drug codes in some price files have lost their leading zeros.
 - **Prices without dollar amounts:** some small hospitals post most negotiated rates only as a percentage of charges.
 - **Insurer files with missing lab rates:** Priority Health's Transparency in Coverage files list Quest and Labcorp as providers but give rates for almost none of their lab tests.
+- **Insurer files with rates for providers that don't offer the service:** Priority Health's files list CPAP rental rates for more than 300 hospitals, practices and clinics, including anesthesia groups and fertility clinics, alongside the few equipment companies that actually rent CPAP machines.
 
 ## Data sources
 
@@ -117,6 +144,17 @@ All source data is public:
   - Insurer Transparency in Coverage files: Blue Cross Blue Shield of Michigan and Blue Care Network (December 2026), Priority Health (November 2026)
   - Draw-site lists from JVHL, Quest Diagnostics and Labcorp (compiled December 2026)
   - Quest Diagnostics: direct-purchase prices (questhealth.com) and Indiana shoppable lab test price disclosure (July 2026)
+- Sleep apnea and CPAP:
+  - CMS DMEPOS (durable medical equipment, prosthetics, orthotics and supplies) fee schedule, 2026, all four quarters
+  - Michigan Department of Health and Human Services: Medicaid fee schedule for medical suppliers, October 2026
+  - Insurer Transparency in Coverage files: Blue Cross Blue Shield of Michigan and Blue Care Network Northwood equipment network files, and Priority Health (December 2026)
+  - CMS Medicare Durable Medical Equipment, Devices & Supplies, by Referring Provider and Service and by Supplier and Service, 2024
+
+- GLP-1 drugs:
+  - CMS Medicaid State Drug Utilization Data, 2018–2026 (second quarter)
+  - CMS Medicare Part D Prescribers by Geography and Drug, 2024
+  - U.S. Department of Health and Human Services, ASPE: list and net prices for GLP-1 drugs, 2024
+  - Michigan Department of Health and Human Services: Medicaid bulletins MSA 20-51 (single preferred drug list) and MSA 21-49 (anti-obesity drug coverage), and letter L 25-73 (2026 coverage limits)
 
 ## Limitations
 
@@ -128,6 +166,8 @@ All source data is public:
 - Comparisons count each posted rate once; they are not weighted by how often each service is used.
 - Bad debt in cost reports can include insured patients' unpaid deductibles, and each hospital sets its own financial assistance rules. Cost reports do not show amounts sent to collections.
 - Some hospital files are more than six months old. Each hospital's file date is tracked.
+- CPAP rental totals for Medicaid and private insurers assume the same rate every month; their files don't show rental length or step-downs. Medicare supplier data lists suppliers by their own address, so out-of-state mail-order suppliers serving Michigan patients aren't counted.
+- Medicaid and Medicare drug spending is before manufacturer rebates, which are confidential for each drug. Prescriptions are pharmacy fills, not people, and don't record the diagnosis.
 - Cost report pay figures are as hospitals filed them, mostly before audit, and exclude benefits and contract labor. A few hospitals report hours that give implausible hourly pay. Health systems are as of 2023 and do not reflect 2024 ownership changes.
 
 ## Contact

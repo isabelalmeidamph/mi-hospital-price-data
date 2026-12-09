@@ -1,0 +1,218 @@
+year,quarter,drug,use_type,prescriptions,amount_reimbursed_before_rebates
+2018,1,Trulicity,Diabetes brand,530,366662
+2018,1,Victoza/liraglutide,Diabetes brand,3761,2641855
+2018,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,421,287800
+2018,2,Trulicity,Diabetes brand,646,471404
+2018,2,Victoza/liraglutide,Diabetes brand,4214,2929956
+2018,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,365,249847
+2018,3,Trulicity,Diabetes brand,778,563691
+2018,3,Victoza/liraglutide,Diabetes brand,4567,3416810
+2018,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,381,263258
+2018,4,Ozempic,Diabetes brand,11,7326
+2018,4,Trulicity,Diabetes brand,874,630842
+2018,4,Victoza/liraglutide,Diabetes brand,5268,3995097
+2018,4,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,361,244341
+2019,1,Ozempic,Diabetes brand,409,302237
+2019,1,Trulicity,Diabetes brand,867,598102
+2019,1,Victoza/liraglutide,Diabetes brand,5335,4204665
+2019,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,303,219917
+2019,2,Ozempic,Diabetes brand,1222,909445
+2019,2,Trulicity,Diabetes brand,832,588619
+2019,2,Victoza/liraglutide,Diabetes brand,5380,4209506
+2019,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,277,194171
+2019,3,Ozempic,Diabetes brand,2001,1502859
+2019,3,Trulicity,Diabetes brand,759,530113
+2019,3,Victoza/liraglutide,Diabetes brand,5316,4144314
+2019,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,269,194997
+2019,4,Ozempic,Diabetes brand,2742,2055708
+2019,4,Trulicity,Diabetes brand,648,448197
+2019,4,Victoza/liraglutide,Diabetes brand,5170,4016989
+2019,4,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,225,161895
+2020,1,Ozempic,Diabetes brand,3299,2595981
+2020,1,Trulicity,Diabetes brand,1234,911597
+2020,1,Victoza/liraglutide,Diabetes brand,5119,4190715
+2020,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,232,171323
+2020,2,Ozempic,Diabetes brand,3648,2924519
+2020,2,Trulicity,Diabetes brand,1606,1231598
+2020,2,Victoza/liraglutide,Diabetes brand,4814,4034805
+2020,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,218,161880
+2020,3,Ozempic,Diabetes brand,3693,3039273
+2020,3,Trulicity,Diabetes brand,2064,1635562
+2020,3,Victoza/liraglutide,Diabetes brand,4831,4099272
+2020,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,235,180330
+2020,4,Ozempic,Diabetes brand,2703,2268183
+2020,4,Trulicity,Diabetes brand,1643,1318911
+2020,4,Victoza/liraglutide,Diabetes brand,8050,6884868
+2020,4,Rybelsus,Diabetes brand,28,24984
+2020,4,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,1632,1199592
+2021,1,Ozempic,Diabetes brand,2855,2503570
+2021,1,Trulicity,Diabetes brand,1907,1650450
+2021,1,Victoza/liraglutide,Diabetes brand,10293,9145163
+2021,1,Rybelsus,Diabetes brand,85,74810
+2021,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,2287,1734290
+2021,2,Ozempic,Diabetes brand,3000,2718722
+2021,2,Trulicity,Diabetes brand,4842,4306378
+2021,2,Victoza/liraglutide,Diabetes brand,12550,11316693
+2021,2,Rybelsus,Diabetes brand,167,142096
+2021,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,924,711412
+2021,3,Saxenda,Weight loss brand,25,20377
+2021,3,Ozempic,Diabetes brand,3146,2864760
+2021,3,Trulicity,Diabetes brand,11173,10113284
+2021,3,Victoza/liraglutide,Diabetes brand,12164,11367316
+2021,3,Rybelsus,Diabetes brand,227,202449
+2021,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,650,512890
+2021,4,Saxenda,Weight loss brand,17,17378
+2021,4,Ozempic,Diabetes brand,3298,3050484
+2021,4,Trulicity,Diabetes brand,16209,15118954
+2021,4,Victoza/liraglutide,Diabetes brand,11067,10713082
+2021,4,Rybelsus,Diabetes brand,227,222674
+2021,4,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,509,411304
+2022,1,Wegovy,Weight loss brand,627,813138
+2022,1,Saxenda,Weight loss brand,579,699863
+2022,1,Ozempic,Diabetes brand,3591,3638409
+2022,1,Trulicity,Diabetes brand,20967,20743644
+2022,1,Victoza/liraglutide,Diabetes brand,10443,10794695
+2022,1,Rybelsus,Diabetes brand,265,273039
+2022,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,433,380285
+2022,2,Wegovy,Weight loss brand,1211,1560656
+2022,2,Saxenda,Weight loss brand,3204,3851138
+2022,2,Ozempic,Diabetes brand,4033,4151306
+2022,2,Trulicity,Diabetes brand,27128,27279793
+2022,2,Victoza/liraglutide,Diabetes brand,9826,10464642
+2022,2,Rybelsus,Diabetes brand,382,387870
+2022,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,327,291363
+2022,3,Wegovy,Weight loss brand,936,1193883
+2022,3,Saxenda,Weight loss brand,6401,7678538
+2022,3,Ozempic,Diabetes brand,4328,4350875
+2022,3,Trulicity,Diabetes brand,32051,32298958
+2022,3,Victoza/liraglutide,Diabetes brand,8958,9628206
+2022,3,Rybelsus,Diabetes brand,429,452700
+2022,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,307,273095
+2022,4,Wegovy,Weight loss brand,1246,1613685
+2022,4,Saxenda,Weight loss brand,8961,10688073
+2022,4,Ozempic,Diabetes brand,4649,4587319
+2022,4,Mounjaro,Diabetes brand,32,27342
+2022,4,Trulicity,Diabetes brand,35635,35612354
+2022,4,Victoza/liraglutide,Diabetes brand,8422,9030172
+2022,4,Rybelsus,Diabetes brand,441,492049
+2022,4,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,281,252986
+2023,1,Wegovy,Weight loss brand,10560,13703294
+2023,1,Saxenda,Weight loss brand,9126,10990975
+2023,1,Ozempic,Diabetes brand,6326,6595210
+2023,1,Mounjaro,Diabetes brand,603,607116
+2023,1,Trulicity,Diabetes brand,42710,44735883
+2023,1,Victoza/liraglutide,Diabetes brand,8307,9383249
+2023,1,Rybelsus,Diabetes brand,627,724954
+2023,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,268,234118
+2023,2,Wegovy,Weight loss brand,22035,28490972
+2023,2,Saxenda,Weight loss brand,8031,9662162
+2023,2,Ozempic,Diabetes brand,7417,7741941
+2023,2,Mounjaro,Diabetes brand,2382,2372814
+2023,2,Trulicity,Diabetes brand,48618,51082794
+2023,2,Victoza/liraglutide,Diabetes brand,7302,8343954
+2023,2,Rybelsus,Diabetes brand,634,744940
+2023,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,202,181741
+2023,3,Wegovy,Weight loss brand,19198,24912623
+2023,3,Saxenda,Weight loss brand,5196,6008409
+2023,3,Ozempic,Diabetes brand,7952,8132383
+2023,3,Mounjaro,Diabetes brand,4050,4057645
+2023,3,Trulicity,Diabetes brand,50951,53338516
+2023,3,Victoza/liraglutide,Diabetes brand,6213,7017087
+2023,3,Rybelsus,Diabetes brand,630,719437
+2023,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,169,151710
+2023,4,Wegovy,Weight loss brand,16659,21642259
+2023,4,Zepbound,Weight loss brand,44,45846
+2023,4,Saxenda,Weight loss brand,2354,2802590
+2023,4,Ozempic,Diabetes brand,7540,7624729
+2023,4,Mounjaro,Diabetes brand,5787,5942464
+2023,4,Trulicity,Diabetes brand,46553,47697931
+2023,4,Victoza/liraglutide,Diabetes brand,5193,5587558
+2023,4,Rybelsus,Diabetes brand,635,729480
+2023,4,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,130,114375
+2024,1,Wegovy,Weight loss brand,19407,24630096
+2024,1,Zepbound,Weight loss brand,671,694727
+2024,1,Saxenda,Weight loss brand,760,840769
+2024,1,Ozempic,Diabetes brand,8340,8014374
+2024,1,Mounjaro,Diabetes brand,7635,7363380
+2024,1,Trulicity,Diabetes brand,33938,34555709
+2024,1,Victoza/liraglutide,Diabetes brand,3775,2862612
+2024,1,Rybelsus,Diabetes brand,675,729470
+2024,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,138,125588
+2024,2,Wegovy,Weight loss brand,34682,44079927
+2024,2,Zepbound,Weight loss brand,2866,2869811
+2024,2,Saxenda,Weight loss brand,1832,2097888
+2024,2,Ozempic,Diabetes brand,10367,10024665
+2024,2,Mounjaro,Diabetes brand,8851,8701392
+2024,2,Trulicity,Diabetes brand,29046,28842990
+2024,2,Victoza/liraglutide,Diabetes brand,2868,2122132
+2024,2,Rybelsus,Diabetes brand,845,961628
+2024,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,170,148733
+2024,3,Wegovy,Weight loss brand,43744,55590054
+2024,3,Zepbound,Weight loss brand,8652,8601104
+2024,3,Saxenda,Weight loss brand,1706,2014500
+2024,3,Ozempic,Diabetes brand,11109,10832021
+2024,3,Mounjaro,Diabetes brand,10612,10601657
+2024,3,Trulicity,Diabetes brand,32379,32072276
+2024,3,Victoza/liraglutide,Diabetes brand,2053,1473623
+2024,3,Rybelsus,Diabetes brand,718,845760
+2024,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,156,138178
+2024,4,Wegovy,Weight loss brand,44569,55981919
+2024,4,Zepbound,Weight loss brand,15115,14921257
+2024,4,Saxenda,Weight loss brand,1328,1569254
+2024,4,Ozempic,Diabetes brand,12853,12509157
+2024,4,Mounjaro,Diabetes brand,12270,12609560
+2024,4,Trulicity,Diabetes brand,31199,30428868
+2024,4,Victoza/liraglutide,Diabetes brand,1674,1194930
+2024,4,Rybelsus,Diabetes brand,649,781173
+2024,4,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,107,89740
+2025,1,Wegovy,Weight loss brand,47210,60817223
+2025,1,Zepbound,Weight loss brand,22943,23724977
+2025,1,Saxenda,Weight loss brand,958,1177957
+2025,1,Ozempic,Diabetes brand,17576,17922876
+2025,1,Mounjaro,Diabetes brand,13654,14695475
+2025,1,Trulicity,Diabetes brand,26828,26925670
+2025,1,Victoza/liraglutide,Diabetes brand,869,537776
+2025,1,Rybelsus,Diabetes brand,627,783205
+2025,1,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,84,71223
+2025,2,Wegovy,Weight loss brand,49798,64425257
+2025,2,Zepbound,Weight loss brand,35656,37070967
+2025,2,Saxenda,Weight loss brand,710,869822
+2025,2,Ozempic,Diabetes brand,21498,21986698
+2025,2,Mounjaro,Diabetes brand,15940,17368915
+2025,2,Trulicity,Diabetes brand,23871,24148841
+2025,2,Victoza/liraglutide,Diabetes brand,499,287459
+2025,2,Rybelsus,Diabetes brand,573,717460
+2025,2,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,13,11053
+2025,3,Wegovy,Weight loss brand,49629,64307296
+2025,3,Zepbound,Weight loss brand,46944,48876076
+2025,3,Saxenda,Weight loss brand,475,572761
+2025,3,Ozempic,Diabetes brand,23551,24223556
+2025,3,Mounjaro,Diabetes brand,17614,19331458
+2025,3,Trulicity,Diabetes brand,21072,21403692
+2025,3,Victoza/liraglutide,Diabetes brand,464,268002
+2025,3,Rybelsus,Diabetes brand,578,721105
+2025,3,"Other (Byetta, Bydureon, Soliqua, Xultophy)",Diabetes brand,16,11950
+2025,4,Wegovy,Weight loss brand,48197,62231061
+2025,4,Zepbound,Weight loss brand,56377,58437868
+2025,4,Saxenda,Weight loss brand,299,344712
+2025,4,Ozempic,Diabetes brand,24365,25230994
+2025,4,Mounjaro,Diabetes brand,19320,21382549
+2025,4,Trulicity,Diabetes brand,18863,19260984
+2025,4,Victoza/liraglutide,Diabetes brand,388,226103
+2025,4,Rybelsus,Diabetes brand,514,628344
+2026,1,Wegovy,Weight loss brand,32255,41686817
+2026,1,Zepbound,Weight loss brand,45270,47189376
+2026,1,Saxenda,Weight loss brand,86,104693
+2026,1,Ozempic,Diabetes brand,25948,27865413
+2026,1,Mounjaro,Diabetes brand,20420,23586888
+2026,1,Trulicity,Diabetes brand,16941,17768745
+2026,1,Victoza/liraglutide,Diabetes brand,402,247970
+2026,1,Rybelsus,Diabetes brand,568,713987
+2026,2,Wegovy,Weight loss brand,21986,28453991
+2026,2,Zepbound,Weight loss brand,37074,38592658
+2026,2,Saxenda,Weight loss brand,34,41772
+2026,2,Ozempic,Diabetes brand,27986,30214084
+2026,2,Mounjaro,Diabetes brand,22297,25948258
+2026,2,Trulicity,Diabetes brand,15501,16488116
+2026,2,Victoza/liraglutide,Diabetes brand,321,169026
+2026,2,Rybelsus,Diabetes brand,639,788381

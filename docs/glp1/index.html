@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Profits From GLP-1 Drugs? Michigan Medicaid and Medicare Spending, 2018–2026 | Michigan Hospital Price Transparency Project</title>
+<meta name="description" content="Michigan Medicaid spent $681 million on GLP-1 drugs like Ozempic, Wegovy, Mounjaro and Zepbound in 2025. List prices, rebates, what patients pay, and the policy decisions behind the bill.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+
+:root{color-scheme:light dark;
+--bg:#f6f8ee;--card:#e3edcf;--panel:#fbfcf6;--ink:#1c2a1e;--muted:#4f5e4f;--line:#d6e2c0;--neg:#a9b79c;
+--lime:#9fd62a;--pink:#ff8cc1;--pinktext:#b8165c;--mark:#ffc9e0;--marktext:#1c2a1e;--mark2:#e4f7a8;--link:#2f7d4a;--hosp:#55654f}
+@media (prefers-color-scheme:dark){:root{
+--bg:#121a13;--card:#1e2a1f;--panel:#172118;--ink:#eef3e6;--muted:#b3bfa9;--line:#2f3d2f;--neg:#617260;
+--lime:#b7e64a;--pink:#ff8cc1;--pinktext:#ff9ccb;--mark:#ff8cc1;--marktext:#25101b;--mark2:#b7e64a;--link:#b7e64a;--hosp:#9aab90}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5;font-size:16px}
+main{max-width:1040px;margin:0 auto;padding:28px 20px 48px}
+a{color:var(--link)}
+.site-top{font-size:14px;color:var(--muted);margin:0 0 20px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--marktext);background:var(--mark2);border-radius:999px;padding:4px 10px;margin-bottom:10px}
+h1{margin:0 0 10px;font-size:clamp(28px,4.2vw,40px);font-weight:700;line-height:1.15;letter-spacing:-.015em}
+.hl{background:var(--mark);color:var(--marktext);padding:0 .22em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hl2{background:var(--mark2);color:var(--marktext);padding:0 .22em;border-radius:6px}
+.lede{font-size:18px;margin:0 0 6px;max-width:760px}
+.sub{font-size:14px;color:var(--muted);margin:0 0 24px;max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 32px}
+.stat{background:var(--card);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:28px;font-weight:700;line-height:1.2}
+.stat>span{font-size:14px;color:var(--muted)}
+section{margin:0 0 36px}
+h2{font-size:22px;font-weight:700;margin:0 0 4px;letter-spacing:-.01em}
+.note{font-size:14px;color:var(--muted);margin:0 0 14px;max-width:760px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+.pill{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;background:var(--panel);color:var(--ink);cursor:pointer;min-height:40px}
+.pill[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#1c2a1e;font-weight:600}
+select,input[type=search]{font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);min-height:40px}
+.ladder{display:flex;flex-direction:column;gap:10px}
+.lrow{display:grid;grid-template-columns:minmax(150px,260px) minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.lrow .lab{color:var(--muted)}
+.lrow.key .lab{color:var(--ink);font-weight:600}
+.bar{display:flex;align-items:center;gap:8px;min-width:0}
+.bar i{display:block;height:20px;border-radius:5px;min-width:3px}
+.bar em{font-style:normal;white-space:nowrap}
+.lrow.key em{font-weight:700}
+.lsum{margin:16px 0 0;font-size:16px}
+.lnote{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:12px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:start}
+.map svg{width:100%;height:auto;display:block}
+.vbars{display:flex;flex-direction:column;gap:12px}
+.vb{font-size:14px}
+.vb .t{display:flex;justify-content:space-between;gap:8px}
+.vb .track{height:14px;background:var(--card);border-radius:5px;margin-top:4px;overflow:hidden}
+.vb .track i{display:block;height:100%;border-radius:5px}
+.acc{display:flex;flex-direction:column;gap:12px}
+.arow{display:grid;grid-template-columns:minmax(150px,280px) minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:14px}
+.arow .am{color:var(--muted);text-align:right;white-space:nowrap}
+.tblbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 12px}
+.tblbar label{font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.tablewrap{overflow:auto;max-height:620px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{position:sticky;top:0;background:var(--card);text-align:right;font-weight:600;padding:0;border-bottom:1px solid var(--line);vertical-align:bottom}
+th:nth-child(-n+2){text-align:left}
+th button{font:inherit;font-weight:600;color:var(--ink);background:none;border:0;padding:10px 12px;cursor:pointer;text-align:inherit;width:100%}
+td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+td:nth-child(2){text-align:left;white-space:normal;min-width:220px}
+td:first-child{text-align:left;color:var(--muted);font-variant-numeric:tabular-nums}
+td.q{color:var(--pinktext);font-weight:600}
+td.na{color:var(--muted)}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--card) 35%,transparent)}
+.count{font-size:13px;color:var(--muted)}
+details{border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-weight:600}
+details li{margin:0 0 6px;font-size:14px}
+.site-foot{margin-top:36px;font-size:13px;color:var(--muted)}
+@media (max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.lrow,.arow{grid-template-columns:1fr}.arow .am{text-align:left}}
+
+.lede,.sub,.note{max-width:none}
+.lede+.lede{margin-top:10px}
+:root{--wl:#e0569a;--dm:#3f8f5a;--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#eda100;--s5:#e87ba4;--s6:#008300;--grid:#d6e2c0}
+@media (prefers-color-scheme:dark){:root{--wl:#ff8cc1;--dm:#7cc48f;--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--s5:#d55181;--s6:#0ca30c;--grid:#2f3d2f}}
+.chip{font-weight:600;padding:0 .3em;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone;color:var(--marktext)}
+.chip.wl{background:color-mix(in srgb,var(--wl) 35%,transparent);color:var(--ink)}
+.chip.dm{background:color-mix(in srgb,var(--dm) 30%,transparent);color:var(--ink)}
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:inherit;fill:var(--muted);font-size:12px}
+.chart .ev text{fill:var(--ink);font-size:12px;font-weight:600}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:8px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-110%);opacity:0;transition:opacity .1s;z-index:5}
+.tip b{display:block}
+.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:0}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.flow li{background:var(--card);border-radius:12px;padding:14px 14px 16px;font-size:14px}
+.flow li .d{display:inline-block;font-size:12px;font-weight:700;background:var(--lime);color:#1c2a1e;border-radius:999px;padding:3px 9px;margin-bottom:8px}
+.flow li b{display:block;font-size:15px;margin-bottom:4px}
+.flow li .big{display:block;font-size:22px;font-weight:700;margin-top:8px}
+.callout{margin-top:14px;border-radius:12px;padding:14px 16px;font-size:15px;background:color-mix(in srgb,var(--mark) 45%,var(--panel))}
+.callout b{display:block;font-size:17px;margin-bottom:4px}
+.terms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.terms div{background:var(--card);border-radius:10px;padding:12px;font-size:14px}
+.terms b{display:block;font-size:15px;margin-bottom:2px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.calc .lbl{font-size:13px;color:var(--muted);margin:0 0 6px;font-weight:600}
+.out{background:var(--card);border-radius:12px;padding:16px}
+.out .you{font-size:34px;font-weight:700;line-height:1.1}
+.out p{margin:8px 0 0;font-size:14px}
+.pbar{height:22px;border-radius:5px;background:var(--panel);border:1px solid var(--line);position:relative;margin-top:12px;overflow:hidden}
+.pbar i{position:absolute;top:0;bottom:0;left:0;border-radius:4px}
+.pbar u{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);text-decoration:none}
+.plegend{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:4px}
+.ladder .lrow{grid-template-columns:minmax(170px,300px) minmax(0,1fr)}
+.lrow .lab small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.ln{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ln div{display:flex;align-items:center;gap:8px}
+.ln i{display:block;height:12px;border-radius:4px;min-width:3px}
+.ln em{font-style:normal;font-size:13px;white-space:nowrap}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 14px 18px;font-size:14px;display:grid;grid-template-columns:80px minmax(0,1fr);gap:4px}
+.tl li::before{content:"";position:absolute;left:-8px;top:5px;width:13px;height:13px;border-radius:999px;background:var(--panel);border:3px solid var(--neg)}
+.tl li.k::before{border-color:var(--wl);background:var(--wl)}
+.tl li b{font-weight:700}
+.tl li .y{font-weight:700;color:var(--ink)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.chg{display:grid;grid-template-columns:110px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:14px;margin:0 0 10px}
+.chg .tr{height:20px;background:var(--card);border-radius:5px;position:relative}
+.chg .tr i{position:absolute;top:0;bottom:0;left:0;border-radius:5px}
+.chg .tr u{position:absolute;top:0;bottom:0;right:0;border-radius:0 5px 5px 0;text-decoration:none;background:repeating-linear-gradient(135deg,transparent 0 5px,color-mix(in srgb,var(--neg) 55%,transparent) 5px 8px)}
+.chg em{font-style:normal;font-weight:700;text-align:right}
+.srow2{display:grid;grid-template-columns:150px minmax(0,1fr) 84px;gap:10px;align-items:center;font-size:14px;padding:3px 0}
+.srow2.mi .sn{font-weight:700}
+.srow2 .seg{display:flex;height:16px}
+.srow2 .seg i{display:block;height:100%}
+.srow2 .seg i:first-child{border-radius:4px 0 0 4px}
+.srow2 .seg i:last-child{border-radius:0 4px 4px 0}
+.srow2 .seg i+i{margin-left:2px}
+.srow2 em{font-style:normal;text-align:right;white-space:nowrap}
+td:nth-child(2){min-width:140px}
+@media (max-width:760px){.ladder .lrow{grid-template-columns:1fr;gap:4px}.flow,.terms,.calc,.cols{grid-template-columns:1fr}.terms{grid-template-columns:1fr 1fr}.srow2{grid-template-columns:90px minmax(0,1fr) 70px}}
+</style>
+</head>
+<body>
+<main>
+<p class="site-top"><a href="../">Michigan Hospital Price Transparency Project</a> · Interactive dashboard</p>
+<noscript><p>This page needs JavaScript to draw its charts. The data are available as CSV files: <a href="mi-medicaid-glp1-by-quarter-2018-2026.csv">Michigan Medicaid by quarter</a>, <a href="mi-medicare-partd-glp1-2024.csv">Michigan Medicare Part D 2024</a>, <a href="medicaid-glp1-by-state-2025-2026.csv">Medicaid by state</a>.</p></noscript>
+<span class="tag">Prescription drugs</span>
+<h1>Michigan Medicaid spent <span class="hl">$681 million</span> on GLP-1 drugs in 2025. Who profits?</h1>
+<p class="lede">GLP-1 drugs (glucagon-like peptide-1 receptor agonists) such as Ozempic, Mounjaro, Wegovy and Zepbound began as diabetes medicines. Approvals for weight loss turned them into a fast-growing public expense: Michigan Medicaid paid <span class="hl2">$16 million</span> for them in 2018 and <span class="hl">$681 million</span> in 2025, before rebates.</p>
+<p class="lede">The price on the bill is rarely the price anyone pays. Drug makers set a list price, then pay rebates back to insurers and pharmacy benefit managers (PBMs, the companies that run drug benefits for insurers). Patients paying a deductible or coinsurance pay on the <span class="hl">list price</span>, not the discounted one.</p>
+<p class="sub">Medicaid State Drug Utilization Data 2018–2026 (second quarter), Medicare Part D Prescribers by Geography and Drug 2024, U.S. Department of Health and Human Services (HHS) list and net price estimates for 2024, and Michigan Department of Health and Human Services (MDHHS) policy bulletins. All Medicaid and Medicare dollar amounts are before manufacturer rebates.</p>
+<div class="cards" id="cards"></div>
+
+<section aria-labelledby="trend-h">
+<h2 id="trend-h">From a diabetes line item to $681 million a year</h2>
+<p class="note">Michigan Medicaid, fee-for-service and health plans combined, by quarter. <span class="chip wl">Weight-loss brands</span> are Wegovy, Zepbound and Saxenda; <span class="chip dm">diabetes brands</span> are Ozempic, Mounjaro, Trulicity, Victoza, Rybelsus and older drugs. Hover or tap a bar for details.</p>
+<div class="panel">
+<div class="pills" role="group" aria-label="Measure">
+<button class="pill" data-m="amt" aria-pressed="true">Spending</button>
+<button class="pill" data-m="rx" aria-pressed="false">Prescriptions</button>
+</div>
+<div class="chart" id="trend"></div>
+<div class="legend"><span><i style="background:var(--wl)"></i>Weight-loss brands</span><span><i style="background:var(--dm)"></i>Diabetes brands</span><span>Dashed lines: Michigan policy changes (1 single drug list, 2 weight-loss coverage, 3 restriction)</span></div>
+</div>
+</section>
+
+<section aria-labelledby="dec-h">
+<h2 id="dec-h">Three state decisions shaped the bill</h2>
+<p class="note">Each one shows up in the data the quarter it took effect.</p>
+<ol class="flow">
+<li><span class="d">October 2020</span><b>One preferred drug list, built around rebates</b>All Medicaid health plans had to follow the state's single preferred drug list. MDHHS said the goal was to "maximize drug manufacturer rebates" for an estimated $182.9 million in savings. Prescriptions shifted between brands within one quarter.<span class="big">Victoza +67% in one quarter</span></li>
+<li><span class="d">February 2022</span><b>Medicaid starts covering GLP-1s for weight loss</b>Michigan was one of only 16 states to cover these drugs for obesity, with prior authorization. Saxenda took off first; Wegovy stayed low during national shortages that began in 2022.<span class="big">$37M → $188M a quarter</span></li>
+<li><span class="d">January 2026</span><b>Coverage for weight loss is cut back</b>The state budget limited weight-loss coverage to people with a body mass index (BMI) of 40 or more who have tried other options, projecting $240 million in savings. Diabetes coverage did not change.<span class="big">Weight-loss prescriptions −44%</span></li>
+</ol>
+</section>
+
+<section aria-labelledby="drug-h">
+<h2 id="drug-h">Which drugs Medicaid paid for</h2>
+<p class="note">Prescriptions per quarter for the six biggest GLP-1 brands. Prescriptions are fills, not people, and a fill can cover one or more months.</p>
+<div class="panel">
+<div class="chart" id="drugs"></div>
+<div class="legend" id="druglegend"></div>
+</div>
+</section>
+
+<section aria-labelledby="cut-h">
+<h2 id="cut-h">After the cut, Zepbound held on better</h2>
+<p class="note">Change in prescriptions from the last quarter of 2025 to the second quarter of 2026.</p>
+<div class="panel">
+<div id="cut"></div>
+<p class="lnote">The striped part is the drop. Both drugs lost patients, but Zepbound fell less. One possible reason: Zepbound is also approved for moderate-to-severe sleep apnea in adults with obesity, a use the 2026 restriction does not limit. The data don't record why a drug was prescribed, so this is a lead, not proof. Zepbound was also still growing when the cut came.</p>
+</div>
+</section>
+
+<section aria-labelledby="net-h">
+<h2 id="net-h">The rebate is built into the list price</h2>
+<p class="note">Monthly list price and average net price (after rebates and discounts) in 2024, estimated by HHS. The gap is what flows back from the drug maker to insurers and PBMs.</p>
+<div class="panel">
+<div class="ladder" id="netlad"></div>
+<div class="legend"><span><i style="background:var(--wl)"></i>List price (what deductibles and coinsurance are based on)</span><span><i style="background:var(--dm)"></i>Net price (what insurers pay after rebates)</span></div>
+</div>
+<div class="callout"><b>Drug makers don't lose money on rebates.</b>Across U.S. brand-name drugs, each $1 increase in rebates was associated with a $1.17 increase in list price (University of Southern California Schaeffer Center, 2020). Ozempic's list price rose 43% from 2018 to 2024 while its net price fell 45%. When Novo Nordisk announced it would cut list prices to $675 a month in 2027, it said it did not expect the net price to change.</div>
+</section>
+
+<section aria-labelledby="pay-h">
+<h2 id="pay-h">What you pay depends on the list price</h2>
+<p class="note">In one study, only 14% of insured Americans could correctly explain all four basic terms below (Loewenstein and others, 2013).</p>
+<div class="terms">
+<div><b>Deductible</b>What you pay in full each year before your plan starts paying. Drugs bought while you're in your deductible cost you the full list price.</div>
+<div><b>Coinsurance</b>A percentage of the drug's price you pay after the deductible, for example 20%. It's a percentage of the list price, not the net price.</div>
+<div><b>Copay</b>A flat amount per prescription, like $25, no matter the price.</div>
+<div><b>Out-of-pocket maximum</b>The most you pay in a year. After that the plan pays 100%.</div>
+</div>
+<div class="panel calc">
+<div>
+<p class="lbl">Drug</p>
+<div class="pills" id="cdrug" role="group" aria-label="Drug"></div>
+<p class="lbl">Your situation</p>
+<div class="pills" id="csit" role="group" aria-label="Situation"></div>
+</div>
+<div class="out" id="cout" aria-live="polite"></div>
+</div>
+</section>
+
+<section aria-labelledby="many-h">
+<h2 id="many-h">One drug, many prices</h2>
+<p class="note">Monthly prices for the same medicine, depending on who is paying.</p>
+<div class="panel">
+<div class="pills" id="mdrug" role="group" aria-label="Drug"></div>
+<div class="ladder" id="many"></div>
+</div>
+</section>
+
+<section aria-labelledby="mc-h">
+<h2 id="mc-h">Medicare in Michigan: $1 billion, almost all for diabetes</h2>
+<p class="note">Medicare Part D drug cost for GLP-1 prescriptions written by Michigan prescribers in 2024, before rebates. Federal law bars Part D from covering drugs used only for weight loss, which is why Wegovy is small and Zepbound is absent.</p>
+<div class="panel">
+<div class="ladder" id="partd"></div>
+<p class="lnote" id="partdnote"></p>
+</div>
+</section>
+
+<section aria-labelledby="ap-h">
+<h2 id="ap-h">The approval decides who pays</h2>
+<p class="note">Until July 2026, Medicare could cover a weight-loss drug only once it was approved for another medical use. Each new approval opened a new group of payers.</p>
+<div class="panel cols">
+<ul class="tl">
+<li><span class="y">2005</span>Byetta, the first GLP-1 drug, approved for type 2 diabetes</li>
+<li><span class="y">2010</span>Victoza (liraglutide) for diabetes</li>
+<li class="k"><span class="y">2014</span>Saxenda, the first GLP-1 approved for weight loss; Trulicity for diabetes</li>
+<li><span class="y">2017</span>Ozempic (semaglutide) for diabetes</li>
+<li class="k"><span class="y">2021</span>Wegovy (semaglutide) for weight loss</li>
+<li><span class="y">2022</span>Mounjaro (tirzepatide) for diabetes</li>
+<li class="k"><span class="y">2023</span>Zepbound (tirzepatide) for weight loss</li>
+<li class="k"><span class="y">Mar 2024</span>Wegovy approved to lower heart attack and stroke risk</li>
+<li class="k"><span class="y">Dec 2024</span>Zepbound approved for sleep apnea in adults with obesity</li>
+<li class="k"><span class="y">Jul 2026</span>Medicare GLP-1 Bridge: $50 a month for weight loss, through 2027</li>
+</ul>
+<div>
+<p style="margin-top:0"><b>Same molecule, different names, different payers.</b> Ozempic and Wegovy are both semaglutide; Mounjaro and Zepbound are both tirzepatide. The diabetes brand and the weight-loss brand carry separate approvals, prices and coverage rules.</p>
+<p><b>The sleep apnea approval was paid for by the maker.</b> Zepbound became the first drug approved for obstructive sleep apnea in December 2024, based on two one-year trials sponsored by Eli Lilly. Adults on Zepbound lost up to about 20% of their weight and had at least 25 fewer breathing interruptions an hour; up to half no longer had symptoms after a year. The approval also opened a path to Medicare coverage that weight loss alone did not.</p>
+<p><b>It's a long-term subscription.</b> Like a CPAP (continuous positive airway pressure) machine for sleep apnea, these drugs are taken month after month. Michigan Medicaid paid an average of $1,038 per Zepbound prescription in 2025.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="st-h">
+<h2 id="st-h">Michigan had the fourth-largest Medicaid GLP-1 bill</h2>
+<p class="note">Medicaid GLP-1 spending in 2025 for the 15 highest-spending states, before rebates. Most states never covered these drugs for weight loss; their bills are almost entirely diabetes brands.</p>
+<div class="panel">
+<div id="states"></div>
+<div class="legend"><span><i style="background:var(--wl)"></i>Weight-loss brands</span><span><i style="background:var(--dm)"></i>Diabetes brands</span></div>
+<p class="lnote">California, the largest, ended Medi-Cal coverage of GLP-1s for weight loss on January 1, 2026; its weight-loss prescriptions fell from 523,015 in the last quarter of 2025 to 34,441 in the second quarter of 2026.</p>
+</div>
+</section>
+
+<section aria-labelledby="tbl-h">
+<h2 id="tbl-h">Michigan Medicaid by drug and quarter</h2>
+<div class="tblbar">
+<label>Show <select id="tmode"><option value="amt">Spending</option><option value="rx">Prescriptions</option></select></label>
+<label>Years <select id="tyear"></select></label>
+<span class="count"><a href="mi-medicaid-glp1-by-quarter-2018-2026.csv" download data-goatcounter-click="download-mi-medicaid-glp1-by-quarter" data-goatcounter-title="Data download">Download Michigan Medicaid data (CSV)</a> · <a href="mi-medicare-partd-glp1-2024.csv" download data-goatcounter-click="download-mi-medicare-partd-glp1-2024" data-goatcounter-title="Data download">Medicare Part D 2024 (CSV)</a> · <a href="medicaid-glp1-by-state-2025-2026.csv" download data-goatcounter-click="download-medicaid-glp1-by-state" data-goatcounter-title="Data download">All states (CSV)</a></span>
+</div>
+<div class="tablewrap"><table id="tbl"></table></div>
+</section>
+
+<section>
+<details>
+<summary>About the data</summary>
+<ul>
+<li><b>Medicaid State Drug Utilization Data (SDUD)</b>, Centers for Medicare &amp; Medicaid Services (CMS), 2018 through the second quarter of 2026 (files updated July and November 2026). Michigan fee-for-service and managed care rows were combined. "Spending" is the total amount reimbursed to pharmacies, including the federal share, <b>before manufacturer rebates</b>. CMS suppresses rows with fewer than 11 prescriptions; those rows are left out, so totals are slightly low, more so in early years.</li>
+<li>Weight-loss brands are Wegovy, Zepbound and Saxenda (and Saxenda's generic, liraglutide, when labeled as such). Michigan's diabetes brands are also sometimes prescribed off-label for weight loss, and the data don't record diagnosis. Prescriptions are pharmacy fills, not people.</li>
+<li><b>Medicare Part D Prescribers by Geography and Drug, 2024</b>, CMS. Rows for Michigan prescribers. "Drug cost" is before rebates; "patient cost sharing" sums the low-income-subsidy and non-subsidy columns.</li>
+<li><b>List and net prices</b> are national 2024 averages for a one-month supply from the HHS Office of the Assistant Secretary for Planning and Evaluation (ASPE), based on SSR Health data. The calculator uses them as a simplified example; real plans differ, and net prices vary by insurer.</li>
+<li>Self-pay prices are from Eli Lilly (LillyDirect) and Novo Nordisk; Medicare prices are from CMS's 2027 negotiated prices and the Medicare GLP-1 Bridge.</li>
+<li>This page is not medical advice. Prices and coverage rules change often.</li>
+</ul>
+<p style="font-size:14px"><b>Sources</b></p>
+<ul>
+<li><a href="https://www.medicaid.gov/medicaid/prescription-drugs/state-drug-utilization-data">CMS, State Drug Utilization Data</a></li>
+<li><a href="https://data.cms.gov/provider-summary-by-type-of-service/medicare-part-d-prescribers/medicare-part-d-prescribers-by-geography-and-drug">CMS, Medicare Part D Prescribers by Geography and Drug</a></li>
+<li><a href="https://www.michigan.gov/documents/mdhhs/MSA_20-51_695442_7.pdf">MDHHS bulletin MSA 20-51, Single Preferred Drug List, effective October 1, 2020</a> and <a href="https://michigan.magellanrx.com/provider/external/medicaid/mi/doc/en-us/MIRx_DUR_board_materials_20200908.pdf">Drug Utilization Review Board materials, September 8, 2020</a></li>
+<li><a href="https://www.michigan.gov/documents/mdhhs/2146-Pharmacy-P_742384_7.pdf">MDHHS bulletin MSA 21-49, anti-obesity drug coverage, effective February 1, 2022</a></li>
+<li><a href="https://content.govdelivery.com/attachments/MIDHHS/2025/12/08/file_attachments/3486243/Numbered%20Letter%20L%2025-73-Pharmacy-Final.pdf">MDHHS letter L 25-73, obesity drug coverage from January 1, 2026</a>; <a href="https://www.michiganpublic.org/health/2025-10-21/michigan-cuts-off-weight-loss-drugs-for-most-medicaid-patients-saving-240-million">Michigan Public, October 2025</a>; <a href="https://ihpi.umich.edu/news-events/news/expert-qa-michigan-medicaids-new-limits-glp-1-weight-management-medications">University of Michigan Institute for Healthcare Policy and Innovation Q&amp;A</a></li>
+<li><a href="https://crcmich.org/?p=14421">Citizens Research Council of Michigan</a> (GLP-1 shortages, 2022–2024)</li>
+<li><a href="https://aspe.hhs.gov/sites/default/files/documents/127bd5b3347b34be31ac5c6b5ed30e6a/medicare-coverage-anti-obesity-meds.pdf">ASPE, Medicare Coverage of Anti-Obesity Medications, November 2024</a> (list and net prices)</li>
+<li><a href="https://healthpolicy.usc.edu/research/the-association-between-drug-rebates-and-list-prices/">Sood and others, The Association Between Drug Rebates and List Prices, USC Schaeffer Center, 2020</a></li>
+<li><a href="https://www.novonordisk-us.com/media/news-archive/news-details.html?id=916505">Novo Nordisk, list price reduction effective January 1, 2027</a>; <a href="https://www.axios.com/2026/02/24/novo-nordisk-obesity-drug-price-cut">Axios</a></li>
+<li><a href="https://www.cmu.edu/news/stories/archives/2013/august/aug1_understandinghealthinsurance.html">Loewenstein and others, Consumers' Misunderstanding of Health Insurance, 2013</a></li>
+<li><a href="https://lilly.com/lillydirect/medicines/zepbound">LillyDirect Zepbound self-pay prices</a>; <a href="https://investor.lilly.com/node/51756">Eli Lilly, Zepbound sleep apnea approval, December 20, 2024</a>; <a href="https://clinicaltrials.gov/study/NCT05412004">SURMOUNT-OSA trials (sponsor: Eli Lilly)</a></li>
+<li><a href="https://www.npr.org/sections/shots-health-news/2025/11/26/nx-s1-5621944/medicare-drug-prices-ozempic-and-wegovy">NPR, Medicare's negotiated semaglutide price</a>; <a href="https://www.medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf">Medicare GLP-1 Bridge fact sheet</a></li>
+<li><a href="https://www.milliman.com/de-DE/insight/evolving-landscape-obesity-coverage-medicaid">Milliman, Medicaid obesity drug coverage</a> (California)</li>
+</ul>
+</details>
+</section>
+<p class="site-foot">Michigan Hospital Price Transparency Project · Isabel Pereira de Almeida, MPH · Data updated December 2026</p>
+</main>
+<script>
+const D = {"q": ["2018 Q1", "2018 Q2", "2018 Q3", "2018 Q4", "2019 Q1", "2019 Q2", "2019 Q3", "2019 Q4", "2020 Q1", "2020 Q2", "2020 Q3", "2020 Q4", "2021 Q1", "2021 Q2", "2021 Q3", "2021 Q4", "2022 Q1", "2022 Q2", "2022 Q3", "2022 Q4", "2023 Q1", "2023 Q2", "2023 Q3", "2023 Q4", "2024 Q1", "2024 Q2", "2024 Q3", "2024 Q4", "2025 Q1", "2025 Q2", "2025 Q3", "2025 Q4", "2026 Q1", "2026 Q2"], "drugs": ["Wegovy", "Zepbound", "Saxenda", "Ozempic", "Mounjaro", "Trulicity", "Victoza/liraglutide", "Rybelsus", "Other GLP-1 (Byetta, Bydureon, Soliqua)"], "rx": {"Wegovy": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 627, 1211, 936, 1246, 10560, 22035, 19198, 16659, 19407, 34682, 43744, 44569, 47210, 49798, 49629, 48197, 32255, 21986], "Zepbound": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 44, 671, 2866, 8652, 15115, 22943, 35656, 46944, 56377, 45270, 37074], "Saxenda": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 25, 17, 579, 3204, 6401, 8961, 9126, 8031, 5196, 2354, 760, 1832, 1706, 1328, 958, 710, 475, 299, 86, 34], "Ozempic": [0, 0, 0, 11, 409, 1222, 2001, 2742, 3299, 3648, 3693, 2703, 2855, 3000, 3146, 3298, 3591, 4033, 4328, 4649, 6326, 7417, 7952, 7540, 8340, 10367, 11109, 12853, 17576, 21498, 23551, 24365, 25948, 27986], "Mounjaro": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32, 603, 2382, 4050, 5787, 7635, 8851, 10612, 12270, 13654, 15940, 17614, 19320, 20420, 22297], "Trulicity": [530, 646, 778, 874, 867, 832, 759, 648, 1234, 1606, 2064, 1643, 1907, 4842, 11173, 16209, 20967, 27128, 32051, 35635, 42710, 48618, 50951, 46553, 33938, 29046, 32379, 31199, 26828, 23871, 21072, 18863, 16941, 15501], "Victoza/liraglutide": [3761, 4214, 4567, 5268, 5335, 5380, 5316, 5170, 5119, 4814, 4831, 8050, 10293, 12550, 12164, 11067, 10443, 9826, 8958, 8422, 8307, 7302, 6213, 5193, 3775, 2868, 2053, 1674, 869, 499, 464, 388, 402, 321], "Rybelsus": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28, 85, 167, 227, 227, 265, 382, 429, 441, 627, 634, 630, 635, 675, 845, 718, 649, 627, 573, 578, 514, 568, 639], "Other GLP-1 (Byetta, Bydureon, Soliqua)": [421, 365, 381, 361, 303, 277, 269, 225, 232, 218, 235, 1632, 2287, 924, 650, 509, 433, 327, 307, 281, 268, 202, 169, 130, 138, 170, 156, 107, 84, 13, 16, 0, 0, 0]}, "amt": {"Wegovy": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 813138, 1560656, 1193883, 1613685, 13703294, 28490972, 24912623, 21642259, 24630096, 44079927, 55590054, 55981919, 60817223, 64425257, 64307296, 62231061, 41686817, 28453991], "Zepbound": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 45846, 694727, 2869811, 8601104, 14921257, 23724977, 37070967, 48876076, 58437868, 47189376, 38592658], "Saxenda": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20377, 17378, 699863, 3851138, 7678538, 10688073, 10990975, 9662162, 6008409, 2802590, 840769, 2097888, 2014500, 1569254, 1177957, 869822, 572761, 344712, 104693, 41772], "Ozempic": [0, 0, 0, 7326, 302237, 909445, 1502859, 2055708, 2595981, 2924519, 3039273, 2268183, 2503570, 2718722, 2864760, 3050484, 3638409, 4151306, 4350875, 4587319, 6595210, 7741941, 8132383, 7624729, 8014374, 10024665, 10832021, 12509157, 17922876, 21986698, 24223556, 25230994, 27865413, 30214084], "Mounjaro": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 27342, 607116, 2372814, 4057645, 5942464, 7363380, 8701392, 10601657, 12609560, 14695475, 17368915, 19331458, 21382549, 23586888, 25948258], "Trulicity": [366662, 471404, 563691, 630842, 598102, 588619, 530113, 448197, 911597, 1231598, 1635562, 1318911, 1650450, 4306378, 10113284, 15118954, 20743644, 27279793, 32298958, 35612354, 44735883, 51082794, 53338516, 47697931, 34555709, 28842990, 32072276, 30428868, 26925670, 24148841, 21403692, 19260984, 17768745, 16488116], "Victoza/liraglutide": [2641855, 2929956, 3416810, 3995097, 4204665, 4209506, 4144314, 4016989, 4190715, 4034805, 4099272, 6884868, 9145163, 11316693, 11367316, 10713082, 10794695, 10464642, 9628206, 9030172, 9383249, 8343954, 7017087, 5587558, 2862612, 2122132, 1473623, 1194930, 537776, 287459, 268002, 226103, 247970, 169026], "Rybelsus": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 24984, 74810, 142096, 202449, 222674, 273039, 387870, 452700, 492049, 724954, 744940, 719437, 729480, 729470, 961628, 845760, 781173, 783205, 717460, 721105, 628344, 713987, 788381], "Other GLP-1 (Byetta, Bydureon, Soliqua)": [287800, 249847, 263258, 244341, 219917, 194171, 194997, 161895, 171323, 161880, 180330, 1199592, 1734290, 711412, 512890, 411304, 380285, 291363, 273095, 252986, 234118, 181741, 151710, 114375, 125588, 148733, 138178, 89740, 71223, 11053, 11950, 0, 0, 0]}, "partd": [{"b": "Ozempic", "cst": 392396208, "fills": 436285, "benes": 59414, "oop": 19668075}, {"b": "Trulicity", "cst": 268890839, "fills": 285865, "benes": 39944, "oop": 11512403}, {"b": "Mounjaro", "cst": 255218740, "fills": 249696, "benes": 37369, "oop": 14653463}, {"b": "Rybelsus", "cst": 55899956, "fills": 62092, "benes": 9226, "oop": 2409305}, {"b": "Wegovy", "cst": 9357665, "fills": 7109, "benes": 1533, "oop": 656357}, {"b": "Bydureon Bcise", "cst": 8847064, "fills": 11116, "benes": 1470, "oop": 498720}, {"b": "Victoza 3-Pak", "cst": 8268338, "fills": 11621, "benes": 2408, "oop": 511874}, {"b": "Soliqua 100-33", "cst": 6115517, "fills": 9810, "benes": 1229, "oop": 242392}, {"b": "Xultophy 100-3.6", "cst": 2756532, "fills": 3069, "benes": 400, "oop": 75743}, {"b": "Victoza 2-Pak", "cst": 2142793, "fills": 4060, "benes": 1230, "oop": 166610}, {"b": "Liraglutide", "cst": 1591387, "fills": 2686, "benes": 756, "oop": 103269}, {"b": "Byetta", "cst": 888070, "fills": 1130, "benes": 156, "oop": 54908}], "states": [{"s": "CA", "t": 3462454100, "wl": 2070112322, "a": 523015, "b": 34441}, {"s": "PA", "t": 951603111, "wl": 553500337, "a": 129530, "b": 2498}, {"s": "NY", "t": 942224635, "wl": 315491, "a": 197, "b": 3459}, {"s": "MI", "t": 681001364, "wl": 422855978, "a": 104873, "b": 59094}, {"s": "NC", "t": 589983581, "wl": 301989481, "a": 10370, "b": 102788}, {"s": "OH", "t": 409432557, "wl": 13520084, "a": 4606, "b": 6999}, {"s": "MA", "t": 404286817, "wl": 227518937, "a": 59775, "b": 58617}, {"s": "WI", "t": 327666152, "wl": 206118930, "a": 49686, "b": 63114}, {"s": "IL", "t": 305609149, "wl": 3485913, "a": 1302, "b": 1466}, {"s": "MO", "t": 284858235, "wl": 133071924, "a": 59736, "b": 88639}, {"s": "MN", "t": 254978016, "wl": 153575442, "a": 33339, "b": 26138}, {"s": "KY", "t": 238312893, "wl": 3329239, "a": 1767, "b": 2701}, {"s": "LA", "t": 230704938, "wl": 2813324, "a": 1070, "b": 3773}, {"s": "VA", "t": 230060569, "wl": 53479799, "a": 10790, "b": 11888}, {"s": "IN", "t": 203919545, "wl": 9998805, "a": 4116, "b": 5512}, {"s": "CT", "t": 202811051, "wl": 6636744, "a": 3443, "b": 7051}, {"s": "TX", "t": 179006610, "wl": 6399470, "a": 1987, "b": 4959}, {"s": "NJ", "t": 151455506, "wl": 11982031, "a": 4539, "b": 3974}, {"s": "TN", "t": 144099476, "wl": 49866684, "a": 25701, "b": 54528}, {"s": "MD", "t": 142721723, "wl": 3402856, "a": 1358, "b": 2778}, {"s": "FL", "t": 128023339, "wl": 1447153, "a": 400, "b": 1034}, {"s": "CO", "t": 127197169, "wl": 14950406, "a": 5603, "b": 9377}, {"s": "AZ", "t": 98191728, "wl": 1117409, "a": 241, "b": 437}, {"s": "WV", "t": 91584548, "wl": 344929, "a": 192, "b": 859}, {"s": "IA", "t": 87322574, "wl": 6705775, "a": 2654, "b": 4341}, {"s": "OK", "t": 83862796, "wl": 875180, "a": 191, "b": 822}, {"s": "WA", "t": 82594693, "wl": 3980554, "a": 1903, "b": 3657}, {"s": "NV", "t": 81867406, "wl": 1497915, "a": 558, "b": 1730}, {"s": "AL", "t": 72334685, "wl": 1707603, "a": 742, "b": 1225}, {"s": "MS", "t": 70712839, "wl": 42488780, "a": 9861, "b": 13135}, {"s": "OR", "t": 67388066, "wl": 5137712, "a": 2321, "b": 3258}, {"s": "SC", "t": 64976378, "wl": 14095913, "a": 3326, "b": 1938}, {"s": "NM", "t": 64554359, "wl": 118984, "a": 0, "b": 223}, {"s": "KS", "t": 53582490, "wl": 36150592, "a": 9573, "b": 8242}, {"s": "GA", "t": 52453569, "wl": 2080659, "a": 588, "b": 1074}, {"s": "PR", "t": 51822634, "wl": 22766974, "a": 8798, "b": 0}, {"s": "RI", "t": 48917173, "wl": 15116631, "a": 3781, "b": 4929}, {"s": "ID", "t": 46072822, "wl": 2583910, "a": 870, "b": 1503}, {"s": "ME", "t": 40612861, "wl": 2096095, "a": 703, "b": 583}, {"s": "NH", "t": 37487064, "wl": 23073921, "a": 5322, "b": 628}, {"s": "NE", "t": 36118380, "wl": 526528, "a": 282, "b": 463}, {"s": "HI", "t": 34217120, "wl": 370891, "a": 84, "b": 148}, {"s": "UT", "t": 28650984, "wl": 148845, "a": 116, "b": 719}, {"s": "DC", "t": 28123552, "wl": 436250, "a": 172, "b": 504}, {"s": "MT", "t": 22195107, "wl": 239077, "a": 37, "b": 86}, {"s": "AK", "t": 22146459, "wl": 1378946, "a": 705, "b": 1271}, {"s": "DE", "t": 21360800, "wl": 729035, "a": 9333, "b": 5619}, {"s": "AR", "t": 18868693, "wl": 242960, "a": 80, "b": 167}, {"s": "VT", "t": 18531513, "wl": 1210889, "a": 591, "b": 1040}, {"s": "SD", "t": 15709847, "wl": 0, "a": 0, "b": 71}, {"s": "ND", "t": 3605150, "wl": 0, "a": 0, "b": 0}, {"s": "WY", "t": 2244963, "wl": 144167, "a": 14, "b": 299}], "per25": {"Other GLP-1 (Byetta, Bydureon, Soliqua)": 834, "Saxenda": 1214, "Victoza/liraglutide": 594, "Zepbound": 1038, "Mounjaro": 1094, "Ozempic": 1027, "Rybelsus": 1244, "Trulicity": 1012, "Wegovy": 1292}};
+const $=s=>document.querySelector(s);
+const fm=v=>v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(v>=1e8?0:1)+'M':'$'+Math.round(v).toLocaleString();
+const fn=v=>Math.round(v).toLocaleString();
+const WL=['Wegovy','Zepbound','Saxenda'];
+const N=D.q.length;
+const sumBy=(m,set,inc)=>D.q.map((_,i)=>D.drugs.filter(d=>inc?set.includes(d):!set.includes(d)).reduce((s,d)=>s+D[m][d][i],0));
+const yr=(y)=>D.q.map((q,i)=>q.startsWith(y)?i:-1).filter(i=>i>=0);
+const tot=(m,y)=>yr(y).reduce((s,i)=>s+D.drugs.reduce((a,d)=>a+D[m][d][i],0),0);
+const oop=D.partd.reduce((s,r)=>s+r.oop,0), pdc=D.partd.reduce((s,r)=>s+r.cst,0);
+$('#cards').innerHTML=[
+ [fm(tot('amt','2025')),'Michigan Medicaid GLP-1 spending in 2025, up from '+fm(tot('amt','2018'))+' in 2018'],
+ [fm(pdc),'Medicare Part D GLP-1 drug cost for Michigan prescribers, 2024'],
+ ['$969 vs $290','Ozempic\'s monthly list price vs. its average net price after rebates, 2024'],
+ [fm(oop),'What Michigan Medicare patients paid out of pocket for GLP-1s, 2024']
+].map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+
+/* tooltip helper */
+function tipOn(box){const t=document.createElement('div');t.className='tip';box.appendChild(t);return{show(x,y,h){t.innerHTML=h;t.style.left=x+'px';t.style.top=y+'px';t.style.opacity=1;const r=t.getBoundingClientRect(),b=box.getBoundingClientRect();if(r.left<b.left)t.style.left=(x+(b.left-r.left))+'px';if(r.right>b.right)t.style.left=(x-(r.right-b.right))+'px'},hide(){t.style.opacity=0}}}
+function nice(v){const p=Math.pow(10,Math.floor(Math.log10(v)));for(const m of[1,2,2.5,5,10])if(m*p>=v)return m*p}
+
+/* trend chart */
+let M='amt';
+const EV=[['2020 Q4','Single drug list'],['2022 Q1','Weight-loss coverage'],['2026 Q1','Restriction']];
+function drawTrend(){
+ const box=$('#trend'),W=Math.max(320,box.clientWidth||900),H=320,ml=52,mr=8,mt=34,mb=30;
+ const wl=sumBy(M,WL,true),dm=sumBy(M,WL,false);
+ const mx=nice(Math.max(...wl.map((v,i)=>v+dm[i]))*1.04),iw=W-ml-mr,ih=H-mt-mb,bw=iw/N;
+ const y=v=>mt+ih-v/mx*ih;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Michigan Medicaid GLP-1 ${M==='amt'?'spending':'prescriptions'} by quarter, 2018 to 2026">`;
+ for(let k=0;k<=4;k++){const v=mx*k/4;s+=`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${ml-6}" y="${y(v)+4}" text-anchor="end">${M==='amt'?(v?'$'+Math.round(v/1e6)+'M':'$0'):fn(v)}</text>`}
+ D.q.forEach((q,i)=>{const x=ml+i*bw+1.5,w=Math.max(1,bw-3),h1=dm[i]/mx*ih,h2=wl[i]/mx*ih;
+  s+=`<rect x="${x}" y="${mt+ih-h1}" width="${w}" height="${h1}" fill="var(--dm)" rx="2"/>`;
+  if(h2>0.5)s+=`<rect x="${x}" y="${mt+ih-h1-h2-(h2>2?2:0)}" width="${w}" height="${Math.max(0,h2-(h2>2?0:0))}" fill="var(--wl)" rx="2"/>`;
+  if(q.endsWith('Q1')&&(+q.slice(0,4))%2===0||q==='2026 Q1')s+=`<text x="${x+w/2}" y="${H-10}" text-anchor="middle">${q.slice(0,4)}</text>`;
+  s+=`<rect class="hit" data-i="${i}" x="${ml+i*bw}" y="${mt}" width="${bw}" height="${ih}" fill="transparent"/>`});
+ const sm=W<640;EV.forEach(([q,l],k)=>{const i=D.q.indexOf(q),x=ml+i*bw;s+=`<g class="ev"><line x1="${x}" x2="${x}" y1="${mt-8}" y2="${mt+ih}" stroke="var(--ink)" stroke-dasharray="3 3" opacity=".55"/><text x="${x+(sm?0:4)}" y="${mt-12}" text-anchor="${sm?'middle':i>N-6?'end':'start'}" dx="${!sm&&i>N-6?-8:0}">${sm?k+1:l}</text></g>`});
+ s+='</svg>';box.innerHTML=s;const T=tipOn(box);
+ box.querySelectorAll('.hit').forEach(r=>{const i=+r.dataset.i;const f=v=>M==='amt'?fm(v):fn(v);
+  const h=()=>{const bb=box.getBoundingClientRect(),rb=r.getBoundingClientRect();T.show(rb.left-bb.left+rb.width/2,y(wl[i]+dm[i])/H*bb.height,`<b>${D.q[i]}</b><i style="background:var(--wl)"></i>Weight-loss ${f(wl[i])}<br><i style="background:var(--dm)"></i>Diabetes ${f(dm[i])}<br>Total ${f(wl[i]+dm[i])}`)};
+  r.addEventListener('mouseenter',h);r.addEventListener('click',h);r.addEventListener('mouseleave',T.hide)});
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{M=b.dataset.m;document.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawTrend()});
+
+/* drug lines */
+const LD=[['Ozempic','--s1'],['Zepbound','--s2'],['Mounjaro','--s3'],['Trulicity','--s4'],['Wegovy','--s5'],['Victoza/liraglutide','--s6']];
+$('#druglegend').innerHTML=LD.map(([d,c])=>`<span><i style="background:var(${c})"></i>${d.replace('/liraglutide','')}</span>`).join('');
+function drawDrugs(){
+ const box=$('#drugs'),W=Math.max(320,box.clientWidth||900),H=320,ml=52,mr=78,mt=12,mb=30,iw=W-ml-mr,ih=H-mt-mb;
+ const mx=nice(Math.max(...LD.flatMap(([d])=>D.rx[d]))*1.05),x=i=>ml+i*iw/(N-1),y=v=>mt+ih-v/mx*ih;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Prescriptions by drug per quarter">`;
+ for(let k=0;k<=4;k++){const v=mx*k/4;s+=`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${ml-6}" y="${y(v)+4}" text-anchor="end">${fn(v)}</text>`}
+ D.q.forEach((q,i)=>{if(q.endsWith('Q1')&&(+q.slice(0,4))%2===0)s+=`<text x="${x(i)}" y="${H-10}" text-anchor="middle">${q.slice(0,4)}</text>`});
+ const ends=[];
+ LD.forEach(([d,c])=>{const pts=D.rx[d].map((v,i)=>[x(i),y(v)]);s+=`<polyline fill="none" stroke="var(${c})" stroke-width="2" stroke-linejoin="round" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;ends.push([d,c,pts[N-1][1]])});
+ ends.sort((a,b)=>a[2]-b[2]);for(let k=1;k<ends.length;k++)if(ends[k][2]-ends[k-1][2]<14)ends[k][2]=ends[k-1][2]+14;
+ ends.forEach(([d,c,yy])=>s+=`<text x="${W-mr+6}" y="${yy+4}" style="fill:var(--ink)">${d.replace('/liraglutide','')}</text>`);
+ s+=`<line id="xh" x1="0" x2="0" y1="${mt}" y2="${mt+ih}" stroke="var(--muted)" opacity="0"/>`;
+ D.q.forEach((q,i)=>s+=`<rect class="hit" data-i="${i}" x="${x(i)-iw/(N-1)/2}" y="${mt}" width="${iw/(N-1)}" height="${ih}" fill="transparent"/>`);
+ s+='</svg>';box.innerHTML=s;const T=tipOn(box),xh=box.querySelector('#xh');
+ box.querySelectorAll('.hit').forEach(r=>{const i=+r.dataset.i;const h=()=>{const bb=box.getBoundingClientRect();xh.setAttribute('x1',x(i));xh.setAttribute('x2',x(i));xh.setAttribute('opacity',.6);
+  const rows=LD.map(([d,c])=>[d,c,D.rx[d][i]]).sort((a,b)=>b[2]-a[2]);T.show(x(i)/W*bb.width,40,`<b>${D.q[i]}</b>`+rows.map(([d,c,v])=>`<i style="background:var(${c})"></i>${d.replace('/liraglutide','')} ${fn(v)}`).join('<br>'))};
+  r.addEventListener('mouseenter',h);r.addEventListener('click',h);r.addEventListener('mouseleave',()=>{T.hide();xh.setAttribute('opacity',0)})});
+}
+
+/* cut */
+(function(){const a=D.q.indexOf('2025 Q4'),b=D.q.indexOf('2026 Q2');const mx=Math.max(...WL.map(d=>D.rx[d][a]));
+ $('#cut').innerHTML=['Wegovy','Zepbound'].map(d=>{const A=D.rx[d][a],B=D.rx[d][b],p=Math.round((B/A-1)*100);
+  return `<div class="chg"><span><b>${d}</b></span><div class="tr" style="width:${A/mx*100}%"><i style="width:${B/A*100}%;background:var(--wl)"></i><u style="width:${(1-B/A)*100}%"></u></div><em>${p}%</em></div><div class="lnote" style="margin:-6px 0 12px 120px">${fn(A)} → ${fn(B)} prescriptions</div>`}).join('')})();
+
+/* list vs net */
+const LN=[['Wegovy','weight loss',1349,649],['Saxenda','weight loss',1349,703],['Zepbound','weight loss',1060,809],['Mounjaro','diabetes',1069,291],['Ozempic','diabetes',969,290],['Rybelsus','diabetes',969,296]];
+(function(){const mx=1400;$('#netlad').innerHTML=LN.map(([d,u,l,n])=>`<div class="lrow"><span class="lab"><b style="color:var(--ink)">${d}</b><small>${u} · rebates and discounts ${Math.round((1-n/l)*100)}% of list</small></span><div class="ln"><div><i style="width:${l/mx*85}%;background:var(--wl)"></i><em>$${l.toLocaleString()}</em></div><div><i style="width:${n/mx*85}%;background:var(--dm)"></i><em>$${n}</em></div></div></div>`).join('')})();
+
+/* calculator */
+const CD=[['Ozempic',969,290],['Mounjaro',1069,291],['Wegovy',1349,649],['Zepbound',1060,809]];
+const SIT=[['ded','In my deductible'],['c20','20% coinsurance'],['c30','30% coinsurance'],['cop','$25 copay'],['none','No insurance']];
+let cd=0,cs='ded';
+const SELF={Ozempic:[349,'NovoCare Pharmacy self-pay price'],Wegovy:[349,'NovoCare Pharmacy self-pay price'],Zepbound:[299,'LillyDirect self-pay, $299–$449 depending on dose'],Mounjaro:[null,'']};
+function calc(){const [d,l,n]=CD[cd];let you,txt;
+ if(cs==='ded'){you=l;txt=`Until you meet your deductible, you pay the full list price. Your plan's real cost after rebates is about <b>$${n}</b>, so you pay <b>$${l-n}</b> more than the plan does for the same month. The rebate goes to the plan or PBM, not to you.`}
+ else if(cs==='c20'||cs==='c30'){const r=cs==='c20'?.2:.3;you=Math.round(l*r);txt=`${r*100}% of the $${l.toLocaleString()} list price. That's <b>${Math.round(you/n*100)}%</b> of what the drug really costs your plan after rebates ($${n}). At ${r*100}% of the net price you'd pay $${Math.round(n*r)}.`}
+ else if(cs==='cop'){you=25;txt=`A flat copay doesn't depend on the list price, so the rebate gap doesn't reach you directly. It can still show up in premiums.`}
+ else{you=l;const s=SELF[d];txt=`At a pharmacy without insurance you'd be charged around the list price, and no one negotiates on your behalf.`+(s[0]?` The maker sells it directly for about <b>$${s[0]}</b> a month (${s[1]}), outside insurance, so it doesn't count toward a deductible.`:` ${d} has no maker self-pay program.`)}
+ const mx=1400;$('#cout').innerHTML=`<div class="lbl">You pay per month</div><div class="you">$${you.toLocaleString()}</div><p>${txt}</p>
+ <div class="pbar" aria-hidden="true"><i style="width:${Math.min(you,mx)/mx*100}%;background:var(--wl)"></i><u style="left:${n/mx*100}%"></u></div><div class="plegend"><span>Pink: what you pay</span><span>Line: plan's net cost $${n}</span></div>`}
+function pills(el,items,cur,fn2){$(el).innerHTML=items.map(([k,l])=>`<button class="pill" data-k="${k}" aria-pressed="${k==cur}">${l}</button>`).join('');$(el).querySelectorAll('button').forEach(b=>b.onclick=()=>{$(el).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));fn2(b.dataset.k)})}
+pills('#cdrug',CD.map((r,i)=>[i,r[0]]),0,k=>{cd=+k;calc()});
+pills('#csit',SIT,'ded',k=>{cs=k;calc()});calc();
+
+/* many prices */
+const MP={
+ 'Wegovy (semaglutide)':[['List price, 2024','Basis for deductibles and coinsurance',1349,'wl'],['Michigan Medicaid, average paid per prescription, 2025','Before rebates',D.per25.Wegovy,'wl'],['List price from January 2027','Novo Nordisk announcement',675,'wl'],['Average net price after rebates, 2024','HHS estimate',649,'dm'],['NovoCare Pharmacy self-pay','No insurance needed',349,'dm'],['Medicare negotiated price, from 2027','Ozempic, Wegovy and Rybelsus',274,'dm'],['Medicare GLP-1 Bridge copay','Weight loss, July 2026–2027',50,'dm']],
+ 'Zepbound (tirzepatide)':[['List price, 2024','Basis for deductibles and coinsurance',1060,'wl'],['Michigan Medicaid, average paid per prescription, 2025','Before rebates',D.per25.Zepbound,'wl'],['Average net price after rebates, 2024','HHS estimate',809,'dm'],['LillyDirect self-pay, highest doses','7.5 to 15 mg',449,'dm'],['LillyDirect self-pay, starting dose','2.5 mg',299,'dm'],['Medicare GLP-1 Bridge copay','KwikPen only, July 2026–2027',50,'dm']]};
+let md=Object.keys(MP)[0];
+function many(){$('#many').innerHTML=MP[md].map(([l,s,v,c])=>`<div class="lrow"><span class="lab">${l}<small>${s}</small></span><div class="bar"><i style="width:${v/1400*85}%;background:var(--${c})"></i><em>$${v.toLocaleString()}</em></div></div>`).join('')}
+pills('#mdrug',Object.keys(MP).map(k=>[k,k]),md,k=>{md=k;many()});many();
+
+/* part D */
+(function(){const r=D.partd.filter(x=>x.cst>2e6),mx=r[0].cst;
+ $('#partd').innerHTML=r.map(x=>`<div class="lrow"><span class="lab">${x.b}<small>${fn(x.benes)} people · ${fm(x.cst/x.fills)} per 30-day fill</small></span><div class="bar"><i style="width:${x.cst/mx*85}%;background:${x.b==='Wegovy'?'var(--wl)':'var(--dm)'}"></i><em>${fm(x.cst)}</em></div></div>`).join('');
+ $('#partdnote').textContent=`Patients' share: ${fm(oop)} in deductibles, copays and coinsurance across ${fm(pdc)} in drug cost. Medicare's negotiated price for Ozempic, Wegovy and Rybelsus starts at $274 a month in 2027, against a 2024 list price of $959.`})();
+
+/* states */
+const SN={CA:'California',PA:'Pennsylvania',NY:'New York',MI:'Michigan',NC:'North Carolina',OH:'Ohio',MA:'Massachusetts',WI:'Wisconsin',IL:'Illinois',MO:'Missouri',MN:'Minnesota',KY:'Kentucky',LA:'Louisiana',VA:'Virginia',IN:'Indiana'};
+(function(){const r=D.states.slice(0,15),mx=r[0].t;
+ $('#states').innerHTML=r.map(x=>`<div class="srow2 ${x.s==='MI'?'mi':''}"><span class="sn">${SN[x.s]||x.s}</span><div class="seg" style="width:${x.t/mx*100}%"><i style="flex:${x.wl};background:var(--wl)"></i><i style="flex:${x.t-x.wl};background:var(--dm)"></i></div><em>${fm(x.t)}</em></div>`).join('')})();
+
+/* table */
+const YRS=[...new Set(D.q.map(q=>q.slice(0,4)))];
+$('#tyear').innerHTML=['2024','2022','2020','2018'].map(y=>`<option value="${y}">${y}–2026</option>`).join('');
+function table(){const m=$('#tmode').value,y0=$('#tyear').value,idx=D.q.map((q,i)=>q.slice(0,4)>=y0?i:-1).filter(i=>i>=0);
+ const ds=D.drugs.filter(d=>idx.some(i=>D[m][d][i]>0));const f=v=>v?(m==='amt'?fm(v):fn(v)):'–';
+ $('#tbl').innerHTML=`<thead><tr><th><button>Quarter</button></th>${ds.map(d=>`<th><button>${d.replace('Other GLP-1 (Byetta, Bydureon, Soliqua)','Other').replace('/liraglutide','')}</button></th>`).join('')}<th><button>Total</button></th></tr></thead><tbody>`+
+ idx.slice().reverse().map(i=>`<tr><td>${D.q[i]}</td>${ds.map(d=>`<td class="${WL.includes(d)&&D[m][d][i]?'q':''}">${f(D[m][d][i])}</td>`).join('')}<td><b>${f(D.drugs.reduce((s,d)=>s+D[m][d][i],0))}</b></td></tr>`).join('')+'</tbody>'}
+$('#tmode').onchange=table;$('#tyear').onchange=table;table();
+function all(){drawTrend();drawDrugs()}all();let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(all,150)});
+</script>
+<script data-goatcounter="https://isabelalmeidamph.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

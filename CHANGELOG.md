@@ -2,6 +2,41 @@
 
 Updates to the Michigan Hospital Price Transparency Project, newest first.
 
+## 2026-12-08
+
+### New: GLP-1 dashboard and a homepage that grows
+- Published [Who profits from GLP-1 drugs?](https://isabelalmeidamph.github.io/mi-hospital-price-data/glp1/), with its data in `docs/glp1/`: Michigan Medicaid GLP-1 (glucagon-like peptide-1) prescriptions and spending by drug and quarter from 2018 to mid-2026, Medicare Part D GLP-1 spending for Michigan prescribers in 2024, Medicaid spending by state, list versus net prices, and a calculator showing what patients pay with a deductible, coinsurance or no insurance.
+- Redesigned the [homepage](https://isabelalmeidamph.github.io/mi-hospital-price-data/) dashboard section: the newest dashboard is featured at the top, and the rest are in a list you can filter by topic and sort by date or title.
+
+### New data: GLP-1 drugs
+- Added CMS Medicaid State Drug Utilization Data for 2018 through the second quarter of 2026 and Medicare Part D Prescribers by Geography and Drug for 2024, limited to GLP-1 drugs.
+
+### Findings
+- Michigan Medicaid spent $16 million on GLP-1 drugs in 2018 and $681 million in 2025, before rebates.
+- Prescriptions shifted between brands within one quarter after the state's single preferred drug list took effect in October 2020.
+- After the January 2026 limits on weight-loss coverage, Wegovy prescriptions fell 54% and Zepbound's 34% by the second quarter of 2026.
+
+## 2026-12-06 to 2026-12-07
+
+### New: three dashboards and a new homepage
+- Redesigned the [homepage](https://isabelalmeidamph.github.io/mi-hospital-price-data/) to link all dashboards.
+- Published [Same care, different price](https://isabelalmeidamph.github.io/mi-hospital-price-data/prices/): hospital and insurer prices for 14 common services compared with Medicare, with its data in `docs/prices/`.
+- Published [One test, six prices](https://isabelalmeidamph.github.io/mi-hospital-price-data/labs/): lab test prices across insurers, Medicare, hospitals and Quest, with its data in `docs/labs/`.
+- Published the [sleep apnea treatment dashboard](https://isabelalmeidamph.github.io/mi-hospital-price-data/sleep/), with its data in `docs/sleep/`: prices by payer for 15 CPAP (continuous positive airway pressure) and BiPAP (bilevel positive airway pressure) items, hospital sleep study prices and Michigan's CPAP suppliers in Medicare.
+- Added GoatCounter visit counts and data-download counts. GoatCounter uses no cookies and collects no personal data.
+
+### New data: sleep apnea and CPAP
+- Added the 2026 Medicare DMEPOS (durable medical equipment, prosthetics, orthotics and supplies) fee schedule and Michigan Medicaid's October 2026 fee schedule for medical suppliers.
+- Extracted CPAP machine and supply rates from Blue Cross Blue Shield of Michigan and Blue Care Network Northwood equipment network files and Priority Health Transparency in Coverage files. Priority Health medians use only home medical equipment companies; the files also list CPAP rates for more than 300 hospitals and practices that don't rent CPAP machines.
+- Added Medicare's 2024 equipment claims by referring provider and by supplier, limited to Michigan.
+- Added hospital sleep study prices (home sleep tests, overnight sleep lab studies and CPAP titration studies) from the hospital dataset.
+
+### Findings
+- Monthly CPAP rental runs from $40 (Blue Care Network) to $90 (Medicare in rural areas). Michigan suppliers billed Medicare an average of $152, 3.2 times what Medicare allowed.
+- At Medicare's rates, five years of CPAP supplies cost about 10 times the machine.
+- Ten companies handled 74% of the CPAP rental months Medicare paid to Michigan-based suppliers in 2024.
+- Insurer policies protect the rental count when a patient changes suppliers, but none reviewed protect it when a patient changes insurers.
+
 ## 2026-12-04 to 2026-12-05
 
 ### New: interactive dashboard on hospital pay
